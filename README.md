@@ -10,7 +10,7 @@ Static site with no build step. Host the main branch root with GitHub Pages.
 
 ## Before giving it to all members
 - Check the room sizes against SP 7:2026. The app has the NBC 2016 sizes.
-- Check whether BIS has issued amendments to IS 10262:2019. Its tables were checked against the full text on 25 Dec 2026.
+- Done 25 Dec 2026: IS 10262:2019 tables checked against the full text; the BIS site lists no amendments.
 - Check amendments to IS 456 after No. 2 (only the Table 11 change is in) and to IS 875.
 - Get LENSFED's permission to use its logo.
 
