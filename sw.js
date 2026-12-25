@@ -1,5 +1,5 @@
 // Change this name with every release, so that phones fetch the new files.
-const CACHE='ready-reckoner-v1';
+const CACHE='ready-reckoner-v2';
 const FILES=['./','index.html','logo.png','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','fonts/inter.woff2','fonts/inter-tight.woff2','fonts/noto-sans-malayalam.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 // github.io apps of one owner share an origin: delete only this app's old caches.
