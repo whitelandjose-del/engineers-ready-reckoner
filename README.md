@@ -1,0 +1,18 @@
+# Engineer's ready reckoner
+
+Installable phone app (PWA) with civil and architecture tables, calculators and a pre-pour checklist, in Malayalam with English technical terms. Works offline after the first visit.
+
+Static site with no build step. Host the main branch root with GitHub Pages.
+
+## To release a change
+1. Edit `index.html`. The tables are in the `T` object, the calculators in `C`, the sources in `SRC`.
+2. Change `VERSION` in `index.html` and `CACHE` in `sw.js`. Phones offer the update only when `sw.js` changes.
+
+## Before giving it to all members
+- Check the room sizes against SP 7:2026. The app has the NBC 2016 sizes.
+- Check the trial mix values against a BIS copy of IS 10262:2019.
+- Check amendments to IS 456 after No. 2 (only the Table 11 change is in) and to IS 875.
+- Get LENSFED's permission to use its logo.
+
+A quick reference only. The approved drawing, current code and gazette govern.
+Fonts are under the SIL Open Font License (`fonts/LICENSES.txt`).

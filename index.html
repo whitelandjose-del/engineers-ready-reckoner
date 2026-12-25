@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ml"><head><meta charset="utf-8">
+<title>Engineer's ready reckoner</title>
+<meta name="description" content="Site-ലും office-ലും ദിവസവും വേണ്ട civil, architecture tables, calculators, checklist. Internet ഇല്ലാതെയും പ്രവർത്തിക്കും.">
+<meta name="theme-color" content="#8f3a24">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Engineer's ready reckoner">
+<meta property="og:description" content="Civil, architecture tables, calculators, checklist. Phone-ൽ install ചെയ്യാം.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Noto Sans Malayalam";src:url(fonts/noto-sans-malayalam.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;background:var(--soft);border-radius:10px;padding:12px 16px;margin-bottom:22px}.bar p{margin:0;flex:1 1 240px}.bar button.main{background:var(--head);color:#fff;border-color:var(--head)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1311);--ink:light-dark(#2a1a15,#f3eae6);--mut:light-dark(#6b564e,#c9b3aa);--head:light-dark(#8f3a24,#74301f);--soft:light-dark(#f8e9e3,#36221c);--line:light-dark(#e3cfc7,#573a31);--link:light-dark(#8f3a24,#ffb59e);--red:light-dark(#c62222,#ff8d86);--conc:light-dark(#cfcdca,#6a6461);--bar:light-dark(#1d4fa3,#9dbcff);--ok:light-dark(#0b6e38,#62d897)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans Malayalam",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,b.big{font-family:"Inter Tight","Noto Sans Malayalam",system-ui,sans-serif;line-height:1.25;margin:0}
+.w{max-width:1120px;margin:0 auto;padding-inline:16px}
+header{background:var(--head);color:#fff;padding-top:20px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.1}.brand{display:flex;align-items:center;gap:14px;margin-bottom:12px}.brand img{width:76px;height:76px;object-fit:contain;background:#fff;border-radius:10px;padding:5px;flex:none}header p{margin:6px 0 14px;max-width:62ch}
+h2{font-size:26px;margin-bottom:6px}h3{font-size:19px;margin:30px 0 4px}
+a{color:var(--link)}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid #f0a800;outline-offset:2px}
+#q{width:100%;border:0}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding-block:14px}
+nav a{color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px;min-height:44px;font-weight:600;font-size:15px}
+nav a[aria-current]{background:var(--bg);color:var(--link)}
+main{padding-block:26px 50px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
+svg{width:100%;height:auto;display:block}svg text{font:600 13px Inter,"Noto Sans Malayalam",sans-serif;fill:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button[aria-pressed=true]{background:var(--head);color:#fff;border-color:var(--head)}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.key b{display:block;font:700 26px/1.15 "Inter Tight",sans-serif}.key span{font-size:14px;color:var(--mut)}
+.src{font-size:14px;color:var(--mut);margin:0 0 8px}.note{font-size:15px;max-width:72ch;margin:8px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums}
+th{background:var(--soft);text-align:start;font-weight:600}th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.on td{background:var(--soft);font-weight:600}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:18px}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}.f label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;justify-content:end;gap:3px}.f input,.f select{width:100%}
+.out{background:var(--soft);border-radius:10px;padding:16px 18px;align-self:start}.out div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid var(--line)}.out div:last-child{border:0}.out b{text-align:end;font-size:18px}
+.bad{color:var(--red)}.good{color:var(--ok)}
+.tick label{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:flex-start}.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:#8f3a24}
+#res button{display:block;width:100%;text-align:start;margin:8px 0;line-height:1.4}#res small{display:block;color:var(--mut);font-size:14px}
+.go{display:inline-block;background:var(--head);color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;margin:6px 8px 6px 0}
+footer{border-top:1px solid var(--line);padding-block:18px 40px;font-size:15px}
+@media(max-width:700px){.hero,.calc{grid-template-columns:minmax(0,1fr);gap:16px}nav a{padding:9px 10px}}
+@media(max-width:600px){h1{font-size:25px}.brand img{width:68px;height:68px}header{padding-top:14px}body:not(.home) header p{display:none}nav{gap:2px;padding-block:10px}nav a{padding:9px 8px;font-size:14px}.scroll th.name{background:var(--soft)!important}table{font-size:14px}th,td{padding:8px 6px}.scroll .name{position:sticky;inset-inline-start:0;width:36vw;background:var(--bg)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mut)}.stack td:empty{display:none}}
+</style></head><body class="home">
+<header><div class="w"><div class="brand"><img src="logo.png" alt="LENSFED logo" width="355" height="360"><h1>Engineer's ready reckoner</h1></div><p>Site-ലും office-ലും ദിവസവും വേണ്ട civil, architecture കണക്കുകൾ. ഓരോ table-നും ഒപ്പം code / source ഉണ്ട്.</p>
+<input id="q" type="search" placeholder="തിരയുക: cover, 16 mm, plaster, parking" aria-label="തിരയുക" autocomplete="off"><nav id="nav" aria-label="വിഭാഗങ്ങൾ"></nav></div></header>
+<main class="w">
+<div class="bar" id="upd" hidden><p>പുതിയ version തയ്യാറാണ്.</p><button class="main" id="updgo">പുതുക്കുക</button></div>
+<div class="bar" id="ins" hidden><p id="inst">Phone-ൽ install ചെയ്താൽ range ഇല്ലാത്ത site-ലും ഉപയോഗിക്കാം.</p><button class="main" id="insgo">Install</button><button id="insno">പിന്നീട്</button></div><section id="res" hidden></section><div id="views"></div></main>
+<footer><div class="w">വേഗത്തിലുള്ള reference മാത്രമാണിത്. Structural design-നും permit-നും approved drawing, നിലവിലുള്ള code, gazette എന്നിവയാണ് അന്തിമം.<br><b id="ver"></b> <span id="off"></span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('rr-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('rr-'+k,JSON.stringify(v))}catch{}}};
+const f=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('en-IN',{maximumFractionDigits:d}):'–';
+
+/* ---------- data ---------- */
+const EXPO=[['Mild',300,.55,20,20],['Moderate',300,.5,25,30],['Severe',320,.45,30,45],['Very severe',340,.45,35,50],['Extreme',360,.4,40,75]];
+const BAR={6:[28.3,.222],8:[50.3,.395],10:[78.6,.617],12:[113.1,.888],16:[201.2,1.58],20:[314.3,2.47],25:[491.1,3.85],28:[615.8,4.83],32:[804.6,6.31],36:[1018.3,7.99],40:[1257.2,9.86]};
+const BOND={20:1.2,25:1.4,30:1.5,35:1.7,40:1.9};
+const MORT={'1:3':[8.48,.90],'1:4':[6.79,.96],'1:5':[5.6,.99],'1:6':[4.65,.99]};
+const CONC={'1:1:2':[9.76,.35,.70],'1:1.5:3':[7.33,.39,.78],'1:2:4':[5.84,.41,.82],'1:3:6':[4.05,.43,.86],'1:4:8':[3.2,.45,.90],'1:5:10':[2.52,.45,.90]};
+const BRICK={t:{n:473,'1:3':[1.99,.210],'1:4':[1.59,.225],'1:5':[1.31,.232],'1:6':[1.09,.232]},m:{n:517,'1:3':[1.76,.187],'1:4':[1.41,.200],'1:5':[1.16,.205],'1:6':[.96,.204]}};
+const PLAS={12:{'1:3':[1.22,.130],'1:4':[.98,.138],'1:5':[.81,.143],'1:6':[.67,.143]},15:{'1:3':[1.48,.158],'1:4':[1.19,.168],'1:5':[.98,.173],'1:6':[.81,.173]},20:{'1:3':[1.92,.203],'1:4':[1.53,.217],'1:5':[1.27,.221],'1:6':[1.05,.224]}};
+const ld=(d,g,fy)=>d*.87*fy/(4*1.6*BOND[g]);
+
+/* t: title, s: source, h: headings, r: rows, k: 'stack' | 'scroll', n: note */
+const T={
+concrete:[
+{t:'Exposure അനുസരിച്ച് RCC',s:'IS 456:2000, Table 5, Table 16 (20 mm aggregate)',id:'expo',h:['Exposure','Min cement kg/m³','Max w/c','Min grade','Cover mm'],k:'scroll',r:EXPO.map(e=>[e[0],e[1],e[2].toFixed(2),'M'+e[3],e[4]]),n:'Main bar 12 mm വരെ ആണെങ്കിൽ mild exposure-ൽ 5 mm കുറയ്ക്കാം. Severe, very severe-ൽ M35-ഉം മുകളിലും ആണെങ്കിൽ 5 mm കുറയ്ക്കാം. കടൽതീരത്തെ exposure തിരഞ്ഞെടുക്കാൻ IS 456 Table 3 നോക്കുക.'},
+{t:'Formwork എപ്പോൾ അഴിക്കാം',s:'IS 456:2000, cl. 11.3.1. OPC, 15°C-ൽ കുറയാത്ത താപനില, ശരിയായ curing',h:['ഭാഗം','കുറഞ്ഞ സമയം'],r:[['Column, wall, beam side','16–24 മണിക്കൂർ'],['Slab soffit (props ഉടൻ തിരികെ വയ്ക്കണം)','3 ദിവസം'],['Beam soffit (props ഉടൻ തിരികെ വയ്ക്കണം)','7 ദിവസം'],['Slab props, span 4.5 m വരെ','7 ദിവസം'],['Slab props, span 4.5 m-ൽ കൂടുതൽ','14 ദിവസം'],['Beam / arch props, span 6 m വരെ','14 ദിവസം'],['Beam / arch props, span 6 m-ൽ കൂടുതൽ','21 ദിവസം']],n:'PPC, PSC, fly ash mix ആണെങ്കിൽ ഈ സമയം കൂട്ടേണ്ടിവരും. Code ആ സമയം പറയുന്നില്ല; engineer തീരുമാനിക്കണം.'},
+{t:'Curing',s:'IS 456:2000, cl. 13.5.1',h:['Cement / സാഹചര്യം','കുറഞ്ഞത്'],r:[['OPC','7 ദിവസം'],['Blended cement (PPC, PSC) / mineral admixture','10 ദിവസം'],['ചൂടുള്ള, വരണ്ട കാലാവസ്ഥ','10 ദിവസം'],['Blended cement: code ശുപാർശ','14 ദിവസം വരെ നീട്ടുക']]},
+{t:'Cube sample എത്ര',s:'IS 456:2000, cl. 15.2.2, 15.3, 15.4. ഒരു sample = 3 cubes',h:['Concrete m³','Samples'],r:[['1–5','1'],['6–15','2'],['16–30','3'],['31–50','4'],['51-ഉം മുകളിലും','4 + ഓരോ അധിക 50 m³-നും ഭാഗത്തിനും 1']],n:'ഓരോ shift-ലും കുറഞ്ഞത് ഒരു sample. 3 cubes-ന്റെ ശരാശരിയിൽ നിന്ന് ഓരോന്നും ±15%-നുള്ളിൽ ആയിരിക്കണം.'},
+{t:'Slump',s:'IS 456:2000, cl. 7.1',h:['പണി','Slump mm'],r:[['Mass concrete, strip footing, floor, കുറഞ്ഞ steel ഉള്ള slab / beam / column','25–75'],['കൂടുതൽ steel ഉള്ള slab / beam / column','50–100'],['Slipform, pumped concrete','75–100'],['Trench fill, in-situ piling','100–150']],n:'Free fall പരമാവധി 1.5 m (cl. 13.2).'},
+{t:'1 m³ concrete-ന് materials',s:'IS 10067:1982, Table 2 (volume mix, shingle aggregate)',h:['Mix','Cement bags','Sand m³','Aggregate m³'],r:Object.entries(CONC).map(([m,v])=>[m,...v.map(x=>x.toFixed(2))]),n:'Crushed metal ആണെങ്കിൽ constants lean mix-ന് 5%, rich mix-ന് 7% കൂട്ടണം. 1:3:6 മുതൽ 40 mm aggregate. M25-ഉം മുകളിലും design mix വേണം.'},
+{t:'Trial mix: IS 10262 values',s:'IS 10262:2019, Tables 1, 2 (പകർപ്പിൽ നിന്ന് വായിച്ചത്)',h:['Grade','X','Std. deviation S'],r:[['M10–M15','5.0','3.5'],['M20–M25','5.5','4.0'],['M30–M60','6.5','5.0'],['M65–M80','8.0','6.0']],n:'Target strength = fck + 1.65 S, fck + X ഇവയിൽ വലുത്. Site control "fair" ആണെങ്കിൽ S-നോട് 1 കൂട്ടുക.'}],
+steel:[
+{t:'Bar weight, area',s:'IS 1786:2008, Table 1 (12 m bar കണക്കാക്കിയത്)',h:['Dia','Area mm²','kg / m','kg / 12 m'],r:Object.entries(BAR).map(([d,v])=>[d+' mm',v[0],v[1],(v[1]*12).toFixed(2)]),n:'Weight tolerance: batch-ന് 10 mm വരെ ±7%, 12–16 mm ±5%, 16 mm-ന് മുകളിൽ ±3%. ഒറ്റ sample: −8%, −6%, −4% (Table 2).'},
+{t:'Development length Ld (mm), Fe 500 tension',s:'IS 456:2000, cl. 26.2.1. 0.87 fy, deformed bar (+60% bond), കണക്കാക്കിയത്',h:['Dia','M20','M25','M30','M35','M40'],k:'scroll',r:[8,10,12,16,20,25,32].map(d=>[d+' mm',...[20,25,30,35,40].map(g=>Math.ceil(ld(d,g,500)/5)*5)]),n:'5 mm-ലേക്ക് മുകളിലേക്ക് round ചെയ്തത്. മറ്റ് fy, lap എന്നിവയ്ക്ക് Calculator ഉപയോഗിക്കുക.'},
+{t:'Steel detailing പരിധികൾ',s:'IS 456:2000, cl. 26.2.5, 26.3, 26.5',h:['കാര്യം','പരിധി'],r:[['Slab min steel (HYSD / TMT)','മൊത്തം area-യുടെ 0.12%'],['Slab min steel (mild steel)','0.15%'],['Slab bar dia','Slab കനത്തിന്റെ 1/8 വരെ'],['Slab main bar spacing','3d അല്ലെങ്കിൽ 300 mm, ചെറുത്'],['Slab distribution spacing','5d അല്ലെങ്കിൽ 450 mm, ചെറുത്'],['Beam min tension steel','As = 0.85 b d / fy'],['Beam max tension steel','0.04 b D'],['Vertical stirrup spacing','0.75 d അല്ലെങ്കിൽ 300 mm, ചെറുത്'],['Side face steel','Web 750 mm-ൽ കൂടിയാൽ web area-യുടെ 0.1%, രണ്ട് വശത്തുമായി തുല്യം'],['Column steel','0.8% മുതൽ 6% (lap ഉള്ളിടത്ത് 4%)'],['Column bars','Rectangular 4, circular 6; 12 mm-ൽ കുറയരുത്'],['Column bar spacing','300 mm വരെ'],['Column tie spacing','ചെറിയ വശം, 16 × ചെറിയ bar, 300 mm: ഏറ്റവും ചെറുത്'],['Column tie dia','വലിയ bar / 4, കുറഞ്ഞത് 6 mm'],['Bars തമ്മിൽ clear gap','Bar dia അല്ലെങ്കിൽ aggregate + 5 mm, വലുത്'],['Lap stagger','1.3 × lap length (centre to centre)'],['Lap അനുവദനീയ dia','36 mm വരെ']],n:'Kerala seismic Zone III ആയതിനാൽ ductile detailing (IS 13920) വേണ്ടിടത്ത് അതിലെ കൂടുതൽ കർശനമായ spacing, lap നിയമങ്ങൾ പാലിക്കണം.'},
+{t:'Span / effective depth',s:'IS 456:2000, cl. 23.2.1 (span 10 m വരെ, modification factor-ന് മുമ്പ്)',h:['Support','L / d'],r:[['Cantilever','7'],['Simply supported','20'],['Continuous','26']]}],
+masonry:[
+{t:'1 m³ mortar',s:'IS 10067:1982, Table 1',h:['Mix','Cement bags','Sand m³'],r:Object.entries(MORT).map(([m,v])=>[m,...v.map(x=>x.toFixed(2))])},
+{t:'1 m³ brickwork: traditional brick',s:'IS 10067:1982, Table 3 (frog up, 10 mm joint)',h:['Mortar','Bricks','Cement bags','Sand m³'],r:['1:3','1:4','1:5','1:6'].map(m=>[m,473,BRICK.t[m][0].toFixed(2),BRICK.t[m][1].toFixed(3)])},
+{t:'1 m³ brickwork: modular brick',s:'IS 10067:1982, Table 4 (frog up)',h:['Mortar','Bricks','Cement bags','Sand m³'],r:['1:3','1:4','1:5','1:6'].map(m=>[m,517,BRICK.m[m][0].toFixed(2),BRICK.m[m][1].toFixed(3)]),n:'നാട്ടിലെ brick, laterite, solid block എന്നിവയുടെ അളവ് വ്യത്യാസപ്പെടും. അതിന് block calculator-ൽ യഥാർത്ഥ size നൽകുക.'},
+{t:'10 m² plaster',s:'IS 10067:1982, Table 7 (traditional brickwork)',h:['കനം, mix','Cement bags','Sand m³'],r:[12,15,20].flatMap(t=>['1:3','1:4','1:5','1:6'].map(m=>[t+' mm, '+m,PLAS[t][m][0].toFixed(2),PLAS[t][m][1].toFixed(3)])),n:'Joint നിറയ്ക്കാനുള്ളത് ഉൾപ്പെടും. Wastage വേറെ കൂട്ടുക.'},
+{t:'10 m² concrete flooring 1:2:4',s:'IS 10067:1982, Table 5 (neat cement finish ഉൾപ്പെടെ)',h:['കനം','Cement bags','Sand m³','Aggregate m³'],r:[['25 mm','1.89','0.103','0.206'],['40 mm','2.80','0.164','0.328'],['50 mm','3.35','0.21','0.42'],['75 mm','4.81','0.31','0.62']]}],
+loads:[
+{t:'Unit weight',s:'IS 875 (Part 1):1987, Table 1',h:['Material','kN/m³','kg/m³'],r:[['RCC, 1% steel','22.75–24.20','2310–2470'],['RCC, 2% steel','23.25–24.80','2370–2530'],['Plain concrete','22.00–23.50','2240–2400'],['Cement mortar / plaster','20.40','2080'],['Brick masonry, common burnt clay','18.85','1920'],['Granite rubble masonry','23.55','2400'],['Laterite stone','20.40–23.55','2080–2400'],['Granite stone','25.90–27.45','2640–2800'],['Marble stone','26.70','2720'],['Cement, OPC (loose)','14.10','1440']],n:'Design-ൽ RCC സാധാരണ 25 kN/m³ എടുക്കാറുണ്ട്. AAC, hollow block എന്നിവയ്ക്ക് manufacturer-ന്റെ density എടുക്കുക.'},
+{t:'Live load: residential, hostel',s:'IS 875 (Part 2):1987, Table 1',h:['ഉപയോഗം','UDL kN/m²','Point kN'],r:[['വീട്: rooms, kitchen','2.0','1.8'],['വീട്: toilet, bath','2.0',''],['വീട്: corridor, stair, store','3.0','4.5'],['വീട്: balcony','3.0','1.5 / m, പുറം അറ്റത്ത്'],['Hostel / hotel: bedroom','2.0','1.8'],['Hostel / hotel: dining','4.0','2.7'],['Hostel / hotel: store','5.0','4.5'],['Car garage (2.5 t വരെ)','2.5','9.0']]},
+{t:'Live load: മറ്റ് കെട്ടിടങ്ങൾ',s:'IS 875 (Part 2):1987, Table 1',h:['ഉപയോഗം','UDL kN/m²','Point kN'],r:[['Classroom','3.0','2.1'],['School / office corridor, stair','4.0','4.5'],['Office, separate store ഉണ്ട്','2.5','2.7'],['Office, separate store ഇല്ല','4.0','4.5'],['Hospital ward','2.0','1.8'],['Operation theatre, X-ray','3.0','4.5'],['Assembly, fixed seats','4.0',''],['Assembly, fixed seats ഇല്ലാതെ','5.0','3.6'],['Retail shop','4.0','3.6'],['Wholesale shop (കുറഞ്ഞത്)','6.0','4.5'],['Light industrial','5.0','4.5'],['Library stack','6.0 (2.2 m ഉയരം വരെ), പിന്നെ + 2.0 / m','4.5']]},
+{t:'Kerala: seismic, wind',s:'IS 1893 (Part 1):2016, IS 875 (Part 3):2015 Annex A',h:['കാര്യം','Value'],r:[['Seismic zone','Zone III, Z = 0.16'],['Basic wind speed: Thiruvananthapuram','39 m/s'],['Basic wind speed: Kozhikode','39 m/s']],n:'Zone VI ഉള്ള IS 1893:2025 BIS 2026 മാർച്ചിൽ പിൻവലിച്ചു; 2016 code ആണ് നിലവിൽ. മറ്റ് സ്ഥലങ്ങളിലെ wind speed code map-ൽ നിന്ന് എടുക്കുക. ചിലയിടത്ത് 33 m/s zone ഉണ്ട്.'}],
+arch:[
+{t:'Room-ന്റെ കുറഞ്ഞ അളവ്',s:'NBC 2016 Part 3, cl. 12 (secondary sources വഴി വായിച്ചത്)',h:['Room','Area m²','വീതി m'],r:[['Habitable room (ഒന്ന് മാത്രം / വലുത്)','9.5','2.4'],['രണ്ടാമത്തെ habitable room','7.5','2.1'],['Kitchen','5.0','1.8'],['Kitchen + dining','7.5','2.1']],n:'Ceiling height 2.75 m; beam-ന് താഴെ 2.4 m; AC room 2.4 m. NBC 2016 പിൻവലിച്ച് SP 7:2026 (NBCS 2026) 30.04.2026-ന് വന്നു. പുതിയതിലെ അളവുകൾ ഇവിടെ പരിശോധിച്ചിട്ടില്ല. Kerala-യിൽ permit-ന് KMBR / KPBR ആണ് ബാധകം.'},
+{t:'Toilet, stair, opening',s:'KMBR 2019 Rules 34, 35, 38, 39, 39A (2025 amendment ഉൾപ്പെടെ)',h:['കാര്യം','കുറഞ്ഞ / കൂടിയ അളവ്'],r:[['Bath','1.5 m², വശം 1.1 m'],['Latrine','1.1 m², വശം 1.0 m'],['Bath + WC','2.2 m², വശം 1.1 m'],['Bath / latrine height','2.10 m'],['Stair width','1.20 m'],['Tread / riser','കുറഞ്ഞത് 300 / കൂടിയത് 150 mm'],['Stair handrail','900 mm'],['Stair-ന് താഴെ headroom','2.2 m'],['Fire escape stair','വീതി 1.0 m, tread 250, riser 190 mm'],['Corridor','1.2 m'],['Exit door','Residential 0.75 m, മറ്റുള്ളവ 1.2 m'],['Terrace / balcony parapet','1.2 m, rail gap 100 mm-ൽ താഴെ']]},
+{t:'Furniture, circulation',s:'Neufert, Panero & Zelnik, NKBA മാർഗനിർദേശങ്ങൾ (code അല്ല)',h:['സ്ഥലം','mm'],r:[['ഒരാൾക്ക് നടക്കാൻ','760–900'],['രണ്ടുപേർ കടന്നുപോകാൻ','1100–1200'],['കട്ടിലിന്റെ വശത്ത്','700–900'],['Wardrobe-ന് മുന്നിൽ','900–1050'],['Dining chair പിന്നോട്ട് നീക്കാൻ','750–900'],['Dining: ഒരാൾക്ക് table വീതി','600'],['Sofa–coffee table','380–460'],['Kitchen aisle, ഒരാൾ','1065'],['Kitchen counter ഉയരം','850–915'],['Counter–wall cabinet','450–600'],['Stair comfort: 2R + T','600–640']]},
+{t:'Accessible design',s:'Harmonised Guidelines 2021; KMBR 2019 Rule 42',h:['കാര്യം','അളവ്'],r:[['Wheelchair തിരിയാൻ','1500 mm വ്യാസം'],['Door clear opening','900 mm'],['Ramp slope','1:12 വരെ; നീളം കൂടിയാൽ 1:15 / 1:20'],['Ramp width','1200 mm'],['Ramp landing (entrance)','1200 × 1500 mm']]},
+{t:'Light: window area',s:'NBC 2016 Part 3, cl. 20.1.2 (warm-humid)',h:['Room','Floor area-യുടെ'],r:[['Habitable room','1/6 (16.7%)'],['Kitchen','1/6 + 25% (20.8%)'],['Bath / WC','0.3 m², വശം 0.3 m-ൽ കുറയരുത്']]},
+{t:'Noon sun altitude',s:'Latitude-ൽ നിന്ന് കണക്കാക്കിയത് (declination 23.44°)',h:['സ്ഥലം','21 Dec (തെക്ക്)','21 Mar / 23 Sep','21 Jun (വടക്ക്)'],r:[['Thiruvananthapuram',8.52],['Kochi',9.97],['Kozhikode',11.26],['Kasaragod',12.5]].map(([n,l])=>[n,(90-l-23.44).toFixed(0)+'°',(90-l).toFixed(0)+'°',(90-23.44+l).toFixed(0)+'°']),n:'South window-ന് shade projection = window ഉയരം ÷ tan(altitude). ഡിസംബറിൽ 56° ആണെങ്കിൽ 1.2 m window-ന് ഏകദേശം 0.8 m.'},
+{t:'Paper size, scale',s:'ISO A series; ഷീറ്റിൽ കൊള്ളുന്ന വലുപ്പം m-ൽ, margin കുറയ്ക്കാതെ',h:['Sheet','mm','1:50','1:100','1:200'],k:'scroll',r:[['A0',841,1189],['A1',594,841],['A2',420,594],['A3',297,420],['A4',210,297]].map(([n,a,b])=>[n,a+' × '+b,...[50,100,200].map(s=>(a*s/1000).toFixed(0)+' × '+(b*s/1000).toFixed(0))])}],
+rules:[
+{t:'Yards, 10 m ഉയരം വരെ',s:'KMBR / KPBR Rule 26, Table 4 (2025)',h:['കെട്ടിടം','Front avg / min','Rear avg / min','Side avg / min'],k:'stack',r:[['A1, A2; F 200 m² വരെ','3.0 / 1.8 m','1.5 / 1.0 m','1.0 / 1.0 m'],['Small plot (125 m² വരെ), A1 / F 200 m² വരെ','1.8 / 1.2 m','1.0 / 0.5 m','0.6 / 0.6 m'],['F, 200 m²-ൽ കൂടുതൽ','3.0 / 3.0 m','1.5 / 1.5 m','1.0 / 1.0 m'],['B, C, E: 200–500 m²','5.0 / 3.0 m','2.0 / 1.5 m','2.0 / 1.5 m']],n:'10 m-ന് മുകളിൽ ഓരോ 3 m-നും ഭാഗത്തിനും 0.5 m കൂട്ടണം. Street-ൽ നിന്ന്: 6 m-ഉം കൂടിയതും / notified road 3 m, മറ്റുള്ളവ 2 m (Rule 23). 2026 ഓഗസ്റ്റിലെ ഭേദഗതി: 6 m-ൽ കുറഞ്ഞ un-notified road-ലെ single family വീടിന് front yard 2 m-ൽ കുറയരുത്.'},
+{t:'Coverage, FSI: Municipality / Corporation',s:'KMBR Rule 27, Table 6 (2025). Panchayat values വ്യത്യസ്തം',h:['Occupancy','Coverage %','FSI, fee ഇല്ലാതെ','FSI, fee-യോടെ'],r:[['A1 Residential','65','3','4 / 6'],['A2 Lodging','65','2.5','4'],['B School (HSS വരെ)','40','2.5','3'],['C Hospital','50','2.5','3.5'],['D Assembly','40','1.5','2.5'],['E Office','60','3','4'],['F Commercial','65','3','4 / 6']]},
+{t:'Flat parking',s:'Rule 29, Table 9 (2025)',h:['Dwelling unit area','Car spaces'],r:[['75 m² വരെ','2 unit-ന് 1'],['75–185 m²','1 unit-ന് 1'],['185–300 m²','1 unit-ന് 1.5'],['300 m²-ൽ കൂടുതൽ','1 unit-ന് 2']],n:'Car space 2.7 × 5.5 m (parallel 2.7 × 6.0 m). Visitors 15% അധികം. Car area-യുടെ 25% two-wheeler-ന് അധികം.'},
+{t:'Electric line-ൽ നിന്നുള്ള horizontal അകലം',s:'Rule 22(5), Table 2 (2025)',h:['Line','അകലം'],r:[['11 kV വരെ','1.2 m'],['11 kV-ന് മുകളിൽ, 33 kV വരെ','2.0 m'],['33 kV-ന് മുകളിൽ','2.0 m + ഓരോ 33 kV-നും 0.3 m']]}],
+units:[
+{t:'ഭൂമി',s:'International foot അനുസരിച്ച്',h:['ഒന്ന്','തുല്യം'],r:[['1 cent','40.469 m² = 435.6 ft²'],['1 are','100 m² = 2.471 cent'],['1 acre','100 cent = 4046.86 m²'],['1 hectare','2.471 acre = 247.1 cent'],['1 m²','10.764 ft²']]},
+{t:'നീളം, volume',s:'International foot അനുസരിച്ച്',h:['ഒന്ന്','തുല്യം'],r:[['1 inch','25.4 mm'],['1 ft','304.8 mm'],['1 m','3.281 ft'],['1 m³','35.315 ft³ = 1000 litre'],['1 brass (100 ft³)','2.832 m³'],['1 cement bag (50 kg)','0.0347 m³ = 1.23 ft³ (1440 kg/m³)'],['1 കോൽ (24 വിരൽ)','ഏകദേശം 720 mm (നാട്ടുനടപ്പ്, സ്ഥലഭേദം ഉണ്ടാകാം)']]},
+{t:'Load, stress',s:'g = 9.80665 m/s²',h:['ഒന്ന്','തുല്യം'],r:[['1 kN','101.97 kgf'],['1 tonne-force','9.807 kN'],['1 N/mm² (MPa)','10.197 kgf/cm² = 145 psi'],['1 kN/m²','101.97 kgf/m²'],['1 t/m² (SBC)','9.807 kN/m²']]}]
+};
+const SRC=[['IS 456:2000','https://law.resource.org/pub/in/bis/S03/is.456.2000.pdf','Tables, clauses scan-ൽ വായിച്ചു. Scan-ൽ Amendment 1, 2 ഉണ്ട്. Cube acceptance (Table 11) Amendment 4 (2013) പ്രകാരം, secondary source വഴി. മറ്റ് പിന്നീടുള്ള amendments പരിശോധിച്ചിട്ടില്ല. പുതിയ revision ഇതുവരെ പ്രസിദ്ധീകരിച്ചിട്ടില്ല.'],['IS 1786:2008','https://law.resource.org/pub/in/bis/S03/is.1786.2008.pdf','Bar weight, tolerance.'],['IS 10067:1982','https://law.resource.org/pub/in/bis/S03/is.10067.1982.pdf','Material constants.'],['IS 10262:2019','https://www.slideshare.net/slideshow/is-10262-2019-latest/250374487','Mix design tables, slideshare പകർപ്പിൽ നിന്ന്. BIS copy-യുമായി ഒത്തുനോക്കുക.'],['IS 875 Part 1','https://law.resource.org/pub/in/bis/S03/is.875.1.1987.pdf','Unit weight.'],['IS 875 Part 2','https://law.resource.org/pub/in/bis/S03/is.875.2.1987.pdf','Live load. പിന്നീടുള്ള amendments പരിശോധിച്ചിട്ടില്ല.'],['KMBR 2019','https://buildingpermit.lsgkerala.gov.in/Content/Rules/2019_kmbr.pdf','മൂല rules.'],['KMBR, KPBR amendment 2025','https://buildingpermit.lsgkerala.gov.in/Content/Rules/KBR2025.pdf','G.O.(P) 53/2025, 54/2025, gazette-ൽ വായിച്ചു.'],['2026 ഓഗസ്റ്റ് ഭേദഗതി','https://whitelandjose-del.github.io/building-rule-calculator/','G.O.(P) 36/2026, 37/2026: Building Rule calculator-ലെ gazette notes-ൽ നിന്ന്.'],['IS 1893 status','https://strucora.in/is-codes/seismic-zone-map-of-india','2025 revision പിൻവലിച്ചത്, Zone III.'],['NBC room sizes','https://www.chippy.tools/building-codes/in/rooms/minimum-room-heights/','NBC 2016 അളവുകൾ; kitchen അളവുകൾക്ക് infralens.in, track2training.org.'],['Space standards','https://www.studiomatrx.org/students/space-planning-ergonomics/space-standards-and-clearances','Furniture clearances.']];
+const TICK=['Drawing revision നമ്പർ site copy-യുമായി ഒത്തുനോക്കി','Formwork line, level, plumb, props, bracing പരിശോധിച്ചു','Joints leak-proof; form oil അടിച്ചു; അകം വൃത്തിയാക്കി','Bar dia, എണ്ണം, spacing drawing പ്രകാരം','Lap length, stagger ശരിയാണ്','Cover block: concrete-ന്റെ അതേ strength അല്ലെങ്കിൽ PVC, ശരിയായ കനം','Chairs വച്ച് top steel ഉയരത്തിൽ നിർത്തി','Conduit, sleeve, sunken slab, openings ഉറപ്പിച്ചു','Beam–column joint-ൽ ties ഉണ്ട്','Cement ബാഗിന്റെ തീയതി, aggregate, വെള്ളം പരിശോധിച്ചു','Vibrator, spare needle, വൈദ്യുതി / fuel തയ്യാർ','Cube moulds, slump cone തയ്യാർ; sample എണ്ണം തീരുമാനിച്ചു','1.5 m-ൽ കൂടുതൽ free fall ഒഴിവാക്കാൻ ക്രമീകരണം','Construction joint സ്ഥാനം തീരുമാനിച്ചു','മഴ വന്നാൽ മൂടാൻ sheet തയ്യാർ','Helmet, edge protection, ladder സുരക്ഷ പരിശോധിച്ചു','Curing ആരുടെ ചുമതല, എത്ര ദിവസം എന്ന് നിശ്ചയിച്ചു','Pour card / engineer approval ഒപ്പിട്ടു'];
+
+/* ---------- calculators ---------- */
+const mixes=['1:3','1:4','1:5','1:6'],row=(a,b,c='')=>`<div><span>${a}</span><b class="${c}">${b}</b></div>`;
+const need=(...x)=>x.every(n=>Number.isFinite(n)&&n>0);
+const C=[
+{id:'conc',t:'Concrete',s:'IS 10067:1982, Table 2',f:[['l','നീളം m',5],['b','വീതി m',4],['d','കനം mm',120],['n','എണ്ണം',1],['mix','Mix','1:1.5:3',Object.keys(CONC)],['w','Wastage / crushed metal %',7]],
+ go(v){if(!need(v.l,v.b,v.d,v.n)||!(v.w>=0))return;const q=v.l*v.b*v.d/1000*v.n,c=CONC[v.mix],k=1+v.w/100;return row('Concrete',f(q,3)+' m³')+row('Cement',f(q*c[0]*k,1)+' bags')+row('Sand',f(q*c[1]*k)+' m³')+row('Aggregate',f(q*c[2]*k)+' m³')+row('Sand / aggregate, ft³',f(q*c[1]*k*35.315,0)+' / '+f(q*c[2]*k*35.315,0))},n:'IS 10067 crushed metal-ന് 5–7% കൂട്ടാൻ പറയുന്നു; അതാണ് തുടക്കത്തിലെ 7%.'},
+{id:'bar',t:'Bar weight',s:'IS 1786:2008, Table 1',f:[['d','Dia mm','12',Object.keys(BAR)],['l','ഒരു bar-ന്റെ നീളം m',12],['n','എണ്ണം',10],['r','Rate, Rs / kg (വേണമെങ്കിൽ)','']],
+ go(v){if(!need(v.l,v.n))return;const m=BAR[v.d][1],w=m*v.l*v.n;return row('ഒരു മീറ്ററിന്',m+' kg')+row('മൊത്തം',f(w)+' kg')+row('Area',f(BAR[v.d][0]*v.n,0)+' mm²')+(v.r>0?row('തുക','Rs '+f(w*v.r,0)):'')}},
+{id:'lap',t:'Ld, lap',s:'IS 456:2000, cl. 26.2.1, 26.2.5.1',f:[['d','Dia mm','16',['8','10','12','16','20','25','28','32','36']],['g','Concrete','25',['20','25','30','35','40'],'M'],['y','Steel','500',['415','500','550'],'Fe ']],
+ go(v){const d=+v.d,L=ld(d,v.g,v.y),r=x=>f(Math.ceil(x/5)*5,0)+' mm',lc=L/1.25;return row('Ld, tension',r(L)+` (${f(L/d,0)}φ)`)+row('Lap: beam, slab (flexural)',r(Math.max(L,30*d)))+row('Lap: direct tension',r(Math.max(2*L,30*d)))+row('Lap: column (compression)',r(Math.max(lc,24*d)))},n:'Top bar-ന് cover 2φ-ൽ കുറവാണെങ്കിൽ, അല്ലെങ്കിൽ corner lap-ന്, tension lap × 1.4; രണ്ടും ഉണ്ടെങ്കിൽ × 2.0. വ്യത്യസ്ത dia ആണെങ്കിൽ ചെറിയ bar.'},
+{id:'wall',t:'Brick, block',s:'IS 10067:1982 (brick); block: size-ൽ നിന്ന്',f:[['l','ചുമർ നീളം m',5],['h','ഉയരം m',3],['t','കനം mm',200],['o','Openings m²',2.1],['k','തരം','c',{c:'Block / laterite (size താഴെ)',t:'Traditional brick (IS)',m:'Modular brick (IS)'}],['mix','Mortar','1:6',mixes],['a','Block നീളം mm',390],['b','Block ഉയരം mm',190],['w','Wastage %',5]],
+ go(v){if(!need(v.l,v.h,v.t)||!(v.o>=0)||!(v.w>=0))return;const area=v.l*v.h-v.o;if(area<=0)return'<span class="bad">Openings ചുമരിനേക്കാൾ വലുതാണ്.</span>';const q=area*v.t/1000,k=1+v.w/100;let n,c,s;if(v.k==='c'){if(!need(v.a,v.b))return;const N=area/((v.a+10)*(v.b+10)/1e6),m=q-N*v.a*v.b*v.t/1e9;n=N;c=m*MORT[v.mix][0];s=m*MORT[v.mix][1]}else{const x=BRICK[v.k];n=q*x.n;c=q*x[v.mix][0];s=q*x[v.mix][1]}return row('ചുമർ',f(area)+' m², '+f(q)+' m³')+row('എണ്ണം',f(Math.ceil(n*k),0))+row('Cement',f(c*k,1)+' bags')+row('Sand',f(s*k)+' m³')},n:'Block കണക്കിൽ 10 mm joint, block-ന്റെ കനം = ചുമരിന്റെ കനം. Brick-ന് 1 brick-ഉം കൂടിയ കനവും എടുത്ത constants ആണ്.'},
+{id:'plas',t:'Plaster',s:'IS 10067:1982, Table 7',f:[['a','Area m²',100],['t','കനം mm','12',['12','15','20']],['mix','Mix','1:4',mixes],['w','Wastage %',10]],
+ go(v){if(!need(v.a)||!(v.w>=0))return;const p=PLAS[v.t][v.mix],k=v.a/10*(1+v.w/100);return row('Cement',f(p[0]*k,1)+' bags')+row('Sand',f(p[1]*k)+' m³')+row('Sand',f(p[1]*k*35.315,0)+' ft³')}},
+{id:'tile',t:'Tile',s:'Area കണക്ക്',f:[['a','Area m²',30],['l','Tile നീളം mm',600],['b','Tile വീതി mm',600],['w','Wastage %',8],['p','ഒരു box-ൽ എത്ര',4]],
+ go(v){if(!need(v.a,v.l,v.b)||!(v.w>=0))return;const n=Math.ceil(+(v.a*(1+v.w/100)/(v.l*v.b/1e6)).toFixed(6));return row('Tiles',f(n,0))+(v.p>0?row('Boxes',f(Math.ceil(n/v.p),0)):'')+row('1 ft² = 0.0929 m²; area',f(v.a*10.7639,0)+' ft²')}},
+{id:'stair',t:'Stair',s:'KMBR / KPBR Rule 35; 2R + T: Neufert',f:[['h','Floor to floor mm',3150],['r','വേണ്ട riser mm',150],['t','Tread mm',300],['g','Flights','2',['1','2','3']]],
+ go(v){if(!need(v.h,v.r,v.t))return;const n=Math.ceil(v.h/v.r-1e-9),R=v.h/n,c=2*R+v.t,ok=R<=150.01&&v.t>=300;return row('Risers',n+' × '+f(R,1)+' mm')+row('Treads',n-(+v.g))+row('ഒരു flight-ന്റെ going (കൂടിയത്)',f((Math.ceil(n/v.g)-1)*v.t/1000)+' m')+row('2R + T',f(c,0)+' mm',c>=600&&c<=640?'good':'bad')+row('Riser ≤ 150, tread ≥ 300',ok?'ശരി':'പരിധിക്ക് പുറത്ത്',ok?'good':'bad')}},
+{id:'land',t:'ഭൂമി',s:'1 cent = 40.4686 m²',f:[['x','അളവ്',5],['u','Unit','40.468564',{'40.468564':'cent','100':'are','1':'m²','0.09290304':'ft²','4046.8564':'acre','10000':'hectare'}]],
+ go(v){if(!need(v.x))return;const m=v.x*v.u;return row('cent',f(m/40.468564,3))+row('are',f(m/100,3))+row('m²',f(m))+row('ft²',f(m*10.76391,1))+row('acre',f(m/4046.8564,4))}},
+{id:'plot',t:'Plot area',s:'നാല് വശം + ഒരു diagonal (Heron)',f:[['a','AB m',15],['b','BC m',20],['c','CD m',14],['d','DA m',21],['e','Diagonal AC m',25]],
+ go(v){if(!need(v.a,v.b,v.c,v.d,v.e))return;const H=(x,y,z)=>{const s=(x+y+z)/2;return s*(s-x)*(s-y)*(s-z)},p=H(v.a,v.b,v.e),q=H(v.c,v.d,v.e);if(p<=0||q<=0)return'<span class="bad">ഈ അളവുകൾ കൊണ്ട് triangle ഉണ്ടാകില്ല. Tape reading പരിശോധിക്കുക.</span>';const m=Math.sqrt(p)+Math.sqrt(q);return row('Area',f(m)+' m²')+row('cent',f(m/40.468564,3))+row('are',f(m/100,3))},n:'Diagonal plot-ന്റെ അകത്തുകൂടി പോകണം (B, D അതിന്റെ ഇരുവശത്തും).'},
+{id:'cube',t:'Cube test',s:'IS 456:2000, Table 11 (Amendment 4)',f:[['g','Grade','25',['15','20','25','30','35','40'],'M'],['s','Std. deviation (അറിയാമെങ്കിൽ)',''],['a','Sample 1 N/mm²',29],['b','Sample 2',28.5],['c','Sample 3',30],['d','Sample 4',27.5],['p','150 mm cube load kN',650]],
+ go(v){const x=[v.a,v.b,v.c,v.d];if(!need(...x))return;const k=+v.g,m=x.reduce((a,b)=>a+b)/4,lim=k+Math.max(3,v.s>0?Math.round(.825*v.s*2)/2:0),lo=Math.min(...x),o1=m>=lim,o2=lo>=k-3;return row('Mean '+f(m)+', വേണ്ടത് '+f(lim,1),o1?'Pass':'Fail',o1?'good':'bad')+row('ഏറ്റവും കുറവ് '+f(lo)+', വേണ്ടത് '+(k-3),o2?'Pass':'Fail',o2?'good':'bad')+(v.p>0?row(f(v.p,0)+' kN ÷ 22,500 mm²',f(v.p/22.5,1)+' N/mm²'):'')},n:'ഓരോ sample-ഉം 3 cubes-ന്റെ 28 ദിവസ ശരാശരി. Mean, തുടർച്ചയായ 4 samples-ന്റേത്.'},
+{id:'mix',t:'Trial mix',s:'IS 10262:2019; IS 456:2000',f:[['g','Grade','25',['20','25','30','35','40'],'M'],['r','w/c ratio',.48],['m','Aggregate mm','20',['10','20','40']],['z','Sand zone','2',{1:'I',2:'II',3:'III',4:'IV'}],['s','Slump mm',100],['p','Admixture water കുറവ് %',15],['c','SG cement',3.15],['f','SG sand',2.65],['a','SG aggregate',2.74]],
+ go(v){if(!need(v.r,v.s,v.c,v.f,v.a)||!(v.p>=0))return;const k=+v.g,[S,X]=k<30?[4,5.5]:[5,6.5],W={10:208,20:186,40:165}[v.m]*(1+.03*(v.s-50)/25)*(1-v.p/100),ce=W/v.r,air={10:.015,20:.01,40:.008}[v.m],pc={10:[.48,.5,.52,.54],20:[.6,.62,.64,.66],40:[.69,.71,.72,.73]}[v.m][v.z-1]+(.5-v.r)/.05*.01,vol=1-air-ce/v.c/1000-W/1000,ca=vol*pc*v.a*1000,fa=vol*(1-pc)*v.f*1000;if(vol<=0)return;return row('Target strength',f(Math.max(k+1.65*S,k+X),1)+' N/mm²')+row('Water',f(W,0)+' kg')+row('Cement',f(ce,0)+' kg',ce>450||ce<300?'bad':'')+row('Sand',f(fa,0)+' kg')+row('Aggregate',f(ca,0)+' kg')+row('Ratio by weight','1 : '+f(fa/ce)+' : '+f(ca/ce))},n:'1 m³-ന്, SSD aggregate, angular metal. ഇത് trial-ന്റെ തുടക്കം മാത്രം; lab trial, cube result ഇല്ലാതെ site-ൽ ഉപയോഗിക്കരുത്. Cement 300–450 kg-ന് പുറത്തായാൽ ചുവപ്പിൽ കാണിക്കും. Exposure table-ലെ min cement, max w/c പാലിക്കുക. Admixture-ന്റെ volume കണക്കിൽ എടുത്തിട്ടില്ല.'},
+{id:'tank',t:'Tank',s:'Volume കണക്ക്',f:[['k','ആകൃതി','r',{r:'Rectangular',c:'Circular'}],['l','നീളം / വ്യാസം m',2],['b','വീതി m (rectangular)',1.5],['h','വെള്ളത്തിന്റെ ഉയരം m',1.5],['p','ആളുകൾ',5],['q','ഒരാൾക്ക് litre / ദിവസം',135]],
+ go(v){if(!need(v.l,v.h)||(v.k==='r'&&!need(v.b)))return;const q=(v.k==='r'?v.l*v.b:Math.PI*v.l**2/4)*v.h*1000;return row('Capacity',f(q,0)+' litre')+row('വെള്ളത്തിന്റെ ഭാരം',f(q*9.807/1000,1)+' kN')+(need(v.p,v.q)?row('എത്ര ദിവസത്തേക്ക്',f(q/(v.p*v.q),1)):'')},n:'135 litre തുടക്കത്തിലെ അനുമാനം മാത്രം; project-ന്റെ ആവശ്യം അനുസരിച്ച് മാറ്റുക.'},
+{id:'slope',t:'Slope',s:'Drain, ramp, roof',f:[['l','Horizontal നീളം m',10],['x','Slope 1 in',100]],
+ go(v){if(!need(v.l,v.x))return;return row('Fall',f(v.l/v.x*1000,1)+' mm')+row('Percent',f(100/v.x)+' %')+row('കോൺ',f(Math.atan(1/v.x)*180/Math.PI)+'°')}},
+{id:'ft',t:'ft-in',s:'1 inch = 25.4 mm',f:[['a','ft',10],['b','inch',6],['m','m → ft-in',3.2]],
+ go(v){let o='';if(v.a>=0||v.b>=0){const m=((v.a||0)*12+(v.b||0))*.0254;o+=row('ft-in → m',f(m,3)+' m')}if(v.m>0){let e=Math.round(v.m/.0254*8)/8;o+=row('m → ft-in',Math.floor(e/12)+"' "+f(e%12,3)+'"')}return o}}
+];
+
+/* ---------- views ---------- */
+const V=[['home','Home'],['calc','Calculator'],['concrete','Concrete'],['steel','Steel'],['masonry','Masonry'],['loads','Loads'],['arch','Architecture'],['rules','Kerala rules'],['units','Units'],['check','Checklist'],['sources','Sources']];
+const table=(t,i,v)=>`<h3 id="t-${v}-${i}">${esc(t.t)}</h3><p class="src">${esc(t.s)}</p><div class="${t.k==='scroll'?'scroll':''}"><table ${t.id?`id="${t.id}"`:''} class="${t.k==='stack'?'stack':''}"><thead><tr>${t.h.map((h,j)=>`<th class="${j?'':'name'}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map((c,j)=>`<td class="${j?'':'name'}" data-l="${esc(t.h[j])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.n?`<p class="note">${esc(t.n)}</p>`:''}`;
+const field=(c,[k,l,d,o,pre=''])=>{const id=`k-${c.id}-${k}`;if(!o)return`<label for="${id}">${esc(l)}<input id="${id}" type="number" inputmode="decimal" step="any" value="${d}"></label>`;const e=Array.isArray(o)?o.map(x=>[x,pre+x]):Object.entries(o);return`<label for="${id}">${esc(l)}<select id="${id}">${e.map(([a,b])=>`<option value="${a}"${a===String(d)?' selected':''}>${esc(b)}</option>`).join('')}</select></label>`};
+const LEAD={concrete:'Concrete',steel:'Reinforcement',masonry:'Masonry, plaster, flooring',loads:'Loads',arch:'Architecture',rules:'Kerala building rules',units:'Units'};
+const HOME=`<div class="hero"><div><svg viewBox="0 0 360 300" role="img" aria-label="Slab, beam, column, footing എന്നിവയുടെ nominal cover">
+<g fill="var(--conc)"><path d="M20 40H340V66H20z"/><path d="M130 66H340V112H130z"/><path d="M130 66H182V236H130z"/><path d="M72 236H240V270H72z"/></g>
+<g fill="none" stroke="var(--bar)" stroke-width="3"><path d="M26 59H334"/><path d="M190 104H334M190 74H334"/><path d="M139 48V262M173 48V262"/><path d="M80 262H232"/></g>
+<g stroke="var(--bar)" stroke-width="1.5"><path d="M139 124H173M139 146H173M139 168H173M139 190H173M139 212H173M214 74V104M244 74V104M274 74V104M304 74V104"/></g>
+<path d="M0 236H72M240 236H360" stroke="var(--mut)" stroke-width="2"/>
+<text x="20" y="28" id="sv-s"></text><text x="200" y="134" id="sv-b"></text><text x="190" y="184" id="sv-c"></text><text x="72" y="291" id="sv-f"></text></svg></div>
+<div><h2>Cover എത്ര വേണം?</h2><p class="src">IS 456:2000, Tables 5, 16; cl. 26.4.2. Nominal cover, link / stirrup ഉൾപ്പെടെ.</p><div class="chips" id="ex">${EXPO.map((e,i)=>`<button data-i="${i}">${e[0]}</button>`).join('')}</div><div class="key" id="exk"></div>
+<p class="note">Column-ന് main bar-ൽ നിന്ന് കുറഞ്ഞത് 40 mm; 200 mm-ഉം താഴെയും വീതിയും 12 mm വരെ bar-ഉം ആണെങ്കിൽ 25 mm ആകാം. ഒരു bar-നും cover അതിന്റെ dia-യിൽ കുറയരുത്.</p></div></div>
+<h3>വേഗത്തിൽ</h3><div class="chips">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>`;
+$('views').innerHTML=V.map(([v])=>`<section id="v-${v}" hidden>${
+ v==='home'?HOME:
+ v==='calc'?`<h2>Calculator</h2><div class="chips" id="cs">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>${C.map(c=>`<div id="p-${c.id}" hidden><h3>${c.t}</h3><p class="src">${c.s}</p><div class="calc"><div class="f">${c.f.map(x=>field(c,x)).join('')}</div><div class="out" id="o-${c.id}" aria-live="polite"></div></div>${c.n?`<p class="note">${c.n}</p>`:''}</div>`).join('')}`:
+ v==='check'?`<h2>Concreting-ന് മുമ്പ്</h2><p class="src">Site practice; cover block, free fall, curing IS 456:2000 പ്രകാരം. Tick ഈ phone-ൽ മാത്രം save ആകും.</p><p><b id="tc"></b></p><div class="tick">${TICK.map((t,i)=>`<label for="tk-${i}"><input type="checkbox" id="tk-${i}"><span>${t}</span></label>`).join('')}</div><p><button id="tr">പുതിയ pour: എല്ലാം മായ്ക്കുക</button></p>`:
+ v==='sources'?`<h2>Sources</h2><p class="note">പരിശോധിച്ചത് 25 Dec 2026.</p><table class="stack"><thead><tr><th>Source</th><th>എന്ത്</th></tr></thead><tbody>${SRC.map(s=>`<tr><td data-l="Source"><a href="${s[1]}">${s[0]}</a></td><td data-l="എന്ത്">${s[2]}</td></tr>`).join('')}</tbody></table>`:
+ `<h2>${LEAD[v]}</h2>${v==='rules'?`<p class="note">സാധാരണ വേണ്ട values മാത്രം. പൂർണ്ണ കണക്കിനും Panchayat (KPBR) values-നും Building Rule calculator ഉപയോഗിക്കുക.</p><p><a class="go" href="https://whitelandjose-del.github.io/building-rule-calculator/">Building Rule calculator</a><a class="go" href="https://whitelandjose-del.github.io/building-rule-calculator/handbook.html">Handbook</a></p>`:''}${T[v].map((t,i)=>table(t,i,v)).join('')}`}</section>`).join('');
+$('nav').innerHTML=V.map(([v,n])=>`<a href="#${v}">${n}</a>`).join('');
+
+/* cover diagram */
+let ex=store.get('ex',1);if(!EXPO[ex])ex=1;
+const drawEx=()=>{const e=EXPO[ex],c=e[4];document.querySelectorAll('#ex button').forEach((b,i)=>b.setAttribute('aria-pressed',i===ex));
+$('sv-s').textContent='Slab '+c+' mm'+(ex===0?' (bar 12 mm വരെ: 15)':'');$('sv-b').textContent='Beam '+c+' mm';$('sv-c').textContent='Column '+Math.max(40,c)+' mm';$('sv-f').textContent='Footing '+Math.max(50,c)+' mm';
+$('exk').innerHTML=`<div><b>M${e[3]}</b><span>കുറഞ്ഞ grade</span></div><div><b>${e[1]} kg</b><span>കുറഞ്ഞ cement / m³</span></div><div><b>${e[2].toFixed(2)}</b><span>കൂടിയ w/c</span></div>`;
+document.querySelectorAll('#expo tbody tr').forEach((r,i)=>r.classList.toggle('on',i===ex))};
+$('ex').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ex=+b.dataset.i;store.set('ex',ex);drawEx()}});drawEx();
+
+/* calculators */
+const saved=store.get('in',{});for(const[i,v]of Object.entries(saved)){const e=$(i);if(e&&i.startsWith('k-')){const o=e.value;e.value=v;if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=o}}
+const run=c=>{const v={};for(const[k,,,o]of c.f){const e=$(`k-${c.id}-${k}`);v[k]=o?e.value:e.value===''?NaN:+e.value}$('o-'+c.id).innerHTML=c.go(v)||'<span>എല്ലാ അളവുകളും ശരിയായി നൽകുക.</span>'};
+C.forEach(run);
+$('v-calc').addEventListener('input',e=>{const c=C.find(c=>e.target.id.startsWith('k-'+c.id+'-'));if(!c)return;saved[e.target.id]=e.target.value;store.set('in',saved);run(c)});
+const pick=id=>{store.set('c',id);C.forEach(c=>$('p-'+c.id).hidden=c.id!==id);document.querySelectorAll('#cs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.calc===id))};
+pick(C.some(c=>c.id===store.get('c'))?store.get('c'):'conc');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-calc]');if(b){pick(b.dataset.calc);$('q').value='';location.hash='calc';show()}});
+
+/* checklist */
+const ticks=store.get('t',{});const cnt=()=>$('tc').textContent=TICK.filter((_,i)=>$('tk-'+i).checked).length+' / '+TICK.length+' കഴിഞ്ഞു';
+TICK.forEach((_,i)=>$('tk-'+i).checked=!!ticks[i]);cnt();
+$('v-check').addEventListener('change',()=>{TICK.forEach((_,i)=>ticks[i]=$('tk-'+i).checked);store.set('t',ticks);cnt()});
+$('tr').addEventListener('click',()=>{TICK.forEach((_,i)=>{$('tk-'+i).checked=false;ticks[i]=false});store.set('t',ticks);cnt()});
+
+/* routing, search */
+let goal='';
+const show=()=>{const h=location.hash.slice(1),v=V.some(x=>x[0]===h)?h:'home',s=$('q').value.trim().length>1;document.body.classList.toggle('home',v==='home'&&!s);V.forEach(([x])=>$('v-'+x).hidden=s||x!==v);$('res').hidden=!s;document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+v&&!s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(goal&&!s){$(goal)?.scrollIntoView();goal=''}};
+addEventListener('hashchange',show);
+$('nav').addEventListener('click',()=>{$('q').value='';show()});
+const IDX=[...C.map(c=>({a:c.t+' calculator',b:c.f.map(x=>x[1]).join(', '),c:c.id})),...Object.entries(T).flatMap(([v,ts])=>ts.flatMap((t,i)=>t.r.map(r=>({a:r.map((x,j)=>j?t.h[j]+': '+x:x).join(' · '),b:t.t+' ('+t.s+')',v,g:`t-${v}-${i}`})))),...TICK.map(t=>({a:t,b:'Checklist',v:'check'}))].map(x=>({...x,z:(x.a+' '+x.b).toLowerCase()}));
+let hits=[];
+$('q').addEventListener('input',()=>{const w=$('q').value.toLowerCase().trim().split(/\s+/);const ph=w.join(' ');hits=IDX.filter(x=>w.every(y=>x.z.includes(y))).map(x=>({x,p:x.a.toLowerCase().startsWith(ph)?0:x.a.toLowerCase().includes(ph)?1:x.z.includes(ph)?2:3})).sort((a,b)=>a.p-b.p).map(o=>o.x).slice(0,40);$('res').innerHTML='<h2>'+(hits.length?hits.length+(hits.length===40?'+':'')+' ഫലങ്ങൾ':'ഒന്നും കിട്ടിയില്ല. English technical term ഉപയോഗിച്ച് നോക്കൂ.')+'</h2>'+hits.map((x,i)=>`<button data-h="${i}">${esc(x.a)}<small>${esc(x.b)}</small></button>`).join('');show()});
+$('res').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;const x=hits[b.dataset.h];$('q').value='';if(x.c)pick(x.c);else goal=x.g||'';const n=x.c?'calc':x.v;if(location.hash==='#'+n)show();else location.hash=n});
+show();
+}
+</script>
+<script>
+{
+const VERSION='0.1 trial, 25 Dec 2026',el=i=>document.getElementById(i);
+el('ver').textContent='Version '+VERSION+'.';
+const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let later=false;try{later=localStorage.getItem('rr-noinst')==='1'}catch{}
+let ask=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;if(!later)el('ins').hidden=false});
+addEventListener('appinstalled',()=>el('ins').hidden=true);
+el('insgo').addEventListener('click',async()=>{if(!ask)return;ask.prompt();await ask.userChoice;ask=null;el('ins').hidden=true});
+el('insno').addEventListener('click',()=>{el('ins').hidden=true;try{localStorage.setItem('rr-noinst','1')}catch{}});
+if(!app&&!later&&/iPhone|iPad/.test(navigator.userAgent)){el('inst').textContent='iPhone-ൽ install ചെയ്യാൻ: Safari-യിൽ Share അമർത്തി Add to Home Screen തിരഞ്ഞെടുക്കുക. പിന്നെ range ഇല്ലാതെയും കിട്ടും.';el('insgo').hidden=true;el('ins').hidden=false}
+if('serviceWorker'in navigator){
+ const had=!!navigator.serviceWorker.controller;let go=false;
+ const offer=w=>{el('upd').hidden=false;el('updgo').onclick=()=>{go=true;w.postMessage('skip')}};
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(go)location.reload()});
+ navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{
+  if(r.waiting&&had)offer(r.waiting);
+  r.addEventListener('updatefound',()=>{const w=r.installing;w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)offer(w)})});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})});
+  return navigator.serviceWorker.ready}).then(()=>el('off').textContent='Offline ആയി ഉപയോഗിക്കാൻ തയ്യാർ.').catch(()=>{});
+}
+}
+</script>
+</body></html>
