@@ -9,7 +9,7 @@ Static site with no build step. Host the main branch root with GitHub Pages.
 2. Change `VERSION` in `index.html` and `CACHE` in `sw.js`. Phones offer the update only when `sw.js` changes.
 
 ## Before giving it to all members
-- Check the room sizes against SP 7:2026. The app has the NBC 2016 sizes.
+- Room sizes and window areas are from NBC 2016 and labelled as the old code in the app. Not checked against SP 7:2026.
 - Done 25 Dec 2026: IS 10262:2019 tables checked against the full text; the BIS site lists no amendments.
 - Live loads for residential and educational buildings follow SP 7:2026, Table 1. Other occupancies still follow IS 875 (Part 2):1987. The SP 7 garage rows for stacked parking are not in.
 - Check amendments to IS 456 after No. 2 (only the Table 11 change is in) and to IS 875.
