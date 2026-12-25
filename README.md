@@ -11,6 +11,7 @@ Static site with no build step. Host the main branch root with GitHub Pages.
 ## Before giving it to all members
 - Check the room sizes against SP 7:2026. The app has the NBC 2016 sizes.
 - Done 25 Dec 2026: IS 10262:2019 tables checked against the full text; the BIS site lists no amendments.
+- Live loads for residential and educational buildings follow SP 7:2026, Table 1. Other occupancies still follow IS 875 (Part 2):1987. The SP 7 garage rows for stacked parking are not in.
 - Check amendments to IS 456 after No. 2 (only the Table 11 change is in) and to IS 875.
 - Get LENSFED's permission to use its logo.
 
