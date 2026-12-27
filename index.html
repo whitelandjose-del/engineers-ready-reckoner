@@ -47,6 +47,7 @@ tr.on td{background:var(--soft);font-weight:600}
 .tick label{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:flex-start}.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:#8f3a24}
 #res button{display:block;width:100%;text-align:start;margin:8px 0;line-height:1.4}#res small{display:block;color:var(--mut);font-size:14px}
 .go{display:inline-block;background:var(--head);color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;margin:6px 8px 6px 0}
+article{padding-block:18px;border-bottom:1px solid var(--line)}article h3{margin:2px 0 4px}article p{margin:6px 0;max-width:70ch}.tip{background:var(--soft);border-radius:8px;padding:10px 14px}.new{background:var(--soft);color:var(--link);font-weight:600;border-radius:5px;padding:0 8px}.lk a{display:inline-block;padding:8px 14px 8px 0}td small{display:block;color:var(--mut);font-size:13px}
 footer{border-top:1px solid var(--line);padding-block:18px 40px;font-size:15px}
 @media(max-width:700px){.hero,.calc{grid-template-columns:minmax(0,1fr);gap:16px}nav a{padding:9px 10px}}
 @media(max-width:600px){h1{font-size:25px}.brand img{width:68px;height:68px}header{padding-top:14px}body:not(.home) header p{display:none}nav{gap:2px;padding-block:10px}nav a{padding:9px 8px;font-size:14px}.scroll th.name{background:var(--soft)!important}table{font-size:14px}th,td{padding:8px 6px}.scroll .name{position:sticky;inset-inline-start:0;width:36vw;background:var(--bg)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mut)}.stack td:empty{display:none}}
@@ -156,7 +157,7 @@ const C=[
 ];
 
 /* ---------- views ---------- */
-const V=[['home','Home'],['calc','Calculator'],['concrete','Concrete'],['steel','Steel'],['masonry','Masonry'],['loads','Loads'],['arch','Architecture'],['rules','Kerala rules'],['units','Units'],['check','Checklist'],['sources','Sources']];
+const V=[['home','Home'],['latest','Latest news'],['prices','Material prices'],['calc','Calculator'],['concrete','Concrete'],['steel','Steel'],['masonry','Masonry'],['loads','Loads'],['arch','Architecture'],['rules','Kerala rules'],['units','Units'],['check','Checklist'],['sources','Sources']];
 const table=(t,i,v)=>`<h3 id="t-${v}-${i}">${esc(t.t)}</h3><p class="src">${esc(t.s)}</p><div class="${t.k==='scroll'?'scroll':''}"><table ${t.id?`id="${t.id}"`:''} class="${t.k==='stack'?'stack':''}"><thead><tr>${t.h.map((h,j)=>`<th class="${j?'':'name'}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map((c,j)=>`<td class="${j?'':'name'}" data-l="${esc(t.h[j])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.n?`<p class="note">${esc(t.n)}</p>`:''}`;
 const field=(c,[k,l,d,o,pre=''])=>{const id=`k-${c.id}-${k}`;if(!o)return`<label for="${id}">${esc(l)}<input id="${id}" type="number" inputmode="decimal" step="any" value="${d}"></label>`;const e=Array.isArray(o)?o.map(x=>[x,pre+x]):Object.entries(o);return`<label for="${id}">${esc(l)}<select id="${id}">${e.map(([a,b])=>`<option value="${a}"${a===String(d)?' selected':''}>${esc(b)}</option>`).join('')}</select></label>`};
 const LEAD={concrete:'Concrete',steel:'Reinforcement',masonry:'Masonry, plaster, flooring',loads:'Loads',arch:'Architecture',rules:'Kerala building rules',units:'Units'};
@@ -168,9 +169,13 @@ const HOME=`<div class="hero"><div><svg viewBox="0 0 360 300" role="img" aria-la
 <text x="20" y="28" id="sv-s"></text><text x="200" y="134" id="sv-b"></text><text x="190" y="184" id="sv-c"></text><text x="72" y="291" id="sv-f"></text></svg></div>
 <div><h2>Cover എത്ര വേണം?</h2><p class="src">IS 456:2000, Tables 5, 16; cl. 26.4.2. Nominal cover, link / stirrup ഉൾപ്പെടെ.</p><div class="chips" id="ex">${EXPO.map((e,i)=>`<button data-i="${i}">${e[0]}</button>`).join('')}</div><div class="key" id="exk"></div>
 <p class="note">Column-ന് main bar-ൽ നിന്ന് കുറഞ്ഞത് 40 mm; 200 mm-ഉം താഴെയും വീതിയും 12 mm വരെ bar-ഉം ആണെങ്കിൽ 25 mm ആകാം. ഒരു bar-നും cover അതിന്റെ dia-യിൽ കുറയരുത്.</p></div></div>
-<h3>വേഗത്തിൽ</h3><div class="chips">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>`;
+<p><a class="go" href="#latest">Latest in construction world</a><a class="go" href="#prices">കേരളത്തിലെ material prices</a></p><h3>വേഗത്തിൽ</h3><div class="chips">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>`;
+const PRICES=`<h2>കേരളത്തിലെ material prices (₹)</h2><p class="src" id="pd">വിലകൾ എടുക്കുന്നു…</p><table><thead><tr><th>സാധനം</th><th>ഒടുവിലത്തെ പത്രറിപ്പോർട്ട്</th><th>Website നിരക്ക്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="pt"></tbody></table><p class="note">പത്രറിപ്പോർട്ട് ആ തീയതിയിലെ വിലയാണ്, ഇന്നത്തേതല്ല. Website നിരക്ക് ഏകദേശം മാത്രം. സർക്കാർ കണക്ക് sand, metal എന്നിവയ്ക്ക് m³-ൽ നിന്ന് cft ആക്കിയതാണ്. ജില്ലയും brand-ഉം അനുസരിച്ച് വില മാറും; estimate-ന് dealer-റുടെ quotation എടുക്കുക.</p><p class="lk"><a href="https://keralakaumudi.com/en/KERALA/GENERAL/construction-material-price-rise-kerala-1808206">Kerala Kaumudi</a><a href="https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1">Deshabhimani (M-sand)</a><a href="https://property.todaypricerates.com/Kerala-construction-building-materials-rate">todaypricerates</a><a href="https://www.ecostat.kerala.gov.in/storage/publications/1921.pdf">Kerala Economics &amp; Statistics</a></p><h3>Cement solid block (ഒരെണ്ണത്തിന്)</h3><div class="scroll"><table><thead><tr><th>Size (inch)</th><th>Online വില</th><th>PWD നിരക്കിൽ നിന്ന് കണക്കാക്കിയത്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="bt"></tbody></table></div><p class="note">Online വില ഓരോ വിൽപ്പനക്കാരന്റേത് മാത്രമാണ്, listing-ൽ തീയതിയില്ല. 8 inch listing-ൽ 12 inch എന്നേ എഴുതിയിട്ടുള്ളൂ; ബാക്കി അളവ് ചിത്രത്തിന്റെ പേരിൽ നിന്ന് എടുത്തതാണ്. PWD നിരക്ക് 16 inch നീളമുള്ള block-നാണ്; 12 inch-ന് അതിന്റെ മുക്കാൽ ഭാഗം എടുത്തു.</p><h3>PWD market rate, ഒക്ടോബർ–ഡിസംബർ 2026: 16 inch നീളമുള്ള block</h3><table><thead><tr><th>സ്ഥലം</th><th>4 inch</th><th>6 inch</th><th>8 inch</th></tr></thead><tbody id="wt"></tbody></table><p class="note">PWD list നേരിട്ട് കണ്ടിട്ടില്ല; Desi Machines എന്ന site ഉദ്ധരിച്ചതാണ്. GST, delivery ഉൾപ്പെടുമോ എന്ന് വ്യക്തമല്ല.</p><p class="lk"><a href="https://desimachines.com/blog/solid-block-price/">Desi Machines</a><a href="https://m.indiamart.com/city/ernakulam/concrete-blocks.html">IndiaMART 4 inch</a><a href="https://m.indiamart.com/proddetail/solid-concrete-bricks-22323917030.html">6 inch</a><a href="https://m.indiamart.com/city/thrissur/concrete-blocks.html">8 inch</a></p>`;
+const LATEST=`<h2>Latest in construction world</h2><p class="src" id="nd">വാർത്തകൾ എടുക്കുന്നു…</p><div class="chips" id="na"><button data-a="all">എല്ലാം</button><button data-a="kerala">കേരളം</button><button data-a="india">ഇന്ത്യ</button><button data-a="world">അന്താരാഷ്ട്രം</button></div><div id="nl"></div><p class="note">ഓരോ വാർത്തയും source page വായിച്ച് ചുരുക്കിയതാണ്. തീയതി source പ്രസിദ്ധീകരിച്ച ദിവസമാണ്.</p>`;
 $('views').innerHTML=V.map(([v])=>`<section id="v-${v}" hidden>${
  v==='home'?HOME:
+ v==='prices'?PRICES:
+ v==='latest'?LATEST:
  v==='calc'?`<h2>Calculator</h2><div class="chips" id="cs">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>${C.map(c=>`<div id="p-${c.id}" hidden><h3>${c.t}</h3><p class="src">${c.s}</p><div class="calc"><div class="f">${c.f.map(x=>field(c,x)).join('')}</div><div class="out" id="o-${c.id}" aria-live="polite"></div></div>${c.n?`<p class="note">${c.n}</p>`:''}</div>`).join('')}`:
  v==='check'?`<h2>Concreting-ന് മുമ്പ്</h2><p class="src">Site practice; cover block, free fall, curing IS 456:2000 പ്രകാരം. Tick ഈ phone-ൽ മാത്രം save ആകും.</p><p><b id="tc"></b></p><div class="tick">${TICK.map((t,i)=>`<label for="tk-${i}"><input type="checkbox" id="tk-${i}"><span>${t}</span></label>`).join('')}</div><p><button id="tr">പുതിയ pour: എല്ലാം മായ്ക്കുക</button></p>`:
  v==='sources'?`<h2>Sources</h2><p class="note">പരിശോധിച്ചത് 25 Dec 2026.</p><table class="stack"><thead><tr><th>Source</th><th>എന്ത്</th></tr></thead><tbody>${SRC.map(s=>`<tr><td data-l="Source"><a href="${s[1]}">${s[0]}</a></td><td data-l="എന്ത്">${s[2]}</td></tr>`).join('')}</tbody></table>`:
@@ -209,12 +214,39 @@ const IDX=[...C.map(c=>({a:c.t+' calculator',b:c.f.map(x=>x[1]).join(', '),c:c.i
 let hits=[];
 $('q').addEventListener('input',()=>{const w=$('q').value.toLowerCase().trim().split(/\s+/);const ph=w.join(' ');hits=IDX.filter(x=>w.every(y=>x.z.includes(y))).map(x=>({x,p:x.a.toLowerCase().startsWith(ph)?0:x.a.toLowerCase().includes(ph)?1:x.z.includes(ph)?2:3})).sort((a,b)=>a.p-b.p).map(o=>o.x).slice(0,40);$('res').innerHTML='<h2>'+(hits.length?hits.length+(hits.length===40?'+':'')+' ഫലങ്ങൾ':'ഒന്നും കിട്ടിയില്ല. English technical term ഉപയോഗിച്ച് നോക്കൂ.')+'</h2>'+hits.map((x,i)=>`<button data-h="${i}">${esc(x.a)}<small>${esc(x.b)}</small></button>`).join('');show()});
 $('res').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;const x=hits[b.dataset.h];$('q').value='';if(x.c)pick(x.c);else goal=x.g||'';const n=x.c?'calc':x.v;if(location.hash==='#'+n)show();else location.hash=n});
+/* news and prices: latest.json is replaced daily, without a new app version */
+{
+const M=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മേയ്','ജൂൺ','ജൂലൈ','ഓഗസ്റ്റ്','സെപ്റ്റംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'],A={kerala:'കേരളം',india:'ഇന്ത്യ',world:'അന്താരാഷ്ട്രം'};
+const day=s=>{const[y,m,d]=s.split('-');return `${+d} ${M[m-1]} ${y}`},h=s=>esc(String(s??'')).replace(/"/g,'&quot;'),url=u=>/^https:\/\//.test(u)?h(u):'#';
+let D=null,area='all',at=0;
+const news=()=>{document.querySelectorAll('#na button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));if(!D)return;
+ const top=D.news[0]?.added,old=D.news.some(n=>n.added<top);
+ $('nl').innerHTML=D.news.filter(n=>area==='all'||n.area===area).map(n=>`<article id="n-${h(n.id)}"><p class="src">${A[n.area]} · ${h(n.topic)} · ${day(n.date)} ${old&&n.added===top?'<span class="new">പുതിയത്</span>':''}</p><h3>${h(n.title)}</h3><p>${h(n.body)}</p>${n.use?`<p class="tip">${h(n.use)}</p>`:''}<div class="lk">${[[n.src,n.url],...(n.more||[])].map(([t,u])=>`<a href="${url(u)}">${h(t)}</a>`).join('')}</div></article>`).join('')||'<p>ഈ വിഭാഗത്തിൽ വാർത്തയില്ല.</p>'};
+const draw=()=>{
+ $('nd').textContent='അവസാനം പുതുക്കിയത് '+day(D.updated)+'. Internet ഇല്ലെങ്കിൽ ഒടുവിൽ കിട്ടിയ വാർത്തകൾ കാണാം.';
+ $('pd').textContent='അവസാനം പരിശോധിച്ചത് '+day(D.pricesChecked)+'. തിങ്കളാഴ്ചതോറും പരിശോധിക്കും.';
+ $('pt').innerHTML=D.prices.map(x=>`<tr><td><b>${h(x.item)}</b><small>${h(x.unit)}</small></td><td><b>${h(x.press||'–')}</b>${x.pdate?`<small>${day(x.pdate)}</small>`:''}</td><td>${h(x.web||'–')}${x.prev&&x.prev!==x.web?`<small>കഴിഞ്ഞ ആഴ്ച ${h(x.prev)}</small>`:''}</td><td>${h(x.gov||'–')}</td></tr>`).join('');
+ const B=D.blocks,rng=i=>{const v=B.pwd.map(x=>x.r[i]*.75);return Math.round(Math.min(...v))+'–'+Math.round(Math.max(...v))};
+ $('bt').innerHTML=B.sizes.map((x,i)=>`<tr><td><b>${h(x.size)}</b></td><td><b>${h(x.seller||'–')}</b><small>${h(x.where)}</small></td><td>${rng(i)}</td><td>${h(x.gov||'–')}</td></tr>`).join('');
+ $('wt').innerHTML=B.pwd.map(x=>`<tr><td><b>${h(x.place)}</b></td>${x.r.map(v=>`<td>${Number.isInteger(v)?v:v.toFixed(2)}</td>`).join('')}</tr>`).join('');
+ for(let i=IDX.length;i--;)if(IDX[i].live)IDX.splice(i,1);
+ const add=(a,b,v,g,z='')=>IDX.push({a,b,v,g,live:1,z:(a+' '+b+' '+z).toLowerCase()});
+ D.prices.forEach(x=>add(`${x.item} വില: ₹${x.press||x.web||x.gov} / ${x.unit}`,'Material prices'+(x.press?', '+day(x.pdate):x.web?', website നിരക്ക്':', 2023-24 ശരാശരി'),'prices','','price'));
+ B.sizes.forEach(x=>add(`Cement solid block ${x.size} inch: ₹${x.seller}`,'Material prices, online വില','prices','bt','price block വില '+x.size.replace(/ /g,'').replace(/×/g,'x')));
+ D.news.forEach(n=>add(n.title,'Latest news, '+day(n.date),'latest','n-'+n.id,n.topic+' '+n.body));
+ news()};
+const load=()=>{at=Date.now();fetch('latest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;draw()}).catch(()=>{if(!D)$('nd').textContent=$('pd').textContent='ഇപ്പോൾ എടുക്കാനായില്ല. Internet ഉള്ളപ്പോൾ വീണ്ടും തുറക്കുക.'})};
+$('na').addEventListener('click',e=>{const b=e.target.closest('button');if(b){area=b.dataset.a;news()}});
+$('res').addEventListener('click',()=>{if(area!=='all'){area='all';news()}},true);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-at>36e5)load()});
+news();load();
+}
 show();
 }
 </script>
 <script>
 {
-const VERSION='0.2 trial, 25 Dec 2026',el=i=>document.getElementById(i);
+const VERSION='0.3 trial, 27 Dec 2026',el=i=>document.getElementById(i);
 el('ver').textContent='Version '+VERSION+'.';
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 let later=false;try{later=localStorage.getItem('rr-noinst')==='1'}catch{}

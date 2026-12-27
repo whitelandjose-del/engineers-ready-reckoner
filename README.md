@@ -8,6 +8,9 @@ Static site with no build step. Host the main branch root with GitHub Pages.
 1. Edit `index.html`. The tables are in the `T` object, the calculators in `C`, the sources in `SRC`.
 2. Change `VERSION` in `index.html` and `CACHE` in `sw.js`. Phones offer the update only when `sw.js` changes.
 
+## News and prices
+`latest.json` holds the "Latest news" and "Material prices" views. It is replaced daily and needs no new version: phones fetch it when the app opens and keep the last copy for offline use.
+
 ## Before giving it to all members
 - Room sizes and window areas are from NBC 2016 and labelled as the old code in the app. Not checked against SP 7:2026.
 - Done 25 Dec 2026: IS 10262:2019 tables checked against the full text; the BIS site lists no amendments.

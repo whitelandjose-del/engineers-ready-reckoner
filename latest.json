@@ -1,0 +1,403 @@
+{
+ "updated": "2026-12-27",
+ "pricesChecked": "2026-12-27",
+ "news": [
+  {
+   "id": "is800-2026",
+   "added": "2026-12-27",
+   "date": "2026-11-06",
+   "area": "india",
+   "topic": "IS code",
+   "title": "Steel design code മാറി: IS 800:2026 നിലവിൽ",
+   "body": "IS 800-ന്റെ നാലാം revision 28 ഒക്ടോബർ 2026-ന് നിലവിൽ വന്നു. പഴയ IS 800:2007 പിൻവലിക്കുന്നത് 28 ഏപ്രിൽ 2027-നാണ്; അതുവരെ രണ്ടും സാധുവാണ്. Code താരതമ്യം ചെയ്ത എഞ്ചിനീയർമാരുടെ കുറിപ്പുകൾ പ്രകാരം working stress design ഒഴിവാക്കി, lateral torsional buckling, column base bearing, earthquake വ്യവസ്ഥകൾ എന്നിവ മാറി. Partial safety factors (1.10, 1.25) മാറിയിട്ടില്ല.",
+   "use": "പുതിയ steel design തുടങ്ങുമ്പോൾ ഏത് edition ആണെന്ന് drawing-ൽ എഴുതുക. മാറ്റങ്ങളുടെ വിവരം blog-കളിൽ നിന്നാണ്; design-ന് മുമ്പ് BIS copy നോക്കുക.",
+   "src": "Corpseed (gazette സംഗ്രഹം)",
+   "url": "https://www.corpseed.com/law-update/bis-notifies-96-new-and-revised-indian-standards-and-4-amendments-in-november-2026",
+   "more": [
+    [
+     "മാറ്റങ്ങൾ: Ilustraca",
+     "https://ilustraca.in/blog/is-800-2026-vs-2007-changes/"
+    ],
+    [
+     "മാറ്റങ്ങൾ: Ganithva",
+     "https://ganithva.com/blog/is-800-2026-what-changes-for-peb"
+    ]
+   ]
+  },
+  {
+   "id": "kerala-highway-noc",
+   "added": "2026-12-27",
+   "date": "2026-12-08",
+   "area": "kerala",
+   "topic": "Building permit",
+   "title": "Highway-യുടെ അടുത്ത് permit-ന് NHAI / PWD അനുമതി നിർബന്ധം",
+   "body": "അപകടസാധ്യതയുള്ള മേഖലകളിൽ building permit-ഉം trade licence-ഉം നൽകുന്നതിനോ പുതുക്കുന്നതിനോ മുമ്പ് തദ്ദേശസ്ഥാപനങ്ങൾ NH-ന് NHAI-യുടെയും SH-ന് PWD-യുടെയും അനുമതി വാങ്ങണം. വീടുകൾക്കും ഇത് ബാധകമാണ്. ഏതൊക്കെ ഭാഗങ്ങളാണ് ഈ മേഖലയെന്ന് circular-ൽ പറയുന്നില്ല; അത് വിജ്ഞാപനം ചെയ്യുന്നതുവരെ ചില തദ്ദേശസ്ഥാപനങ്ങൾ permit നിർത്തിവെച്ചതായും റിപ്പോർട്ടുണ്ട്.",
+   "use": "NH / SH അരികിലെ plot ആണെങ്കിൽ plan തയ്യാറാക്കുന്നതിന് മുമ്പ് പഞ്ചായത്തിലോ നഗരസഭയിലോ ചോദിക്കുക.",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/08/construction-permits-mandatory-highway-approval.html"
+  },
+  {
+   "id": "sc-nh-40-75",
+   "added": "2026-12-27",
+   "date": "2026-10-03",
+   "area": "kerala",
+   "topic": "Building permit",
+   "title": "NH-ന്റെ നടുവിൽ നിന്ന് 40 m / 75 m: ഇളവ് തേടി കേരളം സുപ്രീം കോടതിയിൽ",
+   "body": "13 ഏപ്രിൽ 2026-ലെ ഇടക്കാല ഉത്തരവ് പ്രകാരം NH-ന്റെ മധ്യരേഖയിൽ നിന്ന് 40 m-നുള്ളിൽ പുതിയ വീടുകളും 75 m-നുള്ളിൽ commercial കെട്ടിടങ്ങളും പാടില്ല. നിലവിലുള്ള കെട്ടിടങ്ങളുടെ repair, reconstruction എന്നിവയ്ക്ക് ഇളവ് വേണമെന്നാണ് കേരളത്തിന്റെ ആവശ്യം. അതിൽ തീരുമാനം വന്നതായി കണ്ടെത്താനായില്ല.",
+   "use": "45 m വീതിയുള്ള NH 66-ൽ ഇത് road boundary-യിൽ നിന്ന് ഏകദേശം 17.5 m (വീട്), 52.5 m (commercial) വരും.",
+   "src": "Kerala Kaumudi",
+   "url": "https://keralakaumudi.com/en/kerala/general/kerala-seeks-relaxation-on-national-highway-building-rules-1810478",
+   "more": [
+    [
+     "ഉത്തരവിന്റെ ഫലം: Onmanorama",
+     "https://www.onmanorama.com/news/kerala/2026/08/24/supreme-court-highway-buffer-zone-ruling-sparks-concern-in-kerala.html"
+    ]
+   ]
+  },
+  {
+   "id": "tn-quarry-ban-quashed",
+   "added": "2026-12-27",
+   "date": "2026-11-18",
+   "area": "kerala",
+   "topic": "Material price",
+   "title": "തമിഴ്‌നാടിന്റെ quarry ഉല്പന്ന വിലക്ക് ഹൈക്കോടതി റദ്ദാക്കി",
+   "body": "കേരളത്തിലേക്ക് കല്ല്, metal, M-sand എന്നിവ കൊണ്ടുവരുന്നത് തടഞ്ഞ ഉത്തരവ് മദ്രാസ് ഹൈക്കോടതി ഭരണഘടനാവിരുദ്ധമെന്ന് കണ്ട് റദ്ദാക്കി. വിലക്ക് മൂലം M-sand cft-ന് ₹60–62-ൽ നിന്ന് ₹72–80 വരെയും quarry dust ₹42-ൽ നിന്ന് ₹55 വരെയും ഉയർന്നിരുന്നു.",
+   "use": "Quotation-ൽ പഴയ ഉയർന്ന നിരക്ക് തന്നെ തുടരുന്നുണ്ടോ എന്ന് supplier-നോട് ചോദിക്കുക.",
+   "src": "Deshabhimani",
+   "url": "https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1"
+  },
+  {
+   "id": "aamrah-house",
+   "added": "2026-12-27",
+   "date": "2026-12-22",
+   "area": "kerala",
+   "topic": "Architecture",
+   "title": "40 വർഷം പഴയ വീട് പുതുക്കി: എടമുട്ടത്തെ Aamrah House",
+   "body": "N&RD രൂപകല്പന ചെയ്ത 3,500 sq ft വീട് ArchDaily-യിൽ. പഴയ foundation നിലനിർത്തി, ചില ചുമരുകൾ മാത്രം തുറന്ന് മുറികൾ വലുതാക്കി. മുറ്റത്തെ വലിയ മാവിനെ കേന്ദ്രമാക്കിയാണ് വീടിന്റെ പ്രധാന axis-ഉം courtyard-ഉം.",
+   "use": "പൊളിച്ചുപണിയാതെ renovation നിർദ്ദേശിക്കുമ്പോൾ client-നെ കാണിക്കാവുന്ന ഉദാഹരണം.",
+   "src": "ArchDaily",
+   "url": "https://www.archdaily.com/1189984/aamrah-house-n-and-rd"
+  },
+  {
+   "id": "kochi-metro-pink",
+   "added": "2026-12-27",
+   "date": "2026-12-22",
+   "area": "kerala",
+   "topic": "Infrastructure",
+   "title": "Kochi Metro Pink Line: ലക്ഷ്യം 2027 ഓഗസ്റ്റിലേക്ക് നീട്ടി",
+   "body": "JLN Stadium മുതൽ Infopark വരെയുള്ള 11.2 km രണ്ടാം ഘട്ടം 2026 ഡിസംബറിൽ തീർക്കാനായിരുന്നു മുമ്പത്തെ ലക്ഷ്യം. ഇന്ത്യയിലെ metro ശൃംഖല 26 നഗരങ്ങളിലായി ഏകദേശം 1,200 km ആയി; ഈ വർഷം ഒമ്പത് നഗരങ്ങളിൽ പുതിയ lines തുറന്നു.",
+   "src": "PropNewsTime",
+   "url": "https://propnewstime.com/latestnewsstories/NDMzNDQ=/metro-rail-in-2026-new-lines-open-in-nine-indian-cities"
+  },
+  {
+   "id": "is1200-is11587",
+   "added": "2026-12-27",
+   "date": "2026-11-06",
+   "area": "india",
+   "topic": "IS code",
+   "title": "IS 1200-ന്റെ മൂന്ന് ഭാഗങ്ങൾ പുതുക്കി",
+   "body": "Steelwork (Part 8), glazing (Part 14), painting / polishing (Part 15) എന്നിവയുടെ measurement രീതികൾക്ക് 2026 edition വന്നു. Weather-resistant steel-ന്റെ IS 11587:2026, നിർമ്മാണ മേഖലയിലെ circular economy-യെപ്പറ്റിയുള്ള IS 19964:2026 എന്നിവയും അതേ വിജ്ഞാപനങ്ങളിലുണ്ട്.",
+   "use": "BOQ, measurement book എന്നിവയിൽ IS 1200 എഴുതുമ്പോൾ edition വർഷം ശ്രദ്ധിക്കുക.",
+   "src": "Corpseed (gazette സംഗ്രഹം)",
+   "url": "https://www.corpseed.com/law-update/bis-notifies-96-new-and-revised-indian-standards-and-4-amendments-in-november-2026"
+  },
+  {
+   "id": "cement-price-oct",
+   "added": "2026-12-27",
+   "date": "2026-12-01",
+   "area": "india",
+   "topic": "Material price",
+   "title": "Cement ശരാശരി വില ചാക്കിന് ₹370",
+   "body": "ICRA-യുടെ കണക്കനുസരിച്ച് 2026 ഒക്ടോബറിലെ ദേശീയ ശരാശരിയാണിത് (50 kg). സെപ്റ്റംബറിൽ ₹355 ആയിരുന്നു. ഈ സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പകുതിയിൽ demand 7 മുതൽ 8% വരെ കൂടുമെന്നാണ് cement കമ്പനികൾ കരുതുന്നത്.",
+   "use": "ഇത് ദേശീയ ശരാശരിയാണ്. Estimate-ന് നാട്ടിലെ dealer വില തന്നെ എടുക്കുക.",
+   "src": "Construction World",
+   "url": "https://www.constructionworld.in/cement-news/cement-makers-see-stronger-h2-growth-on-infra-housing-demand/101239"
+  },
+  {
+   "id": "wadala-tower",
+   "added": "2026-12-27",
+   "date": "2026-12-25",
+   "area": "india",
+   "topic": "Infrastructure",
+   "title": "മുംബൈയിൽ monorail depot-ന് മുകളിൽ 150 m tower",
+   "body": "Wadala-യിലെ ഏഴ് hectare depot-ന്റെ പ്രവർത്തനം നിലനിർത്തി അതിനു മുകളിൽ commercial tower പണിയാനാണ് MMRDA-യുടെ പദ്ധതി. Planning-ഉം bidding-ഉം ആറ് മാസത്തിനകം തീർക്കണം.",
+   "src": "Construction World",
+   "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/mmrda-plans-150-metre-fintech-tower-above-wadala-depot/102363"
+  },
+  {
+   "id": "texas-warehouse",
+   "added": "2026-12-27",
+   "date": "2026-12-24",
+   "area": "world",
+   "topic": "Site safety",
+   "title": "Texas-ൽ പണിനടക്കുന്ന warehouse തകർന്ന് മൂന്ന് തൊഴിലാളികൾ മരിച്ചു",
+   "body": "40,000 sq ft കെട്ടിടത്തിൽ 12 പേർ steel beams സ്ഥാപിക്കുന്നതിനിടെ concrete ചുമരുകൾ തകരുകയായിരുന്നു. കാരണം സ്ഥിരീകരിച്ചിട്ടില്ല; OSHA-യും പൊലീസും അന്വേഷിക്കുന്നു.",
+   "use": "Roof ഉറപ്പിക്കുന്നതുവരെ ഉയരമുള്ള ചുമരുകൾക്ക് temporary bracing ഉണ്ടോ എന്ന് site-ൽ പരിശോധിക്കുക. (ഇത് പൊതുവായ മുൻകരുതലാണ്, ഈ അപകടത്തിന്റെ കണ്ടെത്തലല്ല.)",
+   "src": "Engineering News-Record",
+   "url": "https://www.enr.com/articles/64623-osha-visits-site-of-fatal-texas-warehouse-collapse"
+  },
+  {
+   "id": "tum-vault-print",
+   "added": "2026-12-27",
+   "date": "2026-09-11",
+   "area": "world",
+   "topic": "Journal research",
+   "title": "Site-ൽ തന്നെ vault ceiling 3D print ചെയ്ത് mobile robot",
+   "body": "Munich-ലെ TUM ഗവേഷകർ 14 full-scale ഭാഗങ്ങൾ formwork ഇല്ലാതെ print ചെയ്തു; ഓരോന്നിനും ഏകദേശം 15 മിനിറ്റ്, layer വ്യത്യാസം 0.5 mm മാത്രം. എന്നാൽ ഓരോ batch-ന്റെയും പകുതിയിലേറെ concrete പാഴായി, load test നടത്തിയിട്ടുമില്ല.",
+   "src": "Automation in Construction, vol. 192 (ഡിസംബർ 2026)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S092658052600498X"
+  },
+  {
+   "id": "cambridge-blocks",
+   "added": "2026-12-27",
+   "date": "2026-11-23",
+   "area": "world",
+   "topic": "Journal research",
+   "title": "Low-carbon blocks ആറ് വർഷം കഴിഞ്ഞപ്പോൾ",
+   "body": "Cambridge-ൽ ഒരു കെട്ടിടത്തിന്റെ non-structural ചുമരിൽ വെച്ച 200 blocks പരിശോധിച്ചു. Slag, alkali-activated binder-കൾ binder-ന്റെ carbon emission 69 മുതൽ 83% വരെ കുറച്ചു. പക്ഷേ clinker ഇല്ലാത്ത ചില mix-കളിൽ air permeability സാധാരണയുടെ 9 മുതൽ 38 മടങ്ങ് വരെയായിരുന്നു.",
+   "use": "Low-carbon block തിരഞ്ഞെടുക്കുമ്പോൾ strength മാത്രമല്ല, permeability test-ഉം ചോദിക്കുക.",
+   "src": "Bioengineer.org (Case Studies in Construction Materials പഠനം)",
+   "url": "https://bioengineer.org/low-carbon-and-self-healing-concrete-blocks-demonstrate-durability-across-six-in-service-years/"
+  },
+  {
+   "id": "drone-thermal",
+   "added": "2026-12-27",
+   "date": "2026-12-01",
+   "area": "world",
+   "topic": "Technology",
+   "title": "Drone thermal camera കൊണ്ട് slab പരിശോധിക്കുമ്പോൾ",
+   "body": "ഉള്ളിലെ delamination കാണാൻ വെയിൽ തട്ടിത്തുടങ്ങി 1 മുതൽ 3 മണിക്കൂർ വരെയാണ് നല്ല സമയം. ഏകദേശം 150 × 150 mm-ൽ കുറഞ്ഞ കേടുകളും 75 mm-ൽ കൂടുതൽ ആഴത്തിലുള്ളവയും വിശ്വസനീയമായി കാണില്ല. 15 km/h-ൽ കൂടുതൽ കാറ്റുണ്ടെങ്കിൽ ഫലം മോശമാകും.",
+   "use": "സംശയമുള്ള ഭാഗം hammer sounding അല്ലെങ്കിൽ core test കൊണ്ട് ഉറപ്പിക്കുക.",
+   "src": "STRUCTURE magazine",
+   "url": "https://www.structuremag.org/article/how-drone-technology-is-modernizing-structural-condition-assessment/"
+  },
+  {
+   "id": "aisc-dg42",
+   "added": "2026-12-27",
+   "date": "2026-12-15",
+   "area": "world",
+   "topic": "Design guide",
+   "title": "Steel brittle fracture തടയാൻ AISC-യുടെ പുതിയ guide",
+   "body": "AISC Design Guide 42, Fracture-Resistant Design പുറത്തിറങ്ങി. Welded steel-ൽ brittle fracture എപ്പോൾ limit state ആയി പരിഗണിക്കണം, അത് എങ്ങനെ കുറയ്ക്കാം എന്നാണ് വിഷയം. AISC അംഗമല്ലാത്തവർക്ക് digital copy 60 ഡോളർ.",
+   "src": "STRUCTURE magazine",
+   "url": "https://www.structuremag.org/news-post/aisc-releases-design-guide-for-fracture-resistant-design/"
+  },
+  {
+   "id": "sun-rock",
+   "added": "2026-12-27",
+   "date": "2026-12-18",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "മുഴുവൻ solar panel പൊതിഞ്ഞ കെട്ടിടം: Taiwan-ലെ Sun Rock",
+   "body": "MVRDV-യും Y.C. Hsu-വും Taipower-നായി പണിത 12,900 m² കെട്ടിടത്തിന്റെ പുറത്ത് 2,270 panels. വർഷം ഏകദേശം 10 ലക്ഷം kWh ആണ് പ്രതീക്ഷ. ഉച്ചവെയിൽ കിട്ടാൻ തെക്കുഭാഗം ചരിച്ചിരിക്കുന്നു.",
+   "src": "ArchDaily",
+   "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan"
+  },
+  {
+   "id": "dezeen-towers",
+   "added": "2026-12-27",
+   "date": "2026-12-16",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "2026-ലെ മികച്ച 10 skyscrapers: പട്ടികയിൽ മുംബൈയിലെ Minerva",
+   "body": "Hafeez Contractor രൂപകല്പന ചെയ്ത 301 m Minerva Tower ഇന്ത്യയിൽ പണി പൂർത്തിയായ ഏറ്റവും ഉയരമുള്ള കെട്ടിടമാണെന്ന് Dezeen. പട്ടികയിലെ ഏറ്റവും ഉയരം Austin-ലെ Waterline-നാണ്, 312 m.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/"
+  }
+ ],
+ "prices": [
+  {
+   "item": "Cement",
+   "unit": "50 kg ചാക്ക്",
+   "press": "360",
+   "pdate": "2026-09-27",
+   "web": "330–385",
+   "prev": "",
+   "gov": "390"
+  },
+  {
+   "item": "TMT steel",
+   "unit": "kg",
+   "press": "64–85",
+   "pdate": "2026-09-27",
+   "web": "55–64",
+   "prev": "",
+   "gov": "71"
+  },
+  {
+   "item": "M-sand",
+   "unit": "cft",
+   "press": "72–80",
+   "pdate": "2026-11-18",
+   "web": "53–62",
+   "prev": "",
+   "gov": "66"
+  },
+  {
+   "item": "P-sand",
+   "unit": "cft",
+   "press": "75",
+   "pdate": "2026-09-27",
+   "web": "",
+   "prev": "",
+   "gov": "72"
+  },
+  {
+   "item": "Metal",
+   "unit": "cft",
+   "press": "40",
+   "pdate": "2026-09-27",
+   "web": "",
+   "prev": "",
+   "gov": "53 (20 mm)"
+  },
+  {
+   "item": "കരിങ്കല്ല്",
+   "unit": "150 cft load",
+   "press": "10,000",
+   "pdate": "2026-09-27",
+   "web": "",
+   "prev": "",
+   "gov": ""
+  },
+  {
+   "item": "ചെങ്കല്ല് (laterite)",
+   "unit": "എണ്ണം, 16×8×8 in",
+   "press": "",
+   "pdate": "",
+   "web": "",
+   "prev": "",
+   "gov": "51"
+  },
+  {
+   "item": "ഇഷ്ടിക",
+   "unit": "എണ്ണം",
+   "press": "",
+   "pdate": "",
+   "web": "11–13",
+   "prev": "",
+   "gov": "11"
+  },
+  {
+   "item": "Floor tile",
+   "unit": "sq ft",
+   "press": "55",
+   "pdate": "2026-09-27",
+   "web": "61–76",
+   "prev": "",
+   "gov": ""
+  }
+ ],
+ "blocks": {
+  "sizes": [
+   {
+    "size": "4 × 8 × 12",
+    "seller": "28",
+    "where": "എടത്തല, എറണാകുളം",
+    "gov": ""
+   },
+   {
+    "size": "6 × 8 × 12",
+    "seller": "35 + tax",
+    "where": "എറണാകുളം",
+    "gov": "40"
+   },
+   {
+    "size": "8 × 8 × 12",
+    "seller": "38",
+    "where": "തൃശ്ശൂർ",
+    "gov": ""
+   }
+  ],
+  "pwd": [
+   {
+    "place": "തിരുവനന്തപുരം",
+    "r": [
+     51,
+     73,
+     78
+    ]
+   },
+   {
+    "place": "കൊല്ലം",
+    "r": [
+     38.5,
+     48,
+     54.5
+    ]
+   },
+   {
+    "place": "ആലപ്പുഴ (ചേർത്തല)",
+    "r": [
+     38,
+     48,
+     55
+    ]
+   },
+   {
+    "place": "കോട്ടയം",
+    "r": [
+     41,
+     46,
+     60
+    ]
+   },
+   {
+    "place": "എറണാകുളം (ആലുവ)",
+    "r": [
+     42,
+     44,
+     47
+    ]
+   },
+   {
+    "place": "തൃശ്ശൂർ (മുകുന്ദപുരം)",
+    "r": [
+     45,
+     46,
+     55
+    ]
+   },
+   {
+    "place": "പാലക്കാട്",
+    "r": [
+     45,
+     52,
+     55
+    ]
+   },
+   {
+    "place": "മലപ്പുറം (നിലമ്പൂർ)",
+    "r": [
+     45,
+     52,
+     55
+    ]
+   },
+   {
+    "place": "കോഴിക്കോട്",
+    "r": [
+     45,
+     55,
+     55
+    ]
+   },
+   {
+    "place": "കണ്ണൂർ",
+    "r": [
+     32,
+     42,
+     52
+    ]
+   },
+   {
+    "place": "കാസർകോട്",
+    "r": [
+     31.5,
+     42,
+     47
+    ]
+   }
+  ]
+ }
+}
