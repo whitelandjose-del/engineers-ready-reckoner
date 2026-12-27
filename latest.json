@@ -25,6 +25,24 @@
    ]
   },
   {
+   "id": "cement-price-dec-2026",
+   "added": "2026-12-27",
+   "date": "2026-12-26",
+   "area": "india",
+   "topic": "Material price",
+   "title": "ഡിസംബറിൽ cement വില കുറഞ്ഞു; ജനുവരിയിൽ കൂട്ടാൻ കമ്പനികൾ",
+   "body": "Elara Securities dealer-മാരിൽ നിന്ന് എടുത്ത കണക്കിൽ ദേശീയ ശരാശരി ചാക്കിന് (50 kg) ₹366 ആണ്, മുൻമാസത്തേക്കാൾ ഏകദേശം ₹3 കുറവ്. ദക്ഷിണേന്ത്യയിൽ ₹4 കുറഞ്ഞു. ജനുവരിയിൽ ചാക്കിന് ₹5 മുതൽ 10 വരെ കൂട്ടാനാണ് കമ്പനികൾ ഉദ്ദേശിക്കുന്നത്; demand കുറവായതിനാൽ അത് നിലനിൽക്കുമോ എന്ന് ഉറപ്പില്ല.",
+   "use": "കേരളത്തിലെ വില റിപ്പോർട്ടിൽ പ്രത്യേകം പറയുന്നില്ല. ജനുവരിയിലേക്കുള്ള cement വാങ്ങുന്നതിന് മുമ്പ് dealer-റോട് വില ഉറപ്പിക്കുക.",
+   "src": "Indian Public Voice",
+   "url": "https://indianpublicvoice.com/article/cement-prices-slip-in-december-as-fuel-costs-keep-pressure-on-producers",
+   "more": [
+    [
+     "സംസ്ഥാനം തിരിച്ച്: Lapaas Voice",
+     "https://lapaasvoice.com/india-cement-prices-fall-again-fuel-costs-threaten-january-hikes"
+    ]
+   ]
+  },
+  {
    "id": "kerala-highway-noc",
    "added": "2026-12-27",
    "date": "2026-12-08",
@@ -100,18 +118,6 @@
    "use": "BOQ, measurement book എന്നിവയിൽ IS 1200 എഴുതുമ്പോൾ edition വർഷം ശ്രദ്ധിക്കുക.",
    "src": "Corpseed (gazette സംഗ്രഹം)",
    "url": "https://www.corpseed.com/law-update/bis-notifies-96-new-and-revised-indian-standards-and-4-amendments-in-november-2026"
-  },
-  {
-   "id": "cement-price-oct",
-   "added": "2026-12-27",
-   "date": "2026-12-01",
-   "area": "india",
-   "topic": "Material price",
-   "title": "Cement ശരാശരി വില ചാക്കിന് ₹370",
-   "body": "ICRA-യുടെ കണക്കനുസരിച്ച് 2026 ഒക്ടോബറിലെ ദേശീയ ശരാശരിയാണിത് (50 kg). സെപ്റ്റംബറിൽ ₹355 ആയിരുന്നു. ഈ സാമ്പത്തിക വർഷത്തിന്റെ രണ്ടാം പകുതിയിൽ demand 7 മുതൽ 8% വരെ കൂടുമെന്നാണ് cement കമ്പനികൾ കരുതുന്നത്.",
-   "use": "ഇത് ദേശീയ ശരാശരിയാണ്. Estimate-ന് നാട്ടിലെ dealer വില തന്നെ എടുക്കുക.",
-   "src": "Construction World",
-   "url": "https://www.constructionworld.in/cement-news/cement-makers-see-stronger-h2-growth-on-infra-housing-demand/101239"
   },
   {
    "id": "wadala-tower",
