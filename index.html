@@ -43,7 +43,7 @@ tr.on td{background:var(--soft);font-weight:600}
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:18px}
 .f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}.f label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;justify-content:end;gap:3px}.f input,.f select{width:100%}
 .out{background:var(--soft);border-radius:10px;padding:16px 18px;align-self:start}.out div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid var(--line)}.out div:last-child{border:0}.out b{text-align:end;font-size:18px}
-.bad{color:var(--red)}.good{color:var(--ok)}
+.f label:has(#k-cost-wt,#k-cost-ar){grid-column:1/-1}.out small{display:block;color:var(--mut);font-size:14px}.out p{margin:8px 0 0;font-size:14px}.bad{color:var(--red)}.good{color:var(--ok)}
 .tick label{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:flex-start}.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:#8f3a24}
 #res button{display:block;width:100%;text-align:start;margin:8px 0;line-height:1.4}#res small{display:block;color:var(--mut);font-size:14px}
 .go{display:inline-block;background:var(--head);color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;margin:6px 8px 6px 0}
@@ -125,7 +125,58 @@ const TICK=['Drawing revision നമ്പർ site copy-യുമായി ഒ�
 /* ---------- calculators ---------- */
 const mixes=['1:3','1:4','1:5','1:6'],row=(a,b,c='')=>`<div><span>${a}</span><b class="${c}">${b}</b></div>`;
 const need=(...x)=>x.every(n=>Number.isFinite(n)&&n>0);
+/* material cost: rates come from the LENSFED lists in latest.json; a typed rate is kept per place, item and unit */
+const CFT=35.3147,own=store.get('cr',{});
+let COST={lists:[],brands:[]};
+/* wall: [label, item name in latest.json, wall thickness, length and height on the wall face, mm] */
+const WALL={
+ s10:['Cement solid block 4×8×12 in, 10 cm ചുമർ','Cement solid block 30×10×20 cm (4×8×12 in)',100,300,200],
+ s10f:['Cement solid block 4×8×12 in, 20 cm ചുമർ','Cement solid block 30×10×20 cm (4×8×12 in)',200,300,100],
+ s15:['Cement solid block 6×8×12 in, 15 cm ചുമർ','Cement solid block 30×15×20 cm (6×8×12 in)',150,300,200],
+ s15f:['Cement solid block 6×8×12 in, 20 cm ചുമർ','Cement solid block 30×15×20 cm (6×8×12 in)',200,300,150],
+ a10:['AAC block, 10 cm ചുമർ','AAC block 60×10×20 cm',100,600,200],
+ a15:['AAC block, 15 cm ചുമർ','AAC block 60×15×20 cm',150,600,200],
+ a20:['AAC block, 20 cm ചുമർ','AAC block 60×20×20 cm',200,600,200],
+ b10:['Semi wire-cut brick, 10 cm ചുമർ','Semi wire-cut brick 21×10×6 cm',100,210,60],
+ b21:['Semi wire-cut brick, 21 cm ചുമർ','Semi wire-cut brick 21×10×6 cm',210,100,60],
+ l17:['ചെങ്കല്ല്, 17 cm ചുമർ','ചെങ്കല്ല് (laterite) 35×17×20 cm',170,350,200],
+ l20:['ചെങ്കല്ല്, 20 cm ചുമർ','ചെങ്കല്ല് (laterite) 35×17×20 cm',200,350,170]};
+const costItems=v=>({rc:[v.br,'bag'],rs:[v.k==='p'?'P-sand':'M-sand',v.u==='f'?'cft':'m³'],ra:[/^1:(3|4|5):/.test(v.mc)?'40 mm metal':'20 mm metal',v.u==='f'?'cft':'m³'],ru:[WALL[v.wt][1],'എണ്ണം']});
+const costKey=(v,[i,u])=>[v.ar,i,u].join('|');
+const cost=v=>{
+ const ft=v.u==='f',list=COST.lists.find(l=>l.id===v.ar),vol=ft?'cft':'m³',ar=ft?'ft²':'m²',it=costItems(v);
+ document.querySelectorAll('#p-cost [data-for]').forEach(e=>e.hidden=!e.dataset.for.includes(v.k));
+ const name=(k,t)=>$('k-cost-'+k).parentNode.firstChild.data=t;
+ name('qc','Concrete '+vol);name('qw','ചുമർ '+ar+' (openings കുറച്ച്)');name('qp','Plaster '+ar);
+ const rate={};
+ for(const[k,x]of Object.entries(it)){
+  const e=$('k-cost-'+k),l=list?.v[x[0]],o=own[costKey(v,x)]??'',b=typeof l==='number'&&l>0?(x[1]==='cft'?l/CFT:l):0;
+  name(k,`${x[0]}, ₹ / ${x[1]}`);e.placeholder=b?'List: '+f(b):'നിരക്ക് നൽകുക';if(e.value!==o)e.value=o;
+  rate[k]=+o>0?[+o,1]:[b,0]}
+ const q0={c:v.qc,w:v.qw,p:v.qp}[v.k],w={c:v.wc,w:v.ww,p:v.wp}[v.k];if(!need(q0)||!(w>=0))return;
+ const q=q0/(ft?(v.k==='c'?CFT:10.7639):1),k=1+w/100,u=[];let c,s;
+ if(v.k==='c'){const m=CONC[v.mc];c=q*m[0];s=q*m[1];u.push(['ra',q*m[2]*k])}
+ else if(v.k==='p'){const m=PLAS[v.th][v.mp];c=q/10*m[0];s=q/10*m[1]}
+ else{const[,,t,a,b]=WALL[v.wt],n=q/((a+10)*(b+10)/1e6),m=q*t/1000-n*a*b*t/1e9;c=m*MORT[v.mw][0];s=m*MORT[v.mw][1];u.push(['ru',n*k])}
+ // amounts use the quantities as shown, so that anyone can check them by hand
+ const to=(x,d)=>+x.toFixed(d),miss=[];let sum=0;
+ const line=(i,x)=>{const[n,un]=it[i],y=un==='cft'?to(x*CFT,1):un==='m³'?to(x,2):un==='bag'?to(x,1):Math.ceil(to(x,6)),[p,mine]=rate[i],amt=y*p;
+  const qty=f(y)+(un==='bag'?' bags':un==='എണ്ണം'?' എണ്ണം':' '+un);sum+=amt;if(!p)miss.push(n);
+  return row(`${esc(n)}<small>${qty}${p?` × ₹${f(p)}${mine?' (നിങ്ങൾ നൽകിയ നിരക്ക്)':''}`:''}</small>`,p?'₹ '+f(amt,0):'നിരക്ക് ഇല്ല',p?'':'bad')};
+ const body=u.filter(x=>x[0]==='ru').map(x=>line(...x)).join('')+line('rc',c*k)+line('rs',s*k)+u.filter(x=>x[0]==='ra').map(x=>line(...x)).join('');
+ const per=v.k==='c'?vol:ar;
+ return body+(miss.length?`<p class="bad">${miss.map(esc).join(', ')}: ഈ list-ൽ നിരക്കില്ല. നിരക്ക് നൽകിയാൽ ആകെ തുക കാണാം.</p>`:row('<b>ആകെ material ചെലവ്</b>','₹ '+f(sum,0))+row('1 '+per+'-ന്','₹ '+f(sum/q0,v.k==='c'&&!ft?0:1)))
+  +`<p>${list?'നിരക്ക്: '+esc(`${list.source}, ${list.area}, ${list.when}`):'നിരക്ക്: നിങ്ങൾ നൽകിയത്'}</p>`};
 const C=[
+{id:'cost',t:'Material cost',s:'അളവ്: IS 10067:1982, Tables 1, 2, 7; block, brick size-ൽ നിന്ന്. നിരക്ക്: LENSFED lists',f:[
+ ['k','പണി','c',{c:'Concrete',w:'Brickwork, blockwork',p:'Plaster'}],['u','അളവിന്റെ unit','m',{m:'m², m³',f:'ft², cft'}],
+ ['qc','Concrete m³',10,,,'c'],['qw','ചുമർ m²',100,,,'w'],['qp','Plaster m²',100,,,'p'],
+ ['wt','Block / brick','s15',Object.fromEntries(Object.entries(WALL).map(([k,x])=>[k,x[0]])),,'w'],['th','കനം mm','12',['12','15','20'],,'p'],
+ ['mc','Mix','1:1.5:3',Object.keys(CONC),,'c'],['mw','Mortar','1:6',mixes,,'w'],['mp','Mix','1:4',mixes,,'p'],
+ ['wc','Wastage / crushed metal %',7,,,'c'],['ww','Wastage %',5,,,'w'],['wp','Wastage %',10,,,'p'],
+ ['ar','ഏത് സ്ഥലത്തെ നിരക്ക്','',{'':'നിരക്ക് ഞാൻ നൽകാം'}],['br','Cement','UltraTech',['UltraTech']],
+ ['ru','Block','',,,'w'],['rc','Cement',''],['rs','Sand',''],['ra','Metal','',,,'c']],
+ go:cost,n:'Material മാത്രം: labour, steel, shuttering, വെള്ളം എന്നിവ ഇല്ല. Tax, delivery എന്നിവ list-ലെ നിരക്കിൽ ഉൾപ്പെടുമോ എന്ന് ഉറപ്പാക്കുക. നിങ്ങളുടെ dealer-റുടെ നിരക്ക് നൽകിയാൽ list-ന് പകരം അത് എടുക്കും; മായ്ച്ചാൽ list-ലെ നിരക്ക് തിരികെ വരും. ചുമരിന് 10 mm cement mortar joint; AAC-ക്ക് thin-bed adhesive ആണെങ്കിൽ ഈ കണക്ക് ചേരില്ല. 1:3:6 മുതൽ 40 mm metal. M25-ഉം മുകളിലും design mix വേണം.'},
 {id:'conc',t:'Concrete',s:'IS 10067:1982, Table 2',f:[['l','നീളം m',5],['b','വീതി m',4],['d','കനം mm',120],['n','എണ്ണം',1],['mix','Mix','1:1.5:3',Object.keys(CONC)],['w','Wastage / crushed metal %',7]],
  go(v){if(!need(v.l,v.b,v.d,v.n)||!(v.w>=0))return;const q=v.l*v.b*v.d/1000*v.n,c=CONC[v.mix],k=1+v.w/100;return row('Concrete',f(q,3)+' m³')+row('Cement',f(q*c[0]*k,1)+' bags')+row('Sand',f(q*c[1]*k)+' m³')+row('Aggregate',f(q*c[2]*k)+' m³')+row('Sand / aggregate, ft³',f(q*c[1]*k*35.315,0)+' / '+f(q*c[2]*k*35.315,0))},n:'IS 10067 crushed metal-ന് 5–7% കൂട്ടാൻ പറയുന്നു; അതാണ് തുടക്കത്തിലെ 7%.'},
 {id:'bar',t:'Bar weight',s:'IS 1786:2008, Table 1',f:[['d','Dia mm','12',Object.keys(BAR)],['l','ഒരു bar-ന്റെ നീളം m',12],['n','എണ്ണം',10],['r','Rate, Rs / kg (വേണമെങ്കിൽ)','']],
@@ -159,7 +210,7 @@ const C=[
 /* ---------- views ---------- */
 const V=[['home','Home'],['latest','Latest news'],['prices','Material prices'],['calc','Calculator'],['concrete','Concrete'],['steel','Steel'],['masonry','Masonry'],['loads','Loads'],['arch','Architecture'],['rules','Kerala rules'],['units','Units'],['check','Checklist'],['sources','Sources']];
 const table=(t,i,v)=>`<h3 id="t-${v}-${i}">${esc(t.t)}</h3><p class="src">${esc(t.s)}</p><div class="${t.k==='scroll'?'scroll':''}"><table ${t.id?`id="${t.id}"`:''} class="${t.k==='stack'?'stack':''}"><thead><tr>${t.h.map((h,j)=>`<th class="${j?'':'name'}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map((c,j)=>`<td class="${j?'':'name'}" data-l="${esc(t.h[j])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.n?`<p class="note">${esc(t.n)}</p>`:''}`;
-const field=(c,[k,l,d,o,pre=''])=>{const id=`k-${c.id}-${k}`;if(!o)return`<label for="${id}">${esc(l)}<input id="${id}" type="number" inputmode="decimal" step="any" value="${d}"></label>`;const e=Array.isArray(o)?o.map(x=>[x,pre+x]):Object.entries(o);return`<label for="${id}">${esc(l)}<select id="${id}">${e.map(([a,b])=>`<option value="${a}"${a===String(d)?' selected':''}>${esc(b)}</option>`).join('')}</select></label>`};
+const field=(c,[k,l,d,o,pre='',on])=>{const id=`k-${c.id}-${k}`,at=on?` data-for="${on}"`:'';if(!o)return`<label for="${id}"${at}>${esc(l)}<input id="${id}" type="number" inputmode="decimal" step="any" value="${d}"></label>`;const e=Array.isArray(o)?o.map(x=>[x,pre+x]):Object.entries(o);return`<label for="${id}"${at}>${esc(l)}<select id="${id}">${e.map(([a,b])=>`<option value="${a}"${a===String(d)?' selected':''}>${esc(b)}</option>`).join('')}</select></label>`};
 const LEAD={concrete:'Concrete',steel:'Reinforcement',masonry:'Masonry, plaster, flooring',loads:'Loads',arch:'Architecture',rules:'Kerala building rules',units:'Units'};
 const HOME=`<div class="hero"><div><svg viewBox="0 0 360 300" role="img" aria-label="Slab, beam, column, footing എന്നിവയുടെ nominal cover">
 <g fill="var(--conc)"><path d="M20 40H340V66H20z"/><path d="M130 66H340V112H130z"/><path d="M130 66H182V236H130z"/><path d="M72 236H240V270H72z"/></g>
@@ -170,7 +221,7 @@ const HOME=`<div class="hero"><div><svg viewBox="0 0 360 300" role="img" aria-la
 <div><h2>Cover എത്ര വേണം?</h2><p class="src">IS 456:2000, Tables 5, 16; cl. 26.4.2. Nominal cover, link / stirrup ഉൾപ്പെടെ.</p><div class="chips" id="ex">${EXPO.map((e,i)=>`<button data-i="${i}">${e[0]}</button>`).join('')}</div><div class="key" id="exk"></div>
 <p class="note">Column-ന് main bar-ൽ നിന്ന് കുറഞ്ഞത് 40 mm; 200 mm-ഉം താഴെയും വീതിയും 12 mm വരെ bar-ഉം ആണെങ്കിൽ 25 mm ആകാം. ഒരു bar-നും cover അതിന്റെ dia-യിൽ കുറയരുത്.</p></div></div>
 <p><a class="go" href="#latest">Latest in construction world</a><a class="go" href="#prices">കേരളത്തിലെ material prices</a></p><h3>വേഗത്തിൽ</h3><div class="chips">${C.map(c=>`<button data-calc="${c.id}">${c.t}</button>`).join('')}</div>`;
-const PRICES=`<h2>കേരളത്തിലെ material prices (₹)</h2><p class="src" id="pd">വിലകൾ എടുക്കുന്നു…</p><table><thead><tr><th>സാധനം</th><th>ഒടുവിലത്തെ പത്രറിപ്പോർട്ട്</th><th>Website നിരക്ക്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="pt"></tbody></table><p class="note">പത്രറിപ്പോർട്ട് ആ തീയതിയിലെ വിലയാണ്, ഇന്നത്തേതല്ല. Website നിരക്ക് ഏകദേശം മാത്രം. സർക്കാർ കണക്ക് sand, metal എന്നിവയ്ക്ക് m³-ൽ നിന്ന് cft ആക്കിയതാണ്. ജില്ലയും brand-ഉം അനുസരിച്ച് വില മാറും; estimate-ന് dealer-റുടെ quotation എടുക്കുക.</p><p class="lk"><a href="https://keralakaumudi.com/en/KERALA/GENERAL/construction-material-price-rise-kerala-1808206">Kerala Kaumudi</a><a href="https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1">Deshabhimani (M-sand)</a><a href="https://property.todaypricerates.com/Kerala-construction-building-materials-rate">todaypricerates</a><a href="https://www.ecostat.kerala.gov.in/storage/publications/1921.pdf">Kerala Economics &amp; Statistics</a></p><h3 id="ek">LENSFED നിരക്കുകൾ, ജില്ല തിരിച്ച് (₹)</h3><label for="dist" class="note">ജില്ല <select id="dist"></select></label><p class="note" id="en"></p><div class="scroll"><table><thead id="eh"></thead><tbody id="et"></tbody></table></div><h3>Cement solid block (ഒരെണ്ണത്തിന്)</h3><div class="scroll"><table><thead><tr><th>Size (inch)</th><th>Online വില</th><th>PWD നിരക്കിൽ നിന്ന് കണക്കാക്കിയത്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="bt"></tbody></table></div><p class="note">Online വില ഓരോ വിൽപ്പനക്കാരന്റേത് മാത്രമാണ്, listing-ൽ തീയതിയില്ല. 8 inch listing-ൽ 12 inch എന്നേ എഴുതിയിട്ടുള്ളൂ; ബാക്കി അളവ് ചിത്രത്തിന്റെ പേരിൽ നിന്ന് എടുത്തതാണ്. PWD നിരക്ക് 16 inch നീളമുള്ള block-നാണ്; 12 inch-ന് അതിന്റെ മുക്കാൽ ഭാഗം എടുത്തു.</p><h3>PWD market rate, ഒക്ടോബർ–ഡിസംബർ 2026: 16 inch നീളമുള്ള block</h3><table><thead><tr><th>സ്ഥലം</th><th>4 inch</th><th>6 inch</th><th>8 inch</th></tr></thead><tbody id="wt"></tbody></table><p class="note">PWD list നേരിട്ട് കണ്ടിട്ടില്ല; Desi Machines എന്ന site ഉദ്ധരിച്ചതാണ്. GST, delivery ഉൾപ്പെടുമോ എന്ന് വ്യക്തമല്ല.</p><p class="lk"><a href="https://desimachines.com/blog/solid-block-price/">Desi Machines</a><a href="https://m.indiamart.com/city/ernakulam/concrete-blocks.html">IndiaMART 4 inch</a><a href="https://m.indiamart.com/proddetail/solid-concrete-bricks-22323917030.html">6 inch</a><a href="https://m.indiamart.com/city/thrissur/concrete-blocks.html">8 inch</a></p>`;
+const PRICES=`<h2>കേരളത്തിലെ material prices (₹)</h2><p class="src" id="pd">വിലകൾ എടുക്കുന്നു…</p><table><thead><tr><th>സാധനം</th><th>ഒടുവിലത്തെ പത്രറിപ്പോർട്ട്</th><th>Website നിരക്ക്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="pt"></tbody></table><p class="note">പത്രറിപ്പോർട്ട് ആ തീയതിയിലെ വിലയാണ്, ഇന്നത്തേതല്ല. Website നിരക്ക് ഏകദേശം മാത്രം. സർക്കാർ കണക്ക് sand, metal എന്നിവയ്ക്ക് m³-ൽ നിന്ന് cft ആക്കിയതാണ്. ജില്ലയും brand-ഉം അനുസരിച്ച് വില മാറും; estimate-ന് dealer-റുടെ quotation എടുക്കുക.</p><p class="lk"><a href="https://keralakaumudi.com/en/KERALA/GENERAL/construction-material-price-rise-kerala-1808206">Kerala Kaumudi</a><a href="https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1">Deshabhimani (M-sand)</a><a href="https://property.todaypricerates.com/Kerala-construction-building-materials-rate">todaypricerates</a><a href="https://www.ecostat.kerala.gov.in/storage/publications/1921.pdf">Kerala Economics &amp; Statistics</a></p><h3 id="ek">LENSFED നിരക്കുകൾ, ജില്ല തിരിച്ച് (₹)</h3><p><button data-calc="cost">ഈ നിരക്കിൽ material cost കണക്കാക്കുക</button></p><label for="dist" class="note">ജില്ല <select id="dist"></select></label><p class="note" id="en"></p><div class="scroll"><table><thead id="eh"></thead><tbody id="et"></tbody></table></div><h3>Cement solid block (ഒരെണ്ണത്തിന്)</h3><div class="scroll"><table><thead><tr><th>Size (inch)</th><th>Online വില</th><th>PWD നിരക്കിൽ നിന്ന് കണക്കാക്കിയത്</th><th>സർക്കാർ ശരാശരി 2023-24</th></tr></thead><tbody id="bt"></tbody></table></div><p class="note">Online വില ഓരോ വിൽപ്പനക്കാരന്റേത് മാത്രമാണ്, listing-ൽ തീയതിയില്ല. 8 inch listing-ൽ 12 inch എന്നേ എഴുതിയിട്ടുള്ളൂ; ബാക്കി അളവ് ചിത്രത്തിന്റെ പേരിൽ നിന്ന് എടുത്തതാണ്. PWD നിരക്ക് 16 inch നീളമുള്ള block-നാണ്; 12 inch-ന് അതിന്റെ മുക്കാൽ ഭാഗം എടുത്തു.</p><h3>PWD market rate, ഒക്ടോബർ–ഡിസംബർ 2026: 16 inch നീളമുള്ള block</h3><table><thead><tr><th>സ്ഥലം</th><th>4 inch</th><th>6 inch</th><th>8 inch</th></tr></thead><tbody id="wt"></tbody></table><p class="note">PWD list നേരിട്ട് കണ്ടിട്ടില്ല; Desi Machines എന്ന site ഉദ്ധരിച്ചതാണ്. GST, delivery ഉൾപ്പെടുമോ എന്ന് വ്യക്തമല്ല.</p><p class="lk"><a href="https://desimachines.com/blog/solid-block-price/">Desi Machines</a><a href="https://m.indiamart.com/city/ernakulam/concrete-blocks.html">IndiaMART 4 inch</a><a href="https://m.indiamart.com/proddetail/solid-concrete-bricks-22323917030.html">6 inch</a><a href="https://m.indiamart.com/city/thrissur/concrete-blocks.html">8 inch</a></p>`;
 const LATEST=`<h2>Latest in construction world</h2><p class="src" id="nd">വാർത്തകൾ എടുക്കുന്നു…</p><div class="chips" id="na"><button data-a="all">എല്ലാം</button><button data-a="kerala">കേരളം</button><button data-a="india">ഇന്ത്യ</button><button data-a="world">അന്താരാഷ്ട്രം</button></div><div id="nl"></div><p class="note">ഓരോ വാർത്തയും source page വായിച്ച് ചുരുക്കിയതാണ്. തീയതി source പ്രസിദ്ധീകരിച്ച ദിവസമാണ്.</p>`;
 $('views').innerHTML=V.map(([v])=>`<section id="v-${v}" hidden>${
  v==='home'?HOME:
@@ -194,6 +245,13 @@ $('ex').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ex
 const saved=store.get('in',{});for(const[i,v]of Object.entries(saved)){const e=$(i);if(e&&i.startsWith('k-')){const o=e.value;e.value=v;if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=o}}
 const run=c=>{const v={};for(const[k,,,o]of c.f){const e=$(`k-${c.id}-${k}`);v[k]=o?e.value:e.value===''?NaN:+e.value}$('o-'+c.id).innerHTML=c.go(v)||'<span>എല്ലാ അളവുകളും ശരിയായി നൽകുക.</span>'};
 C.forEach(run);
+/* called when latest.json arrives */
+const fillCost=()=>{const E=$('k-cost-ar'),B=$('k-cost-br'),keep=(e,d)=>{const w=saved[e.id]??d;e.value=w;if(e.selectedIndex<0)e.value=d};
+const by={};COST.lists.forEach(l=>(by[l.district]??=[]).push(l));
+E.innerHTML=Object.entries(by).map(([d,L])=>`<optgroup label="${esc(d)}">${L.map(l=>`<option value="${esc(l.id)}">${esc(l.area)}, ${esc(l.when)}</option>`).join('')}</optgroup>`).join('')+'<option value="">മറ്റ് സ്ഥലം: നിരക്ക് ഞാൻ നൽകാം</option>';
+B.innerHTML=COST.brands.map(b=>`<option>${esc(b)}</option>`).join('');
+keep(E,COST.lists[0]?.id??'');keep(B,COST.brands[0]);run(C.find(c=>c.id==='cost'))};
+$('v-calc').addEventListener('input',e=>{const k=e.target.id.replace('k-cost-','');if(!/^r[csau]$/.test(k))return;const v={};['k','u','mc','wt','ar','br'].forEach(x=>v[x]=$('k-cost-'+x).value);const y=costKey(v,costItems(v)[k]);if(e.target.value)own[y]=e.target.value;else delete own[y];store.set('cr',own)});
 $('v-calc').addEventListener('input',e=>{const c=C.find(c=>e.target.id.startsWith('k-'+c.id+'-'));if(!c)return;saved[e.target.id]=e.target.value;store.set('in',saved);run(c)});
 const pick=id=>{store.set('c',id);C.forEach(c=>$('p-'+c.id).hidden=c.id!==id);document.querySelectorAll('#cs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.calc===id))};
 pick(C.some(c=>c.id===store.get('c'))?store.get('c'):'conc');
@@ -232,6 +290,7 @@ const draw=()=>{
  const R=D.rates;const dn=[...new Set(R.lists.map(l=>l.district))],mon=t=>{const[y,m]=t.split('-');return M[m-1]+' '+y},num=v=>v==null?'–':typeof v==='number'?v.toLocaleString('en-IN'):v,cft=v=>Math.round(v/35.3147);
  // newest list of each area
  const of=x=>{const b={};R.lists.filter(l=>l.district===x).forEach(l=>{if(!b[l.area]||l.date>b[l.area].date)b[l.area]=l});return Object.values(b).sort((p,q)=>q.date.localeCompare(p.date)||p.area.localeCompare(q.area))};
+ COST={lists:dn.flatMap(of).map(l=>({...l,id:l.district+'|'+l.area,when:mon(l.date)})),brands:(R.groups.find(([g])=>g.startsWith('Cement,'))?.[1]??[]).map(([i])=>i)};if(!COST.brands.length)COST.brands=['UltraTech'];fillCost();
  const rates=()=>{const L=of($('dist').value);
  $('en').textContent='Source: '+[...new Set(L.map(l=>l.source))].join('; ')+'. Tax, delivery എന്നിവ ഉൾപ്പെടുമോ എന്ന് list-ൽ ഇല്ലെങ്കിൽ ചോദിച്ച് ഉറപ്പാക്കുക. cft വില m³-ൽ നിന്ന് കണക്കാക്കിയതാണ്.';
  $('eh').innerHTML='<tr><th class="name">സാധനം</th>'+L.map(l=>`<th>${h(l.area)}<small style="display:block;font-weight:400">${mon(l.date)}</small></th>`).join('')+'</tr>';
@@ -256,7 +315,7 @@ show();
 </script>
 <script>
 {
-const VERSION='0.6 trial, 27 Dec 2026',el=i=>document.getElementById(i);
+const VERSION='0.7 trial, 27 Dec 2026',el=i=>document.getElementById(i);
 el('ver').textContent='Version '+VERSION+'.';
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 let later=false;try{later=localStorage.getItem('rr-noinst')==='1'}catch{}
