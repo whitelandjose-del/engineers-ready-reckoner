@@ -407,7 +407,18 @@
   ]
  },
  "ernakulam": {
-  "title": "LENSFED Ernakulam, ജൂലൈ 2026",
+  "title": "LENSFED Ernakulam",
+  "cols": [
+   [
+    "മൂവാറ്റുപുഴ",
+    "ഒക്ടോബർ 2026"
+   ],
+   [
+    "പറവൂർ",
+    "ജൂലൈ 2026"
+   ]
+  ],
+  "note": "Source: LENSFED Ernakulam (പറവൂർ, July 2026), LENSFED Muvattupuzha area (October 2026). Tax, delivery എന്നിവ ഉൾപ്പെടുമോ എന്ന് list-ൽ ഇല്ല. cft വില m³-ൽ നിന്ന് കണക്കാക്കിയതാണ്.",
   "groups": [
    [
     "Aggregate, sand, മണ്ണ്",
@@ -415,44 +426,44 @@
      [
       "20 mm metal",
       "m³",
-      2260,
-      64
+      1626,
+      2260
      ],
      [
       "40 mm metal",
       "m³",
-      2260,
-      64
+      1697,
+      2260
      ],
      [
       "6 mm metal",
       "m³",
-      2200,
-      62
+      1590,
+      2200
      ],
      [
       "M-sand",
       "m³",
-      2685,
-      76
+      1908,
+      2685
      ],
      [
       "P-sand",
       "m³",
-      2685,
-      76
+      2015,
+      2685
      ],
      [
       "Red earth (gravel)",
       "m³",
-      1150,
-      33
+      462,
+      1150
      ],
      [
       "Crusher clay",
       "m³",
-      825,
-      23
+      250,
+      825
      ]
     ]
    ],
@@ -462,21 +473,25 @@
      [
       "UltraTech",
       "ചാക്ക്",
+      350,
       350
      ],
      [
       "ACC",
       "ചാക്ക്",
+      340,
       340
      ],
      [
       "Ramco",
       "ചാക്ക്",
+      350,
       315
      ],
      [
       "Chettinad",
       "ചാക്ക്",
+      325,
       310
      ]
     ]
@@ -487,36 +502,43 @@
      [
       "Cement solid block 30×10×20 cm (4×8×12 in)",
       "എണ്ണം",
+      28,
       30
      ],
      [
       "Cement solid block 30×15×20 cm (6×8×12 in)",
       "എണ്ണം",
+      39,
       41
      ],
      [
       "AAC block 60×10×20 cm",
       "എണ്ണം",
+      59,
       72
      ],
      [
       "AAC block 60×15×20 cm",
       "എണ്ണം",
+      86,
       105
      ],
      [
       "AAC block 60×20×20 cm",
       "എണ്ണം",
+      120,
       120
      ],
      [
       "Semi wire-cut brick 21×10×6 cm",
       "എണ്ണം",
+      null,
       10
      ],
      [
       "ചെങ്കല്ല് (laterite) 35×17×20 cm",
       "എണ്ണം",
+      43,
       65
      ]
     ]
@@ -527,26 +549,31 @@
      [
       "Tata, JSW",
       "kg",
+      85,
       82
      ],
      [
       "Kairali, Kalliyath",
       "kg",
+      74,
       72
      ],
      [
       "GP hollow tube, Apollo",
       "kg",
+      106,
       100
      ],
      [
       "GI hollow tube, Apollo",
       "kg",
+      100,
       125
      ],
      [
       "GI hollow tube, Tata",
       "kg",
+      118,
       140
      ]
     ]
@@ -557,46 +584,55 @@
      [
       "Putty, cement base, Birla",
       "kg",
+      21,
       21
      ],
      [
       "Exterior cement primer",
       "litre",
+      170,
       200
      ],
      [
       "Exterior emulsion",
       "litre",
+      300,
       360
      ],
      [
       "Interior emulsion",
       "litre",
+      310,
       360
      ],
      [
       "Enamel primer",
       "litre",
+      240,
       200
      ],
      [
       "Wood primer",
       "litre",
+      250,
       280
      ],
      [
       "Enamel paint",
       "litre",
+      "300 glossy, 350 satin",
       300
      ],
      [
       "Epoxy primer",
       "litre",
+      410,
       400
      ],
      [
       "Epoxy paint",
       "litre",
+      430,
       560
      ]
     ]
@@ -607,51 +643,61 @@
      [
       "Copper wire 1 sq mm, 90 m (Finolex / V-Guard)",
       "coil",
+      1854,
       1900
      ],
      [
       "Copper wire 1.5 sq mm",
       "coil",
+      2850,
       2650
      ],
      [
       "Copper wire 2.5 sq mm",
       "coil",
+      4600,
       3200
      ],
      [
       "Copper wire 4 sq mm",
       "coil",
+      5900,
       4250
      ],
      [
       "Copper wire 6 sq mm",
       "coil",
+      9200,
       6500
      ],
      [
       "Bare copper wire",
       "kg",
+      1800,
       950
      ],
      [
       "Single phase DB, 12 way",
       "എണ്ണം",
+      1200,
       1650
      ],
      [
       "Three phase DB, 6 way",
       "എണ്ണം",
+      2800,
       9500
      ],
      [
       "Meter box, single phase",
       "എണ്ണം",
+      850,
       2000
      ],
      [
       "Meter box, three phase",
       "എണ്ണം",
+      1750,
       2800
      ]
     ]
