@@ -406,6 +406,311 @@
    }
   ]
  },
+ "rates": {
+  "groups": [
+   [
+    "Aggregate, sand, മണ്ണ്",
+    [
+     [
+      "20 mm metal",
+      "m³"
+     ],
+     [
+      "40 mm metal",
+      "m³"
+     ],
+     [
+      "6 mm metal",
+      "m³"
+     ],
+     [
+      "M-sand",
+      "m³"
+     ],
+     [
+      "P-sand",
+      "m³"
+     ],
+     [
+      "Red earth (gravel)",
+      "m³"
+     ],
+     [
+      "Crusher clay",
+      "m³"
+     ]
+    ]
+   ],
+   [
+    "Cement, 50 kg",
+    [
+     [
+      "UltraTech",
+      "ചാക്ക്"
+     ],
+     [
+      "ACC",
+      "ചാക്ക്"
+     ],
+     [
+      "Ramco",
+      "ചാക്ക്"
+     ],
+     [
+      "Chettinad",
+      "ചാക്ക്"
+     ]
+    ]
+   ],
+   [
+    "Block, ഇഷ്ടിക, ചെങ്കല്ല്",
+    [
+     [
+      "Cement solid block 30×10×20 cm (4×8×12 in)",
+      "എണ്ണം"
+     ],
+     [
+      "Cement solid block 30×15×20 cm (6×8×12 in)",
+      "എണ്ണം"
+     ],
+     [
+      "AAC block 60×10×20 cm",
+      "എണ്ണം"
+     ],
+     [
+      "AAC block 60×15×20 cm",
+      "എണ്ണം"
+     ],
+     [
+      "AAC block 60×20×20 cm",
+      "എണ്ണം"
+     ],
+     [
+      "Semi wire-cut brick 21×10×6 cm",
+      "എണ്ണം"
+     ],
+     [
+      "ചെങ്കല്ല് (laterite) 35×17×20 cm",
+      "എണ്ണം"
+     ]
+    ]
+   ],
+   [
+    "Steel",
+    [
+     [
+      "Tata, JSW",
+      "kg"
+     ],
+     [
+      "Kairali, Kalliyath",
+      "kg"
+     ],
+     [
+      "GP hollow tube, Apollo",
+      "kg"
+     ],
+     [
+      "GI hollow tube, Apollo",
+      "kg"
+     ],
+     [
+      "GI hollow tube, Tata",
+      "kg"
+     ]
+    ]
+   ],
+   [
+    "Paint (Asian / Berger തുല്യം)",
+    [
+     [
+      "Putty, cement base, Birla",
+      "kg"
+     ],
+     [
+      "Exterior cement primer",
+      "litre"
+     ],
+     [
+      "Exterior emulsion",
+      "litre"
+     ],
+     [
+      "Interior emulsion",
+      "litre"
+     ],
+     [
+      "Enamel primer",
+      "litre"
+     ],
+     [
+      "Wood primer",
+      "litre"
+     ],
+     [
+      "Enamel paint",
+      "litre"
+     ],
+     [
+      "Epoxy primer",
+      "litre"
+     ],
+     [
+      "Epoxy paint",
+      "litre"
+     ]
+    ]
+   ],
+   [
+    "Electrical",
+    [
+     [
+      "Copper wire 1 sq mm, 90 m (Finolex / V-Guard)",
+      "coil"
+     ],
+     [
+      "Copper wire 1.5 sq mm",
+      "coil"
+     ],
+     [
+      "Copper wire 2.5 sq mm",
+      "coil"
+     ],
+     [
+      "Copper wire 4 sq mm",
+      "coil"
+     ],
+     [
+      "Copper wire 6 sq mm",
+      "coil"
+     ],
+     [
+      "Bare copper wire",
+      "kg"
+     ],
+     [
+      "Single phase DB, 12 way",
+      "എണ്ണം"
+     ],
+     [
+      "Three phase DB, 6 way",
+      "എണ്ണം"
+     ],
+     [
+      "Meter box, single phase",
+      "എണ്ണം"
+     ],
+     [
+      "Meter box, three phase",
+      "എണ്ണം"
+     ]
+    ]
+   ]
+  ],
+  "lists": [
+   {
+    "district": "എറണാകുളം",
+    "en": "Ernakulam",
+    "area": "മൂവാറ്റുപുഴ",
+    "date": "2026-10",
+    "source": "LENSFED Muvattupuzha area",
+    "v": {
+     "20 mm metal": 1626,
+     "40 mm metal": 1697,
+     "6 mm metal": 1590,
+     "M-sand": 1908,
+     "P-sand": 2015,
+     "Red earth (gravel)": 462,
+     "Crusher clay": 250,
+     "UltraTech": 350,
+     "ACC": 340,
+     "Ramco": 350,
+     "Chettinad": 325,
+     "Cement solid block 30×10×20 cm (4×8×12 in)": 28,
+     "Cement solid block 30×15×20 cm (6×8×12 in)": 39,
+     "AAC block 60×10×20 cm": 59,
+     "AAC block 60×15×20 cm": 86,
+     "AAC block 60×20×20 cm": 120,
+     "ചെങ്കല്ല് (laterite) 35×17×20 cm": 43,
+     "Tata, JSW": 85,
+     "Kairali, Kalliyath": 74,
+     "GP hollow tube, Apollo": 106,
+     "GI hollow tube, Apollo": 100,
+     "GI hollow tube, Tata": 118,
+     "Putty, cement base, Birla": 21,
+     "Exterior cement primer": 170,
+     "Exterior emulsion": 300,
+     "Interior emulsion": 310,
+     "Enamel primer": 240,
+     "Wood primer": 250,
+     "Enamel paint": "300 glossy, 350 satin",
+     "Epoxy primer": 410,
+     "Epoxy paint": 430,
+     "Copper wire 1 sq mm, 90 m (Finolex / V-Guard)": 1854,
+     "Copper wire 1.5 sq mm": 2850,
+     "Copper wire 2.5 sq mm": 4600,
+     "Copper wire 4 sq mm": 5900,
+     "Copper wire 6 sq mm": 9200,
+     "Bare copper wire": 1800,
+     "Single phase DB, 12 way": 1200,
+     "Three phase DB, 6 way": 2800,
+     "Meter box, single phase": 850,
+     "Meter box, three phase": 1750
+    }
+   },
+   {
+    "district": "എറണാകുളം",
+    "en": "Ernakulam",
+    "area": "പറവൂർ",
+    "date": "2026-07",
+    "source": "LENSFED Ernakulam",
+    "v": {
+     "20 mm metal": 2260,
+     "40 mm metal": 2260,
+     "6 mm metal": 2200,
+     "M-sand": 2685,
+     "P-sand": 2685,
+     "Red earth (gravel)": 1150,
+     "Crusher clay": 825,
+     "UltraTech": 350,
+     "ACC": 340,
+     "Ramco": 315,
+     "Chettinad": 310,
+     "Cement solid block 30×10×20 cm (4×8×12 in)": 30,
+     "Cement solid block 30×15×20 cm (6×8×12 in)": 41,
+     "AAC block 60×10×20 cm": 72,
+     "AAC block 60×15×20 cm": 105,
+     "AAC block 60×20×20 cm": 120,
+     "Semi wire-cut brick 21×10×6 cm": 10,
+     "ചെങ്കല്ല് (laterite) 35×17×20 cm": 65,
+     "Tata, JSW": 82,
+     "Kairali, Kalliyath": 72,
+     "GP hollow tube, Apollo": 100,
+     "GI hollow tube, Apollo": 125,
+     "GI hollow tube, Tata": 140,
+     "Putty, cement base, Birla": 21,
+     "Exterior cement primer": 200,
+     "Exterior emulsion": 360,
+     "Interior emulsion": 360,
+     "Enamel primer": 200,
+     "Wood primer": 280,
+     "Enamel paint": 300,
+     "Epoxy primer": 400,
+     "Epoxy paint": 560,
+     "Copper wire 1 sq mm, 90 m (Finolex / V-Guard)": 1900,
+     "Copper wire 1.5 sq mm": 2650,
+     "Copper wire 2.5 sq mm": 3200,
+     "Copper wire 4 sq mm": 4250,
+     "Copper wire 6 sq mm": 6500,
+     "Bare copper wire": 950,
+     "Single phase DB, 12 way": 1650,
+     "Three phase DB, 6 way": 9500,
+     "Meter box, single phase": 2000,
+     "Meter box, three phase": 2800
+    }
+   }
+  ]
+ },
  "ernakulam": {
   "title": "LENSFED Ernakulam",
   "cols": [
