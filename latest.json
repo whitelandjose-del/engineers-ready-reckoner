@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-27",
- "pricesChecked": "2026-12-27",
+ "updated": "2026-12-28",
+ "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "garage-studio-2026",
+   "added": "2026-12-28",
+   "date": "2026-12-26",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "പഴയ garage പൊളിക്കാതെ studio ആക്കി, മാറ്റിയത് roof മാത്രം",
+   "body": "ഇംഗ്ലണ്ടിലെ Hertfordshire-ൽ 1980-കളിലെ brick garage ഒരു ചിത്രകാരന്റെ 36 m² studio ആയി. Edward McCann Architects ചുമരുകൾ നിലനിർത്തി, പുറത്ത് insulation-ഉം cement-wood board cladding-ഉം നൽകി. Timber frame-ൽ translucent polycarbonate വെച്ച പുതിയ roof lantern വഴി അകത്ത് ഒരേപോലെ വെളിച്ചം കിട്ടുന്നു.",
+   "use": "പഴയ garage-ഓ outhouse-ഓ ഓഫീസോ studio-യോ ആക്കാൻ നോക്കാവുന്ന മാതൃക. കേരളത്തിലെ ചൂടിൽ polycarbonate roof-ന് shading-ഉം ventilation-ഉം കൂടി വേണം.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/"
+  },
+  {
+   "id": "amk-library-2026",
+   "added": "2026-12-28",
+   "date": "2026-12-26",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "Mall-ലെ cinema hall ലൈബ്രറിയായി: സിംഗപ്പൂരിലെ Ang Mo Kio",
+   "body": "Shopping mall-ന്റെ നാലാം നിലയിലെ പഴയ cinema, Scott Brownrigg ഏകദേശം 3,000 m² ലൈബ്രറിയാക്കി മാറ്റി. ഇരട്ട ഉയരമുള്ള foyer-ൽ പുസ്തകങ്ങളുടെ spiral tower ഉണ്ട്. പകൽവെളിച്ചമില്ലാത്ത സ്ഥലമായതിനാൽ terracotta tile, wood finish, ചെടികൾ എന്നിവ കൊണ്ടാണ് അകം ഒരുക്കിയത്.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
+  },
   {
    "id": "is800-2026",
    "added": "2026-12-27",
@@ -49,10 +72,16 @@
    "area": "kerala",
    "topic": "Building permit",
    "title": "Highway-യുടെ അടുത്ത് permit-ന് NHAI / PWD അനുമതി നിർബന്ധം",
-   "body": "അപകടസാധ്യതയുള്ള മേഖലകളിൽ building permit-ഉം trade licence-ഉം നൽകുന്നതിനോ പുതുക്കുന്നതിനോ മുമ്പ് തദ്ദേശസ്ഥാപനങ്ങൾ NH-ന് NHAI-യുടെയും SH-ന് PWD-യുടെയും അനുമതി വാങ്ങണം. വീടുകൾക്കും ഇത് ബാധകമാണ്. ഏതൊക്കെ ഭാഗങ്ങളാണ് ഈ മേഖലയെന്ന് circular-ൽ പറയുന്നില്ല; അത് വിജ്ഞാപനം ചെയ്യുന്നതുവരെ ചില തദ്ദേശസ്ഥാപനങ്ങൾ permit നിർത്തിവെച്ചതായും റിപ്പോർട്ടുണ്ട്.",
+   "body": "അപകടസാധ്യതയുള്ള മേഖലകളിൽ building permit-ഉം trade licence-ഉം നൽകുന്നതിനോ പുതുക്കുന്നതിനോ മുമ്പ് തദ്ദേശസ്ഥാപനങ്ങൾ NH-ന് NHAI-യുടെയും SH-ന് PWD-യുടെയും അനുമതി വാങ്ങണം. വീടുകൾക്കും ഇത് ബാധകമാണ്. നിലവിലുള്ള permit-കളും licence-കളും 30 ദിവസത്തിനകം പുനഃപരിശോധിക്കണം. ഏതൊക്കെ ഭാഗങ്ങളാണ് ഈ മേഖലയെന്ന് circular-ൽ പറയുന്നില്ല; അത് വിജ്ഞാപനം ചെയ്യുന്നതുവരെ ചില തദ്ദേശസ്ഥാപനങ്ങൾ permit നിർത്തിവെച്ചതായും റിപ്പോർട്ടുണ്ട്.",
    "use": "NH / SH അരികിലെ plot ആണെങ്കിൽ plan തയ്യാറാക്കുന്നതിന് മുമ്പ് പഞ്ചായത്തിലോ നഗരസഭയിലോ ചോദിക്കുക.",
    "src": "Onmanorama",
-   "url": "https://www.onmanorama.com/news/kerala/2026/12/08/construction-permits-mandatory-highway-approval.html"
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/08/construction-permits-mandatory-highway-approval.html",
+   "more": [
+    [
+     "Kalakaumudi",
+     "https://www.kalakaumudi.com/kerala/new-construction-rules-near-national-and-state-highways-in-kerala-12877972"
+    ]
+   ]
   },
   {
    "id": "sc-nh-40-75",
@@ -218,7 +247,7 @@
    "press": "360",
    "pdate": "2026-09-27",
    "web": "330–385",
-   "prev": "",
+   "prev": "330–385",
    "gov": "390"
   },
   {
@@ -227,7 +256,7 @@
    "press": "64–85",
    "pdate": "2026-09-27",
    "web": "55–64",
-   "prev": "",
+   "prev": "55–64",
    "gov": "71"
   },
   {
@@ -236,7 +265,7 @@
    "press": "72–80",
    "pdate": "2026-11-18",
    "web": "53–62",
-   "prev": "",
+   "prev": "53–62",
    "gov": "66"
   },
   {
@@ -281,7 +310,7 @@
    "press": "",
    "pdate": "",
    "web": "11–13",
-   "prev": "",
+   "prev": "11–13",
    "gov": "11"
   },
   {
@@ -290,7 +319,7 @@
    "press": "55",
    "pdate": "2026-09-27",
    "web": "61–76",
-   "prev": "",
+   "prev": "61–76",
    "gov": ""
   }
  ],
