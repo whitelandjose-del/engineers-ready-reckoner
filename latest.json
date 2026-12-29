@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "permit-fee-refund-dec31",
+   "added": "2026-12-29",
+   "date": "2026-10-26",
+   "area": "kerala",
+   "topic": "Building permit",
+   "title": "അധികം അടച്ച permit fee തിരികെ കിട്ടാൻ ഡിസംബർ 31 വരെ മാത്രം",
+   "body": "2023 ഏപ്രിൽ 10-ന് കൂട്ടിയ നിരക്കിൽ application fee, permit fee, layout scrutiny fee എന്നിവ അടച്ചവർക്ക്, 2024 ഓഗസ്റ്റ് 1-ന് കുറച്ച നിരക്കിനേക്കാൾ അധികമായി അടച്ച തുക തിരികെ കിട്ടും. ഇനി സമയം നീട്ടില്ലെന്നാണ് ഒക്ടോബറിലെ റിപ്പോർട്ട്.",
+   "use": "ഈ കാലയളവിൽ permit എടുത്ത client-കളെ ഉടൻ അറിയിക്കുക. അപേക്ഷ K-SMART വഴി online ആണെന്ന് Suprabhaatham; permit, fee receipt, bank വിവരം എന്നിവ കരുതുക.",
+   "src": "Deshabhimani",
+   "url": "https://www.deshabhimani.com/News/kerala/applications-for-building-permit-fee-refunds-can-be-submitted-until-december-31-br9",
+   "more": [
+    [
+     "Suprabhaatham",
+     "https://www.suprabhaatham.com/details/475010/building-construction-extra-fees-have-get-a-refund-until-december-31st"
+    ],
+    [
+     "വേണ്ട രേഖകൾ: TV9 (2025)",
+     "https://www.malayalamtv9.com/business/how-to-apply-for-refund-of-building-permit-fees-from-the-local-self-government-body-in-kerala-2153550.html"
+    ]
+   ]
+  },
+  {
+   "id": "neriamangalam-bridge",
+   "added": "2026-12-29",
+   "date": "2026-12-28",
+   "area": "kerala",
+   "topic": "Infrastructure",
+   "title": "നേര്യമംഗലം പുതിയ പാലം trial run-ന് തുറന്നു",
+   "body": "പെരിയാറിന് കുറുകെ, 1935-ലെ പഴയ പാലത്തിന് സമാന്തരമായി പണിത 214 m പാലത്തിലൂടെ തിങ്കളാഴ്ച വൈകിട്ട് 4 മുതൽ വാഹനങ്ങൾ ഓടിത്തുടങ്ങി. 42 m വീതമുള്ള അഞ്ച് span-ഉള്ള bowstring steel arch ആണ്. ആകെ വീതി 13 m: 8 m carriageway, ഇരുവശത്തും 1.5 m footpath. പഴയ പാലത്തിന് 4.9 m മാത്രമാണ് വീതി.",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/new-neriamangalam-bridge-trial-traffic.html"
+  },
+  {
+   "id": "kannippuram-bridge",
+   "added": "2026-12-29",
+   "date": "2026-12-27",
+   "area": "kerala",
+   "topic": "Infrastructure",
+   "title": "നെയ്യാറ്റിൻകര കന്നിപ്പുറം പാലം: approach road-ന് വഴി തെളിഞ്ഞു",
+   "body": "കോടതി വളപ്പിലെ മതിൽ പൊളിച്ച് approach road പണി തുടങ്ങി. മൂന്ന് span-ഉം തീർന്നു, girder സ്ഥാപിക്കൽ നടക്കുന്നു. KIIFB അനുവദിച്ചത് ₹15.17 കോടി, അതിൽ ₹9.89 കോടി civil work-ന്. ആറ് മാസത്തിനകം തുറക്കുമെന്നാണ് ഉദ്യോഗസ്ഥരുടെ പ്രതീക്ഷ.",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/27/neyyattinkara-court-wall-demolished-for-bridge-access.html"
+  },
+  {
+   "id": "glass-brick-kitchen",
+   "added": "2026-12-29",
+   "date": "2026-12-27",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "സ്വകാര്യത കളയാതെ വെളിച്ചം: glass brick ചുമരുള്ള അടുക്കള",
+   "body": "ലണ്ടനിലെ പഴയ terrace house-ന്റെ പിന്നിലെ extension-ൽ THISS Studio glass brick ചുമരും skylight-ഉം ഉപയോഗിച്ചു. ചരിഞ്ഞ timber truss-കളാണ് skylight താങ്ങുന്നത്. ഏകദേശം 1 m ചരിവുള്ള plot-ന് അനുസരിച്ച് hallway-യിൽ നിന്ന് അടുക്കളയിലേക്ക് പടികൾ ഇറങ്ങുന്നു.",
+   "use": "അടുത്ത വീടിനോട് ചേർന്ന ചുമരിൽ വെളിച്ചം വേണ്ടപ്പോൾ glass brick പരിഗണിക്കാം; അത് load താങ്ങില്ല, മുകളിൽ lintel വേണം.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/"
+  },
   {
    "id": "garage-studio-2026",
    "added": "2026-12-28",
