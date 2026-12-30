@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "wayanad-township-p2",
+   "added": "2026-12-30",
+   "date": "2026-12-28",
+   "area": "kerala",
+   "topic": "Infrastructure",
+   "title": "വയനാട് township: രണ്ടാം ഘട്ടത്തിൽ 149-ൽ 108 വീടുകൾ തീർന്നു",
+   "body": "കൽപ്പറ്റ Elstone Estate-ലെ രണ്ടാം ഘട്ടത്തിൽ 149 വീടുകളാണ്. തിങ്കളാഴ്ച വരെ 108 എണ്ണം തീർന്നു; ഡിസംബർ 31-നകം ബാക്കി തീർത്ത് ജനുവരി ആദ്യവാരം താക്കോൽ കൊടുക്കാനാണ് ലക്ഷ്യം, തീയതി തീരുമാനിച്ചിട്ടില്ല. ULCCS ആണ് contractor; ഏകദേശം 500 തൊഴിലാളികൾ site-ൽ ഉണ്ട്. 2 kW solar unit-കളിൽ 73 എണ്ണം മാത്രമേ commission ചെയ്തിട്ടുള്ളൂ. 70 വീടുകളുള്ള മൂന്നാം ഘട്ടവും തുടങ്ങി.",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html"
+  },
+  {
+   "id": "enr-feats-2026",
+   "added": "2026-12-30",
+   "date": "2026-12-29",
+   "area": "world",
+   "topic": "Infrastructure",
+   "title": "2026-ലെ 10 engineering വിസ്മയങ്ങൾ: ENR പട്ടിക",
+   "body": "Pittsburgh-ൽ ഏകദേശം 10,000 tonne ഭാരമുള്ള steel പാലം 10 മണിക്കൂറിനുള്ളിൽ 31 m തെന്നിച്ചു നീക്കി സ്ഥാപിച്ചു; പഴയത് പൊളിക്കൽ ഉൾപ്പെടെ 17 ദിവസം. Montreal Olympic Stadium-ന്റെ 3,700 ton steel roof ആറ് ദിവസം കൊണ്ട് 55 m ഉയർത്തി. San Diego airport terminal-ൽ buckling-restrained brace ഉപയോഗിച്ച് നൂറോളം column ഒഴിവാക്കി.",
+   "use": "ഗതാഗതം അധികനാൾ തടയാൻ പറ്റാത്തിടത്ത്, പാലം അരികിൽ പണിത് തെന്നിച്ചു കയറ്റുന്ന slide-in രീതി പരിഗണിക്കാം.",
+   "src": "ENR",
+   "url": "https://www.enr.com/articles/64601-just-how-10-extraordinary-engineering-feats-of-2026"
+  },
   {
    "id": "permit-fee-refund-dec31",
    "added": "2026-12-29",
@@ -9,7 +32,7 @@
    "area": "kerala",
    "topic": "Building permit",
    "title": "അധികം അടച്ച permit fee തിരികെ കിട്ടാൻ ഡിസംബർ 31 വരെ മാത്രം",
-   "body": "2023 ഏപ്രിൽ 10-ന് കൂട്ടിയ നിരക്കിൽ application fee, permit fee, layout scrutiny fee എന്നിവ അടച്ചവർക്ക്, 2024 ഓഗസ്റ്റ് 1-ന് കുറച്ച നിരക്കിനേക്കാൾ അധികമായി അടച്ച തുക തിരികെ കിട്ടും. ഇനി സമയം നീട്ടില്ലെന്നാണ് ഒക്ടോബറിലെ റിപ്പോർട്ട്.",
+   "body": "2023 ഏപ്രിൽ 10-ന് കൂട്ടിയ നിരക്കിൽ application fee, permit fee, layout scrutiny fee എന്നിവ അടച്ചവർക്ക്, 2024 ഓഗസ്റ്റ് 1-ന് കുറച്ച നിരക്കിനേക്കാൾ അധികമായി അടച്ച തുക തിരികെ കിട്ടും. സമയം നീട്ടിയത് സർക്കാർ ഉത്തരവിലൂടെയാണെന്ന് Sathyam Online; ഇനി നീട്ടില്ലെന്നാണ് ഒക്ടോബറിലെ റിപ്പോർട്ട്.",
    "use": "ഈ കാലയളവിൽ permit എടുത്ത client-കളെ ഉടൻ അറിയിക്കുക. അപേക്ഷ K-SMART വഴി online ആണെന്ന് Suprabhaatham; permit, fee receipt, bank വിവരം എന്നിവ കരുതുക.",
    "src": "Deshabhimani",
    "url": "https://www.deshabhimani.com/News/kerala/applications-for-building-permit-fee-refunds-can-be-submitted-until-december-31-br9",
@@ -21,6 +44,10 @@
     [
      "വേണ്ട രേഖകൾ: TV9 (2025)",
      "https://www.malayalamtv9.com/business/how-to-apply-for-refund-of-building-permit-fees-from-the-local-self-government-body-in-kerala-2153550.html"
+    ],
+    [
+     "Sathyam Online",
+     "https://www.sathyamonline.com/news/news-keralam/thiruvananthapuram-12755046"
     ]
    ]
   },
