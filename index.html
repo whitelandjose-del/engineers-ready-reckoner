@@ -165,6 +165,10 @@ const WAGEC=[
 ['Container, Taurus പോലുള്ള heavy വാഹനങ്ങൾ','നിർമ്മാണ ആവശ്യത്തിന് site-ൽ വരുന്ന ഇവ, agreement-ൽ ഒപ്പിട്ട സംഘടനകളിലെ തൊഴിലാളികൾക്ക് മാത്രം ബാധകം.'],
 ['List-ൽ ഇല്ലാത്ത ഇനം, തർക്കം','തർക്കപരിഹാര കമ്മിറ്റിയുടെ തീരുമാനം എല്ലാ വിഭാഗങ്ങളും അംഗീകരിക്കണം.']];
 
+/* organisations named in the agreement, no persons */
+const WAGEO=[['തൊഴിലുടമ സംഘടനകൾ',['Builders Association of India (BAI): എറണാകുളം, ആലുവ, അങ്കമാലി, തൃപ്പൂണിത്തുറ, മൂവാറ്റുപുഴ','Confederation of Real Estate & Developers Association of India, Cochin Chapter','Association of Piling Specialists (APS)','All Kerala Government Contractors Association (AKGCA)','Kerala CPWD Contractors Association','Greater Cochin Lorry Owners & Suppliers Association','Licensed Engineers & Supervisors Federation (LENSFED)']],
+['തൊഴിലാളി സംഘടനകൾ',['എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് യൂണിയൻ (CITU)','എറണാകുളം ഡിസ്ട്രിക്ട് ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് കോൺഗ്രസ് (INTUC)','എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് യൂണിയൻ (AITUC)','എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ മസ്ദൂർ സംഘം (BMS)','സ്റ്റേറ്റ് ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് ഫെഡറേഷൻ (STU)']]];
+
 /* ---------- calculators ---------- */
 const mixes=['1:3','1:4','1:5','1:6'],row=(a,b,c='')=>`<div><span>${a}</span><b class="${c}">${b}</b></div>`;
 const need=(...x)=>x.every(n=>Number.isFinite(n)&&n>0);
@@ -282,10 +286,10 @@ const photo=b=>{const p=PHOTO[b[1]];return p?`<figure><img src="photos/${p[0]}.w
 const BESTV=`<h2>2026-ലെ മികച്ച നിർമ്മിതികൾ</h2><p class="src">2026-ൽ പൂർത്തിയായതോ തുറന്നതോ ആയ ${BEST.length} നിർമ്മിതികൾ. പരിശോധിച്ചത് 30 Dec 2026.</p><div class="chips" id="ba"><button data-a="all" aria-pressed="true">എല്ലാം</button>${Object.entries(AREA).map(([k,n])=>`<button data-a="${k}" aria-pressed="false">${n}</button>`).join('')}</div>${BEST.map((b,i)=>`<article id="b-${i}" data-a="${b[0]}"><p class="src">${AREA[b[0]]} · ${esc(b[3])} · ${esc(b[4])}</p><h3>${esc(b[1])}, ${esc(b[2])}</h3>${photo(b)}<p>${esc(b[5])}</p><div class="lk">${b[6].map(([t,u])=>`<a href="${u}">${esc(t)}${/^(ArchDaily|Dezeen)$/.test(t)?': കൂടുതൽ ഫോട്ടോ':''}</a>`).join('')}</div></article>`).join('')}<p class="note">ഫോട്ടോ ഇവിടെ ചേർത്തത് പുനഃപ്രസിദ്ധീകരണത്തിന് അനുമതിയുള്ളവ മാത്രം. ബാക്കിയുള്ളവയ്ക്ക് source page നോക്കുക. ഇത് ഔദ്യോഗിക ranking അല്ല; award, record, engineering പ്രത്യേകത എന്നിവ നോക്കി തിരഞ്ഞെടുത്തതാണ്. അളവുകൾ source-ൽ പറയുന്നവയാണ്.</p>`;
 const wage=x=>typeof x[3]==='number'?'₹ '+x[3].toLocaleString('en-IN',{minimumFractionDigits:x[3]%1?2:0}):x[3];
 const WAGEV=`<h2>കയറ്റിറക്ക് കൂലി: എറണാകുളം ജില്ല</h2><p class="src">നിർമ്മാണ മേഖലയിലെ കൂലിപ്പട്ടിക 2026–2028. ജില്ലാ ലേബർ ഓഫീസറുടെ സാന്നിദ്ധ്യത്തിൽ 17 Jan 2026-ന് ഒപ്പുവച്ചത്.</p><p><b id="wx">17 Jan 2026 മുതൽ 16 Jan 2028 വരെ ബാധകം.</b> ചുമട്ടുതൊഴിലാളി ക്ഷേമബോർഡിന്റെ 27% levy ഉൾപ്പെട്ട കൂലിയാണ്.</p>
-<label for="wq">ഇനം തിരയുക</label><input id="wq" type="search" placeholder="solid block, cement, tiles, കമ്പി" autocomplete="off"><div class="chips" id="wg">${WAGE.map((g,i)=>`<button data-g="${i}">${esc(g[0])}</button>`).join('')}<button data-g="c">വ്യവസ്ഥകൾ: രാത്രി, അവധി</button></div><p id="wn" hidden>ഈ ഇനം list-ൽ കണ്ടില്ല. മറ്റൊരു വാക്ക് ഉപയോഗിച്ച് നോക്കൂ.</p>
+<label for="wq">ഇനം തിരയുക</label><input id="wq" type="search" placeholder="solid block, cement, tiles, കമ്പി" autocomplete="off"><div class="chips" id="wg">${WAGE.map((g,i)=>`<button data-g="${i}">${esc(g[0])}</button>`).join('')}<button data-g="c">വ്യവസ്ഥകൾ: രാത്രി, അവധി</button><button data-g="o">സംഘടനകൾ</button></div><p id="wn" hidden>ഈ ഇനം list-ൽ കണ്ടില്ല. മറ്റൊരു വാക്ക് ഉപയോഗിച്ച് നോക്കൂ.</p>
 ${WAGE.map((g,i)=>`<div class="wg" id="wg-${i}"><h3>${esc(g[0])}</h3><table><thead><tr><th>ഇനം</th><th class="amt">കൂലി</th></tr></thead><tbody>${g[2].map(x=>`<tr id="w-${x[0]}"><td>${esc(x[1])}<small>No. ${x[0]}</small></td><td class="amt"><b>${wage(x)}</b>${x[2]?`<small>${esc(x[2])}</small>`:''}</td></tr>`).join('')}</tbody></table></div>`).join('')}
 <p class="note">കൂലിക്ക് താഴെ unit ഇല്ലെങ്കിൽ list-ൽ അത് പറഞ്ഞിട്ടില്ല. കയറ്റാനാണോ ഇറക്കാനാണോ എന്ന് പറയാത്ത ഇനങ്ങളിലും അങ്ങനെതന്നെ; പണി തുടങ്ങുന്നതിന് മുമ്പ് ഉറപ്പാക്കുക.</p>
-<h3 id="wc">വ്യവസ്ഥകൾ</h3>${WAGEC.map(([t,x])=>`<p class="note"><b>${t}.</b> ${x}</p>`).join('')}<p class="note">വ്യവസ്ഥകൾ ചുരുക്കിയതാണ്. തർക്കം വന്നാൽ ഒപ്പുവച്ച agreement ആണ് അന്തിമം.</p>`;
+<h3 id="wc">വ്യവസ്ഥകൾ</h3>${WAGEC.map(([t,x])=>`<p class="note"><b>${t}.</b> ${x}</p>`).join('')}<p class="note">വ്യവസ്ഥകൾ ചുരുക്കിയതാണ്. തർക്കം വന്നാൽ ഒപ്പുവച്ച agreement ആണ് അന്തിമം.</p><h3 id="wo">ചർച്ചയിൽ പങ്കെടുത്ത സംഘടനകൾ</h3>${WAGEO.map(([t,l])=>`<p class="note"><b>${t}</b></p><ul class="note">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}<p class="note">ജില്ലാ ലേബർ ഓഫീസറുടെയും കേരള ചുമട്ടുതൊഴിലാളി ക്ഷേമബോർഡ് പ്രതിനിധികളുടെയും സാന്നിദ്ധ്യത്തിലായിരുന്നു ചർച്ച.</p>`;
 const V=[['home','Home'],['latest','Latest news'],['best','Best of 2026'],['prices','Material prices'],['wages','Loading wages'],['calc','Calculator'],['concrete','Concrete'],['steel','Steel'],['masonry','Masonry'],['loads','Loads'],['arch','Architecture'],['rules','Kerala rules'],['units','Units'],['check','Checklist'],['sources','Sources']];
 const table=(t,i,v)=>`<h3 id="t-${v}-${i}">${esc(t.t)}</h3><p class="src">${esc(t.s)}</p><div class="${t.k==='scroll'?'scroll':''}"><table ${t.id?`id="${t.id}"`:''} class="${t.k==='stack'?'stack':''}"><thead><tr>${t.h.map((h,j)=>`<th class="${j?'':'name'}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.r.map(r=>`<tr>${r.map((c,j)=>`<td class="${j?'':'name'}" data-l="${esc(t.h[j])}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.n?`<p class="note">${esc(t.n)}</p>`:''}`;
 const field=(c,[k,l,d,o,pre='',on])=>{const id=`k-${c.id}-${k}`,at=on?` data-for="${on}"`:'';if(!o)return`<label for="${id}"${at}>${esc(l)}<input id="${id}" type="number" inputmode="decimal" step="any" value="${d}"></label>`;const e=Array.isArray(o)?o.map(x=>[x,pre+x]):Object.entries(o);return`<label for="${id}"${at}>${esc(l)}<select id="${id}">${e.map(([a,b])=>`<option value="${a}"${a===String(d)?' selected':''}>${esc(b)}</option>`).join('')}</select></label>`};
@@ -355,7 +359,7 @@ $('res').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b
 /* loading wages: filter in the list; the end date turns red when it is over */
 const wageFind=()=>{const w=$('wq').value.toLowerCase().trim().split(/\s+/);let n=0;WAGE.forEach(([g,z,r],i)=>{let k=0;r.forEach(x=>{const on=w.every(y=>(x[1]+' '+x[2]+' '+g+' '+z).toLowerCase().includes(y));$('w-'+x[0]).hidden=!on;k+=on});$('wg-'+i).hidden=!k;n+=k});$('wn').hidden=n>0};
 $('wq').addEventListener('input',wageFind);
-$('wg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('wq').value='';wageFind();$(b.dataset.g==='c'?'wc':'wg-'+b.dataset.g).scrollIntoView()}});
+$('wg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('wq').value='';wageFind();$({c:'wc',o:'wo'}[b.dataset.g]||'wg-'+b.dataset.g).scrollIntoView()}});
 $('res').addEventListener('click',()=>{$('wq').value='';wageFind()},true);
 if(Date.now()>=Date.parse('2028-01-17T00:00:00+05:30')){$('wx').className='bad';$('wx').textContent='ഈ list-ന്റെ കാലാവധി 16 Jan 2028-ന് കഴിഞ്ഞു. പുതിയ കൂലിപ്പട്ടിക നോക്കുക.'}
 /* best of 2026: area filter; a search result must not land on a hidden item */
@@ -405,7 +409,7 @@ show();
 </script>
 <script>
 {
-const VERSION='0.10 trial, 30 Dec 2026',el=i=>document.getElementById(i);
+const VERSION='0.11 trial, 30 Dec 2026',el=i=>document.getElementById(i);
 el('ver').textContent='Version '+VERSION+'.';
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 let later=false;try{later=localStorage.getItem('rr-noinst')==='1'}catch{}
