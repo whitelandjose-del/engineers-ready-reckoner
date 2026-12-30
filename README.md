@@ -13,6 +13,7 @@ Static site with no build step. Host the main branch root with GitHub Pages.
 
 ## Best of 2026
 The `BEST` list in `index.html`. Changing it is a release (see above).
+Photos are in `photos/`, listed in `PHOTO` with credit and licence. Use only free-licence photos (Wikimedia Commons, or the owner's written permission), keep the credit line, and add each file to `FILES` in `sw.js`.
 
 ## Before giving it to all members
 - Room sizes and window areas are from NBC 2016 and labelled as the old code in the app. Not checked against SP 7:2026.
