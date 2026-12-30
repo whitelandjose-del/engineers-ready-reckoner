@@ -11,7 +11,11 @@
    "title": "വയനാട് township: രണ്ടാം ഘട്ടത്തിൽ 149-ൽ 108 വീടുകൾ തീർന്നു",
    "body": "കൽപ്പറ്റ Elstone Estate-ലെ രണ്ടാം ഘട്ടത്തിൽ 149 വീടുകളാണ്. തിങ്കളാഴ്ച വരെ 108 എണ്ണം തീർന്നു; ഡിസംബർ 31-നകം ബാക്കി തീർത്ത് ജനുവരി ആദ്യവാരം താക്കോൽ കൊടുക്കാനാണ് ലക്ഷ്യം, തീയതി തീരുമാനിച്ചിട്ടില്ല. ULCCS ആണ് contractor; ഏകദേശം 500 തൊഴിലാളികൾ site-ൽ ഉണ്ട്. 2 kW solar unit-കളിൽ 73 എണ്ണം മാത്രമേ commission ചെയ്തിട്ടുള്ളൂ. 70 വീടുകളുള്ള മൂന്നാം ഘട്ടവും തുടങ്ങി.",
    "src": "Onmanorama",
-   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html"
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/wayanad-township-housing-phase-two-completion.html",
+   "en": {
+    "title": "Wayanad township: 108 of 149 houses finished in phase two",
+    "body": "Phase two at Elstone Estate, Kalpetta has 149 houses. 108 were finished by Monday; the aim is to finish the rest by December 31 and hand over the keys in the first week of January, but no date has been fixed. ULCCS is the contractor, with about 500 workers on site. Only 73 of the 2 kW solar units have been commissioned. Phase three, with 70 houses, has also started."
+   }
   },
   {
    "id": "enr-feats-2026",
@@ -23,7 +27,12 @@
    "body": "Pittsburgh-ൽ ഏകദേശം 10,000 tonne ഭാരമുള്ള steel പാലം 10 മണിക്കൂറിനുള്ളിൽ 31 m തെന്നിച്ചു നീക്കി സ്ഥാപിച്ചു; പഴയത് പൊളിക്കൽ ഉൾപ്പെടെ 17 ദിവസം. Montreal Olympic Stadium-ന്റെ 3,700 ton steel roof ആറ് ദിവസം കൊണ്ട് 55 m ഉയർത്തി. San Diego airport terminal-ൽ buckling-restrained brace ഉപയോഗിച്ച് നൂറോളം column ഒഴിവാക്കി.",
    "use": "ഗതാഗതം അധികനാൾ തടയാൻ പറ്റാത്തിടത്ത്, പാലം അരികിൽ പണിത് തെന്നിച്ചു കയറ്റുന്ന slide-in രീതി പരിഗണിക്കാം.",
    "src": "ENR",
-   "url": "https://www.enr.com/articles/64601-just-how-10-extraordinary-engineering-feats-of-2026"
+   "url": "https://www.enr.com/articles/64601-just-how-10-extraordinary-engineering-feats-of-2026",
+   "en": {
+    "title": "10 engineering feats of 2026: ENR's list",
+    "body": "In Pittsburgh, a steel bridge weighing about 10,000 tonnes was slid 31 m into place in under 10 hours; the whole job took 17 days including demolition of the old one. The 3,700 ton steel roof of Montreal's Olympic Stadium was raised 55 m in six days. At the San Diego airport terminal, buckling-restrained braces removed the need for about a hundred columns.",
+    "use": "Where traffic cannot be stopped for long, consider the slide-in method: build the bridge alongside and slide it into place."
+   }
   },
   {
    "id": "permit-fee-refund-dec31",
@@ -49,7 +58,17 @@
      "Sathyam Online",
      "https://www.sathyamonline.com/news/news-keralam/thiruvananthapuram-12755046"
     ]
-   ]
+   ],
+   "en": {
+    "title": "Refund of excess permit fees: only until December 31",
+    "body": "Those who paid application, permit and layout scrutiny fees at the rates raised on 10 April 2023 can get back the amount paid above the reduced rates of 1 August 2024. Sathyam Online says the time was extended by a government order; the October report says it will not be extended again.",
+    "use": "Tell clients who took permits in this period at once. Suprabhaatham says applications are online through K-SMART; keep the permit, fee receipt and bank details ready.",
+    "more": [
+     "Suprabhaatham",
+     "Documents needed: TV9 (2025)",
+     "Sathyam Online"
+    ]
+   }
   },
   {
    "id": "neriamangalam-bridge",
@@ -60,7 +79,11 @@
    "title": "നേര്യമംഗലം പുതിയ പാലം trial run-ന് തുറന്നു",
    "body": "പെരിയാറിന് കുറുകെ, 1935-ലെ പഴയ പാലത്തിന് സമാന്തരമായി പണിത 214 m പാലത്തിലൂടെ തിങ്കളാഴ്ച വൈകിട്ട് 4 മുതൽ വാഹനങ്ങൾ ഓടിത്തുടങ്ങി. 42 m വീതമുള്ള അഞ്ച് span-ഉള്ള bowstring steel arch ആണ്. ആകെ വീതി 13 m: 8 m carriageway, ഇരുവശത്തും 1.5 m footpath. പഴയ പാലത്തിന് 4.9 m മാത്രമാണ് വീതി.",
    "src": "Onmanorama",
-   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/new-neriamangalam-bridge-trial-traffic.html"
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/28/new-neriamangalam-bridge-trial-traffic.html",
+   "en": {
+    "title": "New Neriamangalam bridge opened for a trial run",
+    "body": "Vehicles began to use the 214 m bridge across the Periyar from 4 pm on Monday. It runs parallel to the old bridge of 1935. It is a bowstring steel arch with five spans of 42 m each. The overall width is 13 m: an 8 m carriageway with 1.5 m footpaths on both sides. The old bridge is only 4.9 m wide."
+   }
   },
   {
    "id": "kannippuram-bridge",
@@ -71,7 +94,11 @@
    "title": "നെയ്യാറ്റിൻകര കന്നിപ്പുറം പാലം: approach road-ന് വഴി തെളിഞ്ഞു",
    "body": "കോടതി വളപ്പിലെ മതിൽ പൊളിച്ച് approach road പണി തുടങ്ങി. മൂന്ന് span-ഉം തീർന്നു, girder സ്ഥാപിക്കൽ നടക്കുന്നു. KIIFB അനുവദിച്ചത് ₹15.17 കോടി, അതിൽ ₹9.89 കോടി civil work-ന്. ആറ് മാസത്തിനകം തുറക്കുമെന്നാണ് ഉദ്യോഗസ്ഥരുടെ പ്രതീക്ഷ.",
    "src": "Onmanorama",
-   "url": "https://www.onmanorama.com/news/kerala/2026/12/27/neyyattinkara-court-wall-demolished-for-bridge-access.html"
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/27/neyyattinkara-court-wall-demolished-for-bridge-access.html",
+   "en": {
+    "title": "Kannippuram bridge, Neyyattinkara: way cleared for the approach road",
+    "body": "The wall of the court compound was demolished and work on the approach road has started. All three spans are finished and girders are being placed. KIIFB has sanctioned ₹15.17 crore, of which ₹9.89 crore is for civil work. Officials expect to open it within six months."
+   }
   },
   {
    "id": "glass-brick-kitchen",
@@ -83,7 +110,12 @@
    "body": "ലണ്ടനിലെ പഴയ terrace house-ന്റെ പിന്നിലെ extension-ൽ THISS Studio glass brick ചുമരും skylight-ഉം ഉപയോഗിച്ചു. ചരിഞ്ഞ timber truss-കളാണ് skylight താങ്ങുന്നത്. ഏകദേശം 1 m ചരിവുള്ള plot-ന് അനുസരിച്ച് hallway-യിൽ നിന്ന് അടുക്കളയിലേക്ക് പടികൾ ഇറങ്ങുന്നു.",
    "use": "അടുത്ത വീടിനോട് ചേർന്ന ചുമരിൽ വെളിച്ചം വേണ്ടപ്പോൾ glass brick പരിഗണിക്കാം; അത് load താങ്ങില്ല, മുകളിൽ lintel വേണം.",
    "src": "Dezeen",
-   "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/"
+   "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+   "en": {
+    "title": "Light without losing privacy: a kitchen with a glass brick wall",
+    "body": "THISS Studio used a glass brick wall and a skylight in the rear extension of an old terrace house in London. Inclined timber trusses carry the skylight. To suit a plot that slopes by about 1 m, steps lead down from the hallway to the kitchen.",
+    "use": "Consider glass bricks when a wall close to the next house needs light; they do not carry load, so a lintel is needed above."
+   }
   },
   {
    "id": "garage-studio-2026",
@@ -95,7 +127,12 @@
    "body": "ഇംഗ്ലണ്ടിലെ Hertfordshire-ൽ 1980-കളിലെ brick garage ഒരു ചിത്രകാരന്റെ 36 m² studio ആയി. Edward McCann Architects ചുമരുകൾ നിലനിർത്തി, പുറത്ത് insulation-ഉം cement-wood board cladding-ഉം നൽകി. Timber frame-ൽ translucent polycarbonate വെച്ച പുതിയ roof lantern വഴി അകത്ത് ഒരേപോലെ വെളിച്ചം കിട്ടുന്നു.",
    "use": "പഴയ garage-ഓ outhouse-ഓ ഓഫീസോ studio-യോ ആക്കാൻ നോക്കാവുന്ന മാതൃക. കേരളത്തിലെ ചൂടിൽ polycarbonate roof-ന് shading-ഉം ventilation-ഉം കൂടി വേണം.",
    "src": "Dezeen",
-   "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/"
+   "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+   "en": {
+    "title": "Old garage turned into a studio without demolition; only the roof was replaced",
+    "body": "A brick garage of the 1980s in Hertfordshire, England, is now a 36 m² studio for a painter. Edward McCann Architects kept the walls and added insulation and cement-wood board cladding outside. A new roof lantern of translucent polycarbonate on a timber frame gives even light inside.",
+    "use": "A model for turning an old garage or outhouse into an office or studio. In Kerala's heat, a polycarbonate roof also needs shading and ventilation."
+   }
   },
   {
    "id": "amk-library-2026",
@@ -106,7 +143,11 @@
    "title": "Mall-ലെ cinema hall ലൈബ്രറിയായി: സിംഗപ്പൂരിലെ Ang Mo Kio",
    "body": "Shopping mall-ന്റെ നാലാം നിലയിലെ പഴയ cinema, Scott Brownrigg ഏകദേശം 3,000 m² ലൈബ്രറിയാക്കി മാറ്റി. ഇരട്ട ഉയരമുള്ള foyer-ൽ പുസ്തകങ്ങളുടെ spiral tower ഉണ്ട്. പകൽവെളിച്ചമില്ലാത്ത സ്ഥലമായതിനാൽ terracotta tile, wood finish, ചെടികൾ എന്നിവ കൊണ്ടാണ് അകം ഒരുക്കിയത്.",
    "src": "Dezeen",
-   "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
+   "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+   "en": {
+    "title": "Cinema hall in a mall becomes a library: Ang Mo Kio, Singapore",
+    "body": "Scott Brownrigg turned an old cinema on the fourth floor of a shopping mall into a library of about 3,000 m². The double-height foyer has a spiral tower of books. As the space has no daylight, the interior uses terracotta tiles, wood finishes and plants."
+   }
   },
   {
    "id": "is800-2026",
@@ -128,7 +169,17 @@
      "മാറ്റങ്ങൾ: Ganithva",
      "https://ganithva.com/blog/is-800-2026-what-changes-for-peb"
     ]
-   ]
+   ],
+   "en": {
+    "title": "Steel design code changed: IS 800:2026 in force",
+    "body": "The fourth revision of IS 800 came into force on 28 October 2026. The old IS 800:2007 will be withdrawn on 28 April 2027; both are valid until then. According to notes by engineers who compared the two, working stress design has been removed, and the provisions for lateral torsional buckling, column base bearing and earthquakes have changed. The partial safety factors (1.10, 1.25) have not changed.",
+    "use": "When starting a new steel design, write the edition on the drawing. The details of the changes come from blogs; check a BIS copy before designing.",
+    "src": "Corpseed (gazette summary)",
+    "more": [
+     "Changes: Ilustraca",
+     "Changes: Ganithva"
+    ]
+   }
   },
   {
    "id": "cement-price-dec-2026",
@@ -146,7 +197,15 @@
      "സംസ്ഥാനം തിരിച്ച്: Lapaas Voice",
      "https://lapaasvoice.com/india-cement-prices-fall-again-fuel-costs-threaten-january-hikes"
     ]
-   ]
+   ],
+   "en": {
+    "title": "Cement prices fell in December; companies plan an increase in January",
+    "body": "Elara Securities' figures from dealers put the national average at ₹366 per 50 kg bag, about ₹3 less than the month before. South India saw a fall of ₹4. Companies plan to raise prices by ₹5 to 10 per bag in January; with demand low, it is not certain that this will hold.",
+    "use": "The report does not give a separate price for Kerala. Confirm the price with your dealer before buying cement for January.",
+    "more": [
+     "State by state: Lapaas Voice"
+    ]
+   }
   },
   {
    "id": "kerala-highway-noc",
@@ -164,7 +223,12 @@
      "Kalakaumudi",
      "https://www.kalakaumudi.com/kerala/new-construction-rules-near-national-and-state-highways-in-kerala-12877972"
     ]
-   ]
+   ],
+   "en": {
+    "title": "NHAI / PWD approval compulsory for permits near highways",
+    "body": "In accident-prone stretches, local bodies must get approval from NHAI for national highways and from PWD for state highways before granting or renewing building permits and trade licences. This applies to houses too. Existing permits and licences must be reviewed within 30 days. The circular does not say which stretches are covered; some local bodies are reported to have stopped issuing permits until they are notified.",
+    "use": "If the plot is beside an NH or SH, ask the panchayat or municipality before preparing the plan."
+   }
   },
   {
    "id": "sc-nh-40-75",
@@ -182,7 +246,15 @@
      "ഉത്തരവിന്റെ ഫലം: Onmanorama",
      "https://www.onmanorama.com/news/kerala/2026/08/24/supreme-court-highway-buffer-zone-ruling-sparks-concern-in-kerala.html"
     ]
-   ]
+   ],
+   "en": {
+    "title": "40 m / 75 m from the centre of NH: Kerala asks the Supreme Court for relaxation",
+    "body": "Under an interim order of 13 April 2026, no new houses are allowed within 40 m of the centre line of a national highway, and no commercial buildings within 75 m. Kerala wants a relaxation for the repair and reconstruction of existing buildings. No report of a decision on this was found.",
+    "use": "On the 45 m wide NH 66, this works out to about 17.5 m (houses) and 52.5 m (commercial) from the road boundary.",
+    "more": [
+     "Effect of the order: Onmanorama"
+    ]
+   }
   },
   {
    "id": "tn-quarry-ban-quashed",
@@ -194,7 +266,12 @@
    "body": "കേരളത്തിലേക്ക് കല്ല്, metal, M-sand എന്നിവ കൊണ്ടുവരുന്നത് തടഞ്ഞ ഉത്തരവ് മദ്രാസ് ഹൈക്കോടതി ഭരണഘടനാവിരുദ്ധമെന്ന് കണ്ട് റദ്ദാക്കി. വിലക്ക് മൂലം M-sand cft-ന് ₹60–62-ൽ നിന്ന് ₹72–80 വരെയും quarry dust ₹42-ൽ നിന്ന് ₹55 വരെയും ഉയർന്നിരുന്നു.",
    "use": "Quotation-ൽ പഴയ ഉയർന്ന നിരക്ക് തന്നെ തുടരുന്നുണ്ടോ എന്ന് supplier-നോട് ചോദിക്കുക.",
    "src": "Deshabhimani",
-   "url": "https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1"
+   "url": "https://www.deshabhimani.com/deshabhimani-english-/national-76192/madras-high-court-quashes-tamil-nadu-quarry-product-transport-ban-pi1",
+   "en": {
+    "title": "High Court quashes Tamil Nadu's ban on quarry products",
+    "body": "The Madras High Court found the order that stopped stone, metal and M-sand from being taken to Kerala unconstitutional and quashed it. The ban had pushed M-sand from ₹60–62 to ₹72–80 per cft, and quarry dust from ₹42 to ₹55.",
+    "use": "Ask your supplier whether the quotation still uses the old higher rate."
+   }
   },
   {
    "id": "aamrah-house",
@@ -206,7 +283,12 @@
    "body": "N&RD രൂപകല്പന ചെയ്ത 3,500 sq ft വീട് ArchDaily-യിൽ. പഴയ foundation നിലനിർത്തി, ചില ചുമരുകൾ മാത്രം തുറന്ന് മുറികൾ വലുതാക്കി. മുറ്റത്തെ വലിയ മാവിനെ കേന്ദ്രമാക്കിയാണ് വീടിന്റെ പ്രധാന axis-ഉം courtyard-ഉം.",
    "use": "പൊളിച്ചുപണിയാതെ renovation നിർദ്ദേശിക്കുമ്പോൾ client-നെ കാണിക്കാവുന്ന ഉദാഹരണം.",
    "src": "ArchDaily",
-   "url": "https://www.archdaily.com/1189984/aamrah-house-n-and-rd"
+   "url": "https://www.archdaily.com/1189984/aamrah-house-n-and-rd",
+   "en": {
+    "title": "A 40 year old house renewed: Aamrah House, Edamuttam",
+    "body": "The 3,500 sq ft house designed by N&RD is featured on ArchDaily. The old foundation was kept, and only some walls were opened up to enlarge the rooms. The main axis of the house and the courtyard are centred on the big mango tree in the yard.",
+    "use": "An example to show clients when you suggest renovation instead of demolishing and rebuilding."
+   }
   },
   {
    "id": "kochi-metro-pink",
@@ -217,7 +299,11 @@
    "title": "Kochi Metro Pink Line: ലക്ഷ്യം 2027 ഓഗസ്റ്റിലേക്ക് നീട്ടി",
    "body": "JLN Stadium മുതൽ Infopark വരെയുള്ള 11.2 km രണ്ടാം ഘട്ടം 2026 ഡിസംബറിൽ തീർക്കാനായിരുന്നു മുമ്പത്തെ ലക്ഷ്യം. ഇന്ത്യയിലെ metro ശൃംഖല 26 നഗരങ്ങളിലായി ഏകദേശം 1,200 km ആയി; ഈ വർഷം ഒമ്പത് നഗരങ്ങളിൽ പുതിയ lines തുറന്നു.",
    "src": "PropNewsTime",
-   "url": "https://propnewstime.com/latestnewsstories/NDMzNDQ=/metro-rail-in-2026-new-lines-open-in-nine-indian-cities"
+   "url": "https://propnewstime.com/latestnewsstories/NDMzNDQ=/metro-rail-in-2026-new-lines-open-in-nine-indian-cities",
+   "en": {
+    "title": "Kochi Metro Pink Line: target moved to August 2027",
+    "body": "The earlier target for the 11.2 km second phase from JLN Stadium to Infopark was December 2026. India's metro network has reached about 1,200 km in 26 cities; new lines opened in nine cities this year."
+   }
   },
   {
    "id": "is1200-is11587",
@@ -229,7 +315,13 @@
    "body": "Steelwork (Part 8), glazing (Part 14), painting / polishing (Part 15) എന്നിവയുടെ measurement രീതികൾക്ക് 2026 edition വന്നു. Weather-resistant steel-ന്റെ IS 11587:2026, നിർമ്മാണ മേഖലയിലെ circular economy-യെപ്പറ്റിയുള്ള IS 19964:2026 എന്നിവയും അതേ വിജ്ഞാപനങ്ങളിലുണ്ട്.",
    "use": "BOQ, measurement book എന്നിവയിൽ IS 1200 എഴുതുമ്പോൾ edition വർഷം ശ്രദ്ധിക്കുക.",
    "src": "Corpseed (gazette സംഗ്രഹം)",
-   "url": "https://www.corpseed.com/law-update/bis-notifies-96-new-and-revised-indian-standards-and-4-amendments-in-november-2026"
+   "url": "https://www.corpseed.com/law-update/bis-notifies-96-new-and-revised-indian-standards-and-4-amendments-in-november-2026",
+   "en": {
+    "title": "Three parts of IS 1200 revised",
+    "body": "2026 editions are out for the methods of measurement of steelwork (Part 8), glazing (Part 14) and painting / polishing (Part 15). The same notifications include IS 11587:2026 on weather-resistant steel and IS 19964:2026 on the circular economy in construction.",
+    "use": "When you write IS 1200 in a BOQ or measurement book, check the year of the edition.",
+    "src": "Corpseed (gazette summary)"
+   }
   },
   {
    "id": "wadala-tower",
@@ -240,7 +332,11 @@
    "title": "മുംബൈയിൽ monorail depot-ന് മുകളിൽ 150 m tower",
    "body": "Wadala-യിലെ ഏഴ് hectare depot-ന്റെ പ്രവർത്തനം നിലനിർത്തി അതിനു മുകളിൽ commercial tower പണിയാനാണ് MMRDA-യുടെ പദ്ധതി. Planning-ഉം bidding-ഉം ആറ് മാസത്തിനകം തീർക്കണം.",
    "src": "Construction World",
-   "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/mmrda-plans-150-metre-fintech-tower-above-wadala-depot/102363"
+   "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/mmrda-plans-150-metre-fintech-tower-above-wadala-depot/102363",
+   "en": {
+    "title": "A 150 m tower above a monorail depot in Mumbai",
+    "body": "MMRDA plans to build a commercial tower above the seven hectare depot at Wadala while the depot keeps working. Planning and bidding are to be finished within six months."
+   }
   },
   {
    "id": "texas-warehouse",
@@ -252,7 +348,12 @@
    "body": "40,000 sq ft കെട്ടിടത്തിൽ 12 പേർ steel beams സ്ഥാപിക്കുന്നതിനിടെ concrete ചുമരുകൾ തകരുകയായിരുന്നു. കാരണം സ്ഥിരീകരിച്ചിട്ടില്ല; OSHA-യും പൊലീസും അന്വേഷിക്കുന്നു.",
    "use": "Roof ഉറപ്പിക്കുന്നതുവരെ ഉയരമുള്ള ചുമരുകൾക്ക് temporary bracing ഉണ്ടോ എന്ന് site-ൽ പരിശോധിക്കുക. (ഇത് പൊതുവായ മുൻകരുതലാണ്, ഈ അപകടത്തിന്റെ കണ്ടെത്തലല്ല.)",
    "src": "Engineering News-Record",
-   "url": "https://www.enr.com/articles/64623-osha-visits-site-of-fatal-texas-warehouse-collapse"
+   "url": "https://www.enr.com/articles/64623-osha-visits-site-of-fatal-texas-warehouse-collapse",
+   "en": {
+    "title": "Three workers die as a warehouse under construction collapses in Texas",
+    "body": "The concrete walls of the 40,000 sq ft building collapsed while 12 people were placing steel beams. The cause has not been confirmed; OSHA and the police are investigating.",
+    "use": "Check on site that tall walls have temporary bracing until the roof is fixed. (This is a general precaution, not a finding from this accident.)"
+   }
   },
   {
    "id": "tum-vault-print",
@@ -263,7 +364,12 @@
    "title": "Site-ൽ തന്നെ vault ceiling 3D print ചെയ്ത് mobile robot",
    "body": "Munich-ലെ TUM ഗവേഷകർ 14 full-scale ഭാഗങ്ങൾ formwork ഇല്ലാതെ print ചെയ്തു; ഓരോന്നിനും ഏകദേശം 15 മിനിറ്റ്, layer വ്യത്യാസം 0.5 mm മാത്രം. എന്നാൽ ഓരോ batch-ന്റെയും പകുതിയിലേറെ concrete പാഴായി, load test നടത്തിയിട്ടുമില്ല.",
    "src": "Automation in Construction, vol. 192 (ഡിസംബർ 2026)",
-   "url": "https://www.sciencedirect.com/science/article/pii/S092658052600498X"
+   "url": "https://www.sciencedirect.com/science/article/pii/S092658052600498X",
+   "en": {
+    "title": "Mobile robot 3D prints a vault ceiling on site",
+    "body": "Researchers at TUM, Munich printed 14 full-scale parts without formwork; each took about 15 minutes, with a layer deviation of only 0.5 mm. But more than half of the concrete in each batch was wasted, and no load test was done.",
+    "src": "Automation in Construction, vol. 192 (December 2026)"
+   }
   },
   {
    "id": "cambridge-blocks",
@@ -275,7 +381,13 @@
    "body": "Cambridge-ൽ ഒരു കെട്ടിടത്തിന്റെ non-structural ചുമരിൽ വെച്ച 200 blocks പരിശോധിച്ചു. Slag, alkali-activated binder-കൾ binder-ന്റെ carbon emission 69 മുതൽ 83% വരെ കുറച്ചു. പക്ഷേ clinker ഇല്ലാത്ത ചില mix-കളിൽ air permeability സാധാരണയുടെ 9 മുതൽ 38 മടങ്ങ് വരെയായിരുന്നു.",
    "use": "Low-carbon block തിരഞ്ഞെടുക്കുമ്പോൾ strength മാത്രമല്ല, permeability test-ഉം ചോദിക്കുക.",
    "src": "Bioengineer.org (Case Studies in Construction Materials പഠനം)",
-   "url": "https://bioengineer.org/low-carbon-and-self-healing-concrete-blocks-demonstrate-durability-across-six-in-service-years/"
+   "url": "https://bioengineer.org/low-carbon-and-self-healing-concrete-blocks-demonstrate-durability-across-six-in-service-years/",
+   "en": {
+    "title": "Low-carbon blocks after six years",
+    "body": "200 blocks in a non-structural wall of a building in Cambridge were examined. Slag and alkali-activated binders cut the binder's carbon emissions by 69 to 83%. But some clinker-free mixes had 9 to 38 times the normal air permeability.",
+    "use": "When choosing low-carbon blocks, ask for a permeability test and not only strength.",
+    "src": "Bioengineer.org (study in Case Studies in Construction Materials)"
+   }
   },
   {
    "id": "drone-thermal",
@@ -287,7 +399,12 @@
    "body": "ഉള്ളിലെ delamination കാണാൻ വെയിൽ തട്ടിത്തുടങ്ങി 1 മുതൽ 3 മണിക്കൂർ വരെയാണ് നല്ല സമയം. ഏകദേശം 150 × 150 mm-ൽ കുറഞ്ഞ കേടുകളും 75 mm-ൽ കൂടുതൽ ആഴത്തിലുള്ളവയും വിശ്വസനീയമായി കാണില്ല. 15 km/h-ൽ കൂടുതൽ കാറ്റുണ്ടെങ്കിൽ ഫലം മോശമാകും.",
    "use": "സംശയമുള്ള ഭാഗം hammer sounding അല്ലെങ്കിൽ core test കൊണ്ട് ഉറപ്പിക്കുക.",
    "src": "STRUCTURE magazine",
-   "url": "https://www.structuremag.org/article/how-drone-technology-is-modernizing-structural-condition-assessment/"
+   "url": "https://www.structuremag.org/article/how-drone-technology-is-modernizing-structural-condition-assessment/",
+   "en": {
+    "title": "Checking slabs with a drone thermal camera",
+    "body": "The best time to see internal delamination is 1 to 3 hours after sunlight first falls on the slab. Defects smaller than about 150 × 150 mm, and those deeper than 75 mm, are not seen reliably. Results are poor in winds above 15 km/h.",
+    "use": "Confirm doubtful areas with hammer sounding or a core test."
+   }
   },
   {
    "id": "aisc-dg42",
@@ -298,7 +415,11 @@
    "title": "Steel brittle fracture തടയാൻ AISC-യുടെ പുതിയ guide",
    "body": "AISC Design Guide 42, Fracture-Resistant Design പുറത്തിറങ്ങി. Welded steel-ൽ brittle fracture എപ്പോൾ limit state ആയി പരിഗണിക്കണം, അത് എങ്ങനെ കുറയ്ക്കാം എന്നാണ് വിഷയം. AISC അംഗമല്ലാത്തവർക്ക് digital copy 60 ഡോളർ.",
    "src": "STRUCTURE magazine",
-   "url": "https://www.structuremag.org/news-post/aisc-releases-design-guide-for-fracture-resistant-design/"
+   "url": "https://www.structuremag.org/news-post/aisc-releases-design-guide-for-fracture-resistant-design/",
+   "en": {
+    "title": "New AISC guide on preventing brittle fracture in steel",
+    "body": "AISC Design Guide 42, Fracture-Resistant Design, has been released. It covers when brittle fracture should be treated as a limit state in welded steel, and how to reduce it. The digital copy costs 60 dollars for non-members of AISC."
+   }
   },
   {
    "id": "sun-rock",
@@ -309,7 +430,11 @@
    "title": "മുഴുവൻ solar panel പൊതിഞ്ഞ കെട്ടിടം: Taiwan-ലെ Sun Rock",
    "body": "MVRDV-യും Y.C. Hsu-വും Taipower-നായി പണിത 12,900 m² കെട്ടിടത്തിന്റെ പുറത്ത് 2,270 panels. വർഷം ഏകദേശം 10 ലക്ഷം kWh ആണ് പ്രതീക്ഷ. ഉച്ചവെയിൽ കിട്ടാൻ തെക്കുഭാഗം ചരിച്ചിരിക്കുന്നു.",
    "src": "ArchDaily",
-   "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan"
+   "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan",
+   "en": {
+    "title": "A building wrapped entirely in solar panels: Sun Rock, Taiwan",
+    "body": "The 12,900 m² building by MVRDV and Y.C. Hsu for Taipower has 2,270 panels on its exterior. It is expected to produce about 1 million kWh a year. The south side is sloped to catch the midday sun."
+   }
   },
   {
    "id": "dezeen-towers",
@@ -320,7 +445,11 @@
    "title": "2026-ലെ മികച്ച 10 skyscrapers: പട്ടികയിൽ മുംബൈയിലെ Minerva",
    "body": "Hafeez Contractor രൂപകല്പന ചെയ്ത 301 m Minerva Tower ഇന്ത്യയിൽ പണി പൂർത്തിയായ ഏറ്റവും ഉയരമുള്ള കെട്ടിടമാണെന്ന് Dezeen. പട്ടികയിലെ ഏറ്റവും ഉയരം Austin-ലെ Waterline-നാണ്, 312 m.",
    "src": "Dezeen",
-   "url": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/"
+   "url": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/",
+   "en": {
+    "title": "Ten best skyscrapers of 2026: Mumbai's Minerva on the list",
+    "body": "Dezeen says the 301 m Minerva Tower, designed by Hafeez Contractor, is the tallest completed building in India. The tallest on the list is Waterline in Austin, at 312 m."
+   }
   }
  ],
  "prices": [
@@ -822,6 +951,39 @@
     }
    }
   ]
+ },
+ "en": {
+  "തിരുവനന്തപുരം": "Thiruvananthapuram",
+  "കൊല്ലം": "Kollam",
+  "പത്തനംതിട്ട": "Pathanamthitta",
+  "ആലപ്പുഴ": "Alappuzha",
+  "കോട്ടയം": "Kottayam",
+  "ഇടുക്കി": "Idukki",
+  "എറണാകുളം": "Ernakulam",
+  "തൃശ്ശൂർ": "Thrissur",
+  "പാലക്കാട്": "Palakkad",
+  "മലപ്പുറം": "Malappuram",
+  "കോഴിക്കോട്": "Kozhikode",
+  "വയനാട്": "Wayanad",
+  "കണ്ണൂർ": "Kannur",
+  "കാസർകോട്": "Kasaragod",
+  "ആലപ്പുഴ (ചേർത്തല)": "Alappuzha (Cherthala)",
+  "എറണാകുളം (ആലുവ)": "Ernakulam (Aluva)",
+  "തൃശ്ശൂർ (മുകുന്ദപുരം)": "Thrissur (Mukundapuram)",
+  "മലപ്പുറം (നിലമ്പൂർ)": "Malappuram (Nilambur)",
+  "എടത്തല, എറണാകുളം": "Edathala, Ernakulam",
+  "മൂവാറ്റുപുഴ": "Muvattupuzha",
+  "പറവൂർ": "Paravur",
+  "ചാക്ക്": "bag",
+  "50 kg ചാക്ക്": "50 kg bag",
+  "എണ്ണം, 16×8×8 in": "nos, 16×8×8 in",
+  "കരിങ്കല്ല്": "Granite rubble",
+  "ചെങ്കല്ല് (laterite)": "Laterite stone",
+  "ഇഷ്ടിക": "Brick",
+  "Aggregate, sand, മണ്ണ്": "Aggregate, sand, earth",
+  "Block, ഇഷ്ടിക, ചെങ്കല്ല്": "Block, brick, laterite",
+  "ചെങ്കല്ല് (laterite) 35×17×20 cm": "Laterite stone 35×17×20 cm",
+  "Paint (Asian / Berger തുല്യം)": "Paint (Asian / Berger or equivalent)"
  },
  "ernakulam": {
   "title": "LENSFED Ernakulam",

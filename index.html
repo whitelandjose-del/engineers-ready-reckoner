@@ -52,18 +52,37 @@ article{padding-block:18px;border-bottom:1px solid var(--line)}article h3{margin
 footer{border-top:1px solid var(--line);padding-block:18px 40px;font-size:15px}
 @media(max-width:700px){.hero,.calc{grid-template-columns:minmax(0,1fr);gap:16px}nav a{padding:9px 10px}}
 @media(max-width:600px){h1{font-size:25px}.brand img{width:68px;height:68px}header{padding-top:14px}body:not(.home) header p{display:none}nav{gap:2px;padding-block:10px}nav a{padding:9px 8px;font-size:14px}.scroll th.name{background:var(--soft)!important}table{font-size:14px}th,td{padding:8px 6px}.scroll .name{position:sticky;inset-inline-start:0;width:36vw;background:var(--bg)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mut)}.stack td:empty{display:none}}
+.lang{display:flex;margin-inline-start:auto;border:1px solid #fff;border-radius:9px;overflow:hidden;flex:none}.lang button{border:0;border-radius:0;background:none;color:#fff;font-weight:600;font-size:15px;padding:6px 14px}.lang button[aria-pressed=true]{background:#fff;color:#8f3a24}.lang button:focus-visible{outline-offset:-4px}
+@media(max-width:600px){.brand{flex-wrap:wrap}.brand h1{flex:1 1 0}.lang{order:-1;margin-inline-start:calc(100% - 200px);width:200px}.lang button{flex:1;padding:6px 4px}}
 </style></head><body class="home">
-<header><div class="w"><div class="brand"><img src="logo.png" alt="LENSFED logo" width="355" height="360"><h1>Engineer's ready reckoner</h1></div><p>Site-ലും office-ലും ദിവസവും വേണ്ട civil, architecture കണക്കുകൾ. ഓരോ table-നും ഒപ്പം code / source ഉണ്ട്.</p>
+<header><div class="w"><div class="brand"><img src="logo.png" alt="LENSFED logo" width="355" height="360"><h1>Engineer's ready reckoner</h1><div class="lang" id="lang" role="group" aria-label="Language" data-raw><button data-lang="ml" lang="ml">മലയാളം</button><button data-lang="en" lang="en">English</button></div></div><p>Site-ലും office-ലും ദിവസവും വേണ്ട civil, architecture കണക്കുകൾ. ഓരോ table-നും ഒപ്പം code / source ഉണ്ട്.</p>
 <input id="q" type="search" placeholder="തിരയുക: cover, 16 mm, plaster, parking" aria-label="തിരയുക" autocomplete="off"><nav id="nav" aria-label="വിഭാഗങ്ങൾ"></nav></div></header>
 <main class="w">
 <div class="bar" id="upd" hidden><p>പുതിയ version തയ്യാറാണ്.</p><button class="main" id="updgo">പുതുക്കുക</button></div>
 <div class="bar" id="ins" hidden><p id="inst">Phone-ൽ install ചെയ്താൽ range ഇല്ലാത്ത site-ലും ഉപയോഗിക്കാം.</p><button class="main" id="insgo">Install</button><button id="insno">പിന്നീട്</button></div><section id="res" hidden></section><div id="views"></div></main>
 <footer><div class="w">വേഗത്തിലുള്ള reference മാത്രമാണിത്. Structural design-നും permit-നും approved drawing, നിലവിലുള്ള code, gazette എന്നിവയാണ് അന്തിമം.<br><b id="ver"></b> <span id="off"></span></div></footer>
+<script src="en.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('rr-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('rr-'+k,JSON.stringify(v))}catch{}}};
 const f=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('en-IN',{maximumFractionDigits:d}):'–';
+
+/* ---------- language ----------
+   The app is written in Malayalam. In English mode every Malayalam string is looked up in en.js:
+   data before it is drawn, everything else as it lands on the page. No entry = it stays Malayalam. */
+const LANG=store.get('lang','ml')==='en'&&window.RR_EN?'en':'ml',EN=LANG==='en'?RR_EN:null,ML=/[\u0d00-\u0d7f]/;
+const tr=s=>{if(!EN||typeof s!=='string'||!ML.test(s))return s;const k=s.trim().replace(/\s+/g,' ');if(Object.hasOwn(EN.s,k))return s.replace(s.trim(),()=>EN.s[k]);for(const[a,b]of EN.p)s=s.replaceAll(a,b);return s};
+const deep=o=>{if(EN)for(const k in o){const v=o[k];if(typeof v==='string')o[k]=tr(v);else if(v&&typeof v==='object')deep(v)}return o};
+document.documentElement.lang=LANG;
+document.querySelectorAll('#lang button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.lang===LANG);b.addEventListener('click',()=>{if(b.dataset.lang!==LANG){store.set('lang',b.dataset.lang);location.reload()}})});
+if(EN){
+ const at=['placeholder','aria-label','alt','data-l','label'],
+ one=n=>{if(n.nodeType===3){if(ML.test(n.data)&&!n.parentElement?.closest('[data-raw],script,style')){const v=tr(n.data);if(v!==n.data)n.data=v}}else if(n.nodeType===1&&!n.closest('[data-raw]'))for(const a of at){const v=n.getAttribute(a);if(v&&ML.test(v)){const w=tr(v);if(w!==v)n.setAttribute(a,w)}}},
+ all=n=>{one(n);const w=document.createTreeWalker(n,5);while(w.nextNode())one(w.currentNode)};
+ all(document.body);
+ new MutationObserver(l=>l.forEach(m=>m.type==='childList'?m.addedNodes.forEach(all):one(m.target))).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:at});
+}
 
 /* ---------- data ---------- */
 const EXPO=[['Mild',300,.55,20,20],['Moderate',300,.5,25,30],['Severe',320,.45,30,45],['Very severe',340,.45,35,50],['Extreme',360,.4,40,75]];
@@ -168,6 +187,7 @@ const WAGEC=[
 /* organisations named in the agreement, no persons */
 const WAGEO=[['തൊഴിലുടമ സംഘടനകൾ',['Builders Association of India (BAI): എറണാകുളം, ആലുവ, അങ്കമാലി, തൃപ്പൂണിത്തുറ, മൂവാറ്റുപുഴ','Confederation of Real Estate & Developers Association of India, Cochin Chapter','Association of Piling Specialists (APS)','All Kerala Government Contractors Association (AKGCA)','Kerala CPWD Contractors Association','Greater Cochin Lorry Owners & Suppliers Association','Licensed Engineers & Supervisors Federation (LENSFED)']],
 ['തൊഴിലാളി സംഘടനകൾ',['എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് യൂണിയൻ (CITU)','എറണാകുളം ഡിസ്ട്രിക്ട് ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് കോൺഗ്രസ് (INTUC)','എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് യൂണിയൻ (AITUC)','എറണാകുളം ജില്ലാ ഹെഡ്‌ലോഡ് & ജനറൽ മസ്ദൂർ സംഘം (BMS)','സ്റ്റേറ്റ് ഹെഡ്‌ലോഡ് & ജനറൽ വർക്കേഴ്സ് ഫെഡറേഷൻ (STU)']]];
+[T,SRC,TICK,WAGE,WAGEC,WAGEO].forEach(deep);
 
 /* ---------- calculators ---------- */
 const mixes=['1:3','1:4','1:5','1:6'],row=(a,b,c='')=>`<div><span>${a}</span><b class="${c}">${b}</b></div>`;
@@ -188,6 +208,7 @@ const WALL={
  b21:['Semi wire-cut brick, 21 cm ചുമർ','Semi wire-cut brick 21×10×6 cm',210,100,60],
  l17:['ചെങ്കല്ല്, 17 cm ചുമർ','ചെങ്കല്ല് (laterite) 35×17×20 cm',170,350,200],
  l20:['ചെങ്കല്ല്, 20 cm ചുമർ','ചെങ്കല്ല് (laterite) 35×17×20 cm',200,350,170]};
+Object.values(WALL).forEach(w=>w[0]=tr(w[0])); // w[1] is a key in latest.json
 const costItems=v=>({rc:[v.br,'bag'],rs:[v.k==='p'?'P-sand':'M-sand',v.u==='f'?'cft':'m³'],ra:[/^1:(3|4|5):/.test(v.mc)?'40 mm metal':'20 mm metal',v.u==='f'?'cft':'m³'],ru:[WALL[v.wt][1],'എണ്ണം']});
 const costKey=(v,[i,u])=>[v.ar,i,u].join('|');
 const cost=v=>{
@@ -253,6 +274,7 @@ const C=[
 {id:'ft',t:'ft-in',s:'1 inch = 25.4 mm',f:[['a','ft',10],['b','inch',6],['m','m → ft-in',3.2]],
  go(v){let o='';if(v.a>=0||v.b>=0){const m=((v.a||0)*12+(v.b||0))*.0254;o+=row('ft-in → m',f(m,3)+' m')}if(v.m>0){let e=Math.round(v.m/.0254*8)/8;o+=row('m → ft-in',Math.floor(e/12)+"' "+f(e%12,3)+'"')}return o}}
 ];
+deep(C);
 
 /* ---------- views ---------- */
 /* best structures of 2026: [area, name, place, kind, opened or completed, text, [[link label, url]]] */
@@ -282,7 +304,8 @@ const PHOTO={
 'Sagrada Família: Tower of Jesus Christ':['sagrada-familia',900,631,'Canaan','CC BY-SA 4.0',BY,CM+'SF_octubre_26.jpg'],
 'Gordie Howe International Bridge':['gordie-howe',900,435,'WMrapids','CC0',CZ,CM+'Gordie_Howe_International_Bridge_-_July_2026.jpg'],
 'Crosslake Connection light rail':['crosslake',900,505,'Kebbins00','CC BY-SA 4.0',BY,CM+'2_Line_Over_Lake_Washington.jpg']};
-const photo=b=>{const p=PHOTO[b[1]];return p?`<figure><img src="photos/${p[0]}.webp" width="${p[1]}" height="${p[2]}" loading="lazy" alt="${esc(b[1])}, ${esc(b[2])}"><figcaption>ഫോട്ടോ: ${esc(p[3])}, <a href="${p[6]}">Wikimedia Commons</a>, <a href="${p[5]}">${p[4]}</a>${p[7]?', crop ചെയ്തത്':''}</figcaption></figure>`:''};
+const PIC=BEST.map(b=>PHOTO[b[1]]);deep(AREA);deep(BEST);
+const photo=b=>{const p=PIC[BEST.indexOf(b)];return p?`<figure><img src="photos/${p[0]}.webp" width="${p[1]}" height="${p[2]}" loading="lazy" alt="${esc(b[1])}, ${esc(b[2])}"><figcaption>ഫോട്ടോ: ${esc(p[3])}, <a href="${p[6]}">Wikimedia Commons</a>, <a href="${p[5]}">${p[4]}</a>${p[7]?', crop ചെയ്തത്':''}</figcaption></figure>`:''};
 const BESTV=`<h2>2026-ലെ മികച്ച നിർമ്മിതികൾ</h2><p class="src">2026-ൽ പൂർത്തിയായതോ തുറന്നതോ ആയ ${BEST.length} നിർമ്മിതികൾ. പരിശോധിച്ചത് 30 Dec 2026.</p><div class="chips" id="ba"><button data-a="all" aria-pressed="true">എല്ലാം</button>${Object.entries(AREA).map(([k,n])=>`<button data-a="${k}" aria-pressed="false">${n}</button>`).join('')}</div>${BEST.map((b,i)=>`<article id="b-${i}" data-a="${b[0]}"><p class="src">${AREA[b[0]]} · ${esc(b[3])} · ${esc(b[4])}</p><h3>${esc(b[1])}, ${esc(b[2])}</h3>${photo(b)}<p>${esc(b[5])}</p><div class="lk">${b[6].map(([t,u])=>`<a href="${u}">${esc(t)}${/^(ArchDaily|Dezeen)$/.test(t)?': കൂടുതൽ ഫോട്ടോ':''}</a>`).join('')}</div></article>`).join('')}<p class="note">ഫോട്ടോ ഇവിടെ ചേർത്തത് പുനഃപ്രസിദ്ധീകരണത്തിന് അനുമതിയുള്ളവ മാത്രം. ബാക്കിയുള്ളവയ്ക്ക് source page നോക്കുക. ഇത് ഔദ്യോഗിക ranking അല്ല; award, record, engineering പ്രത്യേകത എന്നിവ നോക്കി തിരഞ്ഞെടുത്തതാണ്. അളവുകൾ source-ൽ പറയുന്നവയാണ്.</p>`;
 const wage=x=>typeof x[3]==='number'?'₹ '+x[3].toLocaleString('en-IN',{minimumFractionDigits:x[3]%1?2:0}):x[3];
 const WAGEV=`<h2>കയറ്റിറക്ക് കൂലി: എറണാകുളം ജില്ല</h2><p class="src">നിർമ്മാണ മേഖലയിലെ കൂലിപ്പട്ടിക 2026–2028. ജില്ലാ ലേബർ ഓഫീസറുടെ സാന്നിദ്ധ്യത്തിൽ 17 Jan 2026-ന് ഒപ്പുവച്ചത്.</p><p><b id="wx">17 Jan 2026 മുതൽ 16 Jan 2028 വരെ ബാധകം.</b> ചുമട്ടുതൊഴിലാളി ക്ഷേമബോർഡിന്റെ 27% levy ഉൾപ്പെട്ട കൂലിയാണ്.</p>
@@ -352,7 +375,7 @@ let goal='';
 const show=()=>{const h=location.hash.slice(1),v=V.some(x=>x[0]===h)?h:'home',s=$('q').value.trim().length>1;document.body.classList.toggle('home',v==='home'&&!s);V.forEach(([x])=>$('v-'+x).hidden=s||x!==v);$('res').hidden=!s;document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+v&&!s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(goal&&!s){$(goal)?.scrollIntoView();goal=''}};
 addEventListener('hashchange',show);
 $('nav').addEventListener('click',()=>{$('q').value='';show()});
-const IDX=[...C.map(c=>({a:c.t+' calculator',b:c.f.map(x=>x[1]).join(', '),c:c.id})),...Object.entries(T).flatMap(([v,ts])=>ts.flatMap((t,i)=>t.r.map(r=>({a:r.map((x,j)=>j?t.h[j]+': '+x:x).join(' · '),b:t.t+' ('+t.s+')',v,g:`t-${v}-${i}`})))),...TICK.map(t=>({a:t,b:'Checklist',v:'check'})),...WAGE.flatMap(([g,z,r])=>r.map(x=>({a:x[1]+': '+wage(x)+(x[2]?' / '+x[2]:''),b:'കയറ്റിറക്ക് കൂലി, എറണാകുളം, No. '+x[0],v:'wages',g:'w-'+x[0],y:g+' '+z+' loading unloading wage ഇറക്കുകൂലി കയറ്റുകൂലി'}))),...WAGEC.map(([t,x])=>({a:t,b:'കയറ്റിറക്ക് കൂലി, വ്യവസ്ഥ: '+x,v:'wages',g:'wc',y:'loading unloading wage'})),...BEST.map((b,i)=>({a:b[1]+', '+b[2],b:'Best of 2026: '+b[3]+'. '+b[5],v:'best',g:'b-'+i}))].map(x=>({...x,z:(x.a+' '+x.b+' '+(x.y||'')).toLowerCase()}));
+const IDX=[...C.map(c=>({a:c.t+' calculator',b:c.f.map(x=>x[1]).join(', '),c:c.id})),...Object.entries(T).flatMap(([v,ts])=>ts.flatMap((t,i)=>t.r.map(r=>({a:r.map((x,j)=>j?t.h[j]+': '+x:x).join(' · '),b:t.t+' ('+t.s+')',v,g:`t-${v}-${i}`})))),...TICK.map(t=>({a:t,b:'Checklist',v:'check'})),...WAGE.flatMap(([g,z,r])=>r.map(x=>({a:x[1]+': '+wage(x)+(x[2]?' / '+x[2]:''),b:'കയറ്റിറക്ക് കൂലി, എറണാകുളം, No. '+x[0],v:'wages',g:'w-'+x[0],y:g+' '+z+' loading unloading wage ഇറക്കുകൂലി കയറ്റുകൂലി'}))),...WAGEC.map(([t,x])=>({a:t,b:'കയറ്റിറക്ക് കൂലി, വ്യവസ്ഥ: '+x,v:'wages',g:'wc',y:'loading unloading wage'})),...BEST.map((b,i)=>({a:b[1]+', '+b[2],b:'Best of 2026: '+b[3]+'. '+b[5],v:'best',g:'b-'+i}))].map(x=>({...x,a:tr(x.a),b:tr(x.b)})).map(x=>({...x,z:(x.a+' '+x.b+' '+(x.y||'')).toLowerCase()}));
 let hits=[];
 $('q').addEventListener('input',()=>{const w=$('q').value.toLowerCase().trim().split(/\s+/);const ph=w.join(' ');hits=IDX.filter(x=>w.every(y=>x.z.includes(y))).map(x=>({x,p:x.a.toLowerCase().startsWith(ph)?0:x.a.toLowerCase().includes(ph)?1:x.z.includes(ph)?2:3})).sort((a,b)=>a.p-b.p).map(o=>o.x).slice(0,40);$('res').innerHTML='<h2>'+(hits.length?hits.length+(hits.length===40?'+':'')+' ഫലങ്ങൾ':'ഒന്നും കിട്ടിയില്ല. English technical term ഉപയോഗിച്ച് നോക്കൂ.')+'</h2>'+hits.map((x,i)=>`<button data-h="${i}">${esc(x.a)}<small>${esc(x.b)}</small></button>`).join('');show()});
 $('res').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;const x=hits[b.dataset.h];$('q').value='';if(x.c)pick(x.c);else goal=x.g||'';if(x.d){$('dist').value=x.d;$('dist').onchange()}const n=x.c?'calc':x.v;if(location.hash==='#'+n)show();else location.hash=n});
@@ -368,12 +391,12 @@ $('ba').addEventListener('click',e=>{const b=e.target.closest('button');if(b)bes
 $('res').addEventListener('click',()=>bestArea('all'),true);
 /* news and prices: latest.json is replaced daily, without a new app version */
 {
-const M=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മേയ്','ജൂൺ','ജൂലൈ','ഓഗസ്റ്റ്','സെപ്റ്റംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'],A={kerala:'കേരളം',india:'ഇന്ത്യ',world:'അന്താരാഷ്ട്രം'};
+const M=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മേയ്','ജൂൺ','ജൂലൈ','ഓഗസ്റ്റ്','സെപ്റ്റംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'],A={kerala:'കേരളം',india:'ഇന്ത്യ',world:'അന്താരാഷ്ട്രം'};deep(M);deep(A);
 const day=s=>{const[y,m,d]=s.split('-');return `${+d} ${M[m-1]} ${y}`},h=s=>esc(String(s??'')).replace(/"/g,'&quot;'),url=u=>/^https:\/\//.test(u)?h(u):'#';
-let D=null,area='all',at=0;
+const EN0=EN?.p;let D=null,area='all',at=0;
 const news=()=>{document.querySelectorAll('#na button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));if(!D)return;
  const top=D.news[0]?.added,old=D.news.some(n=>n.added<top);
- $('nl').innerHTML=D.news.filter(n=>area==='all'||n.area===area).map(n=>`<article id="n-${h(n.id)}"><p class="src">${A[n.area]} · ${h(n.topic)} · ${day(n.date)} ${old&&n.added===top?'<span class="new">പുതിയത്</span>':''}</p><h3>${h(n.title)}</h3><p>${h(n.body)}</p>${n.use?`<p class="tip">${h(n.use)}</p>`:''}<div class="lk">${[[n.src,n.url],...(n.more||[])].map(([t,u])=>`<a href="${url(u)}">${h(t)}</a>`).join('')}</div></article>`).join('')||'<p>ഈ വിഭാഗത്തിൽ വാർത്തയില്ല.</p>'};
+ $('nl').innerHTML=D.news.filter(n=>area==='all'||n.area===area).map(n=>`<article id="n-${h(n.id)}"${EN&&!n.en?' data-raw lang="ml"':''}><p class="src">${A[n.area]} · ${h(n.topic)} · ${day(n.date)} ${old&&n.added===top?'<span class="new">പുതിയത്</span>':''}</p><h3>${h(n.title)}</h3><p>${h(n.body)}</p>${n.use?`<p class="tip">${h(n.use)}</p>`:''}<div class="lk">${[[n.src,n.url],...(n.more||[])].map(([t,u])=>`<a href="${url(u)}">${h(t)}</a>`).join('')}</div></article>`).join('')||'<p>ഈ വിഭാഗത്തിൽ വാർത്തയില്ല.</p>'};
 const draw=()=>{
  $('nd').textContent='അവസാനം പുതുക്കിയത് '+day(D.updated)+'. Internet ഇല്ലെങ്കിൽ ഒടുവിൽ കിട്ടിയ വാർത്തകൾ കാണാം.';
  $('pd').textContent='അവസാനം പരിശോധിച്ചത് '+day(D.pricesChecked)+'. തിങ്കളാഴ്ചതോറും പരിശോധിക്കും.';
@@ -392,13 +415,17 @@ const draw=()=>{
  const was=$('dist').value||store.get('dist','');$('dist').innerHTML=dn.map(x=>`<option value="${h(x)}">${h(x)} (${of(x).length})</option>`).join('');$('dist').value=dn.includes(was)?was:dn[0];
  $('dist').onchange=()=>{store.set('dist',$('dist').value);rates()};rates();
  for(let i=IDX.length;i--;)if(IDX[i].live)IDX.splice(i,1);
- const add=(a,b,v,g,z='')=>IDX.push({a,b,v,g,live:1,z:(a+' '+b+' '+z).toLowerCase()});
+ const add=(a,b,v,g,z='')=>IDX.push({a:v==='latest'?a:tr(a),b:tr(b),v,g,live:1,z:(tr(a)+' '+tr(b)+' '+a+' '+z).toLowerCase()});
  D.prices.forEach(x=>add(`${x.item} വില: ₹${x.press||x.web||x.gov} / ${x.unit}`,'Material prices'+(x.press?', '+day(x.pdate):x.web?', website നിരക്ക്':', 2023-24 ശരാശരി'),'prices','','price'));
  B.sizes.forEach(x=>add(`Cement solid block ${x.size} inch: ₹${x.seller}`,'Material prices, online വില','prices','bt','price block വില '+x.size.replace(/ /g,'').replace(/×/g,'x')));
- R.groups.forEach(([g,r])=>r.forEach(([i,u])=>dn.forEach(x=>{const L=of(x).filter(l=>l.v[i]!=null);if(L.length)IDX.push({a:`${i} (${u}): `+L.map(l=>`${l.area} ₹${num(l.v[i])}${u==='m³'?` (₹${cft(l.v[i])} / cft)`:''}`).join(', '),b:`LENSFED നിരക്ക്, ${x}`+(L.length<4?': '+L.map(l=>l.area+' '+mon(l.date)).join(', '):''),v:'prices',g:'ek',d:x,live:1,z:`${i} ${i.replace(/×/g,'x')} ${g} ${x} ${L[0].en} ${L.map(l=>l.area+' '+l.source).join(' ')} price rate വില lensfed`.toLowerCase()})})));
+ R.groups.forEach(([g,r])=>r.forEach(([i,u])=>dn.forEach(x=>{const L=of(x).filter(l=>l.v[i]!=null);if(L.length)IDX.push({a:tr(`${i} (${u}): `+L.map(l=>`${l.area} ₹${num(l.v[i])}${u==='m³'?` (₹${cft(l.v[i])} / cft)`:''}`).join(', ')),b:tr(`LENSFED നിരക്ക്, ${x}`+(L.length<4?': '+L.map(l=>l.area+' '+mon(l.date)).join(', '):'')),v:'prices',g:'ek',d:x,live:1,z:`${tr(i)} ${tr(g)} ${L.map(l=>tr(l.area)).join(' ')} ${i} ${i.replace(/×/g,'x')} ${g} ${x} ${L[0].en} ${L.map(l=>l.area+' '+l.source).join(' ')} price rate വില lensfed`.toLowerCase()})})));
  D.news.forEach(n=>add(n.title,'Latest news, '+day(n.date),'latest','n-'+n.id,n.topic+' '+n.body));
  news()};
-const load=()=>{at=Date.now();fetch('latest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;draw()}).catch(()=>{if(!D)$('nd').textContent=$('pd').textContent='ഇപ്പോൾ എടുക്കാനായില്ല. Internet ഉള്ളപ്പോൾ വീണ്ടും തുറക്കുക.'})};
+const load=()=>{at=Date.now();fetch('latest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{if(EN){
+ // the daily file carries its own English: n.en for each news item, j.en for words in the price lists
+ const e=j.en||{};Object.assign(EN.s,e);EN.p=[...EN0,...Object.entries(e).sort((a,b)=>b[0].length-a[0].length)];
+ j.news=j.news.map(n=>n.en?{...n,...n.en,more:n.more?.map(([t,u],i)=>[n.en.more?.[i]??t,u])}:n)}
+ D=j;draw()}).catch(()=>{if(!D)$('nd').textContent=$('pd').textContent='ഇപ്പോൾ എടുക്കാനായില്ല. Internet ഉള്ളപ്പോൾ വീണ്ടും തുറക്കുക.'})};
 $('na').addEventListener('click',e=>{const b=e.target.closest('button');if(b){area=b.dataset.a;news()}});
 $('res').addEventListener('click',()=>{if(area!=='all'){area='all';news()}},true);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-at>36e5)load()});
@@ -409,7 +436,7 @@ show();
 </script>
 <script>
 {
-const VERSION='0.11 trial, 30 Dec 2026',el=i=>document.getElementById(i);
+const VERSION='0.12 trial, 30 Dec 2026',el=i=>document.getElementById(i);
 el('ver').textContent='Version '+VERSION+'.';
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 let later=false;try{later=localStorage.getItem('rr-noinst')==='1'}catch{}

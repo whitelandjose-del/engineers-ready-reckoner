@@ -1,6 +1,6 @@
 // Change this name with every release, so that phones fetch the new files.
-const CACHE='ready-reckoner-v11';
-const FILES=['./','index.html','latest.json','logo.png','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','photos/perumbalam.webp','photos/kumar-bhaskar-varma.webp','photos/sagrada-familia.webp','photos/gordie-howe.webp','photos/crosslake.webp','fonts/inter.woff2','fonts/inter-tight.woff2','fonts/noto-sans-malayalam.woff2'];
+const CACHE='ready-reckoner-v12';
+const FILES=['./','index.html','en.js','latest.json','logo.png','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','photos/perumbalam.webp','photos/kumar-bhaskar-varma.webp','photos/sagrada-familia.webp','photos/gordie-howe.webp','photos/crosslake.webp','fonts/inter.woff2','fonts/inter-tight.woff2','fonts/noto-sans-malayalam.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 // github.io apps of one owner share an origin: delete only this app's old caches.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('ready-reckoner-')&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
