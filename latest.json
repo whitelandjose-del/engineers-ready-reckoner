@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "cement-hike-jan-2027",
+   "added": "2026-12-31",
+   "date": "2026-12-30",
+   "area": "india",
+   "topic": "Material price",
+   "title": "ജനുവരിയിൽ ദക്ഷിണേന്ത്യയിൽ cement ചാക്കിന് ₹20 മുതൽ 30 വരെ കൂടിയേക്കും",
+   "body": "Centrum Broking report പ്രകാരം dealer-മാർ പ്രതീക്ഷിക്കുന്ന വർധനയാണിത്. ഡിസംബറിൽ ദേശീയ ശരാശരി trade price ചാക്കിന് ₹5 കുറഞ്ഞ് ₹361 ആയി; ദക്ഷിണേന്ത്യയിൽ ₹4 കുറഞ്ഞു. കൂട്ടിയ വില നിലനിൽക്കുമോ എന്നത് demand അനുസരിച്ചിരിക്കും.",
+   "use": "കേരളത്തിലെ വില പ്രത്യേകം പറയുന്നില്ല. ജനുവരിയിലെ concrete പണികൾക്ക് quotation കൊടുക്കും മുമ്പ് dealer-റോട് വില ഉറപ്പിക്കുക.",
+   "src": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/cement-prices-take-a-5-hit-in-december-manufacturers-eye-january-hikes-as-demand-recovers",
+   "en": {
+    "title": "Cement in South India may go up by ₹20 to 30 per bag in January",
+    "body": "This is the increase dealers expect, according to a Centrum Broking report. In December the national average trade price fell by ₹5 to ₹361 per bag; South India saw a fall of ₹4. Whether the higher prices hold will depend on demand.",
+    "use": "No separate price is given for Kerala. Confirm the price with your dealer before quoting for January concrete work."
+   }
+  },
+  {
+   "id": "ecsbc-draft-2026",
+   "added": "2026-12-31",
+   "date": "2026-12-16",
+   "area": "india",
+   "topic": "Building rules",
+   "title": "വലിയ കെട്ടിടങ്ങൾക്ക് green rating നിർബന്ധമാക്കാൻ കരട് ചട്ടം",
+   "body": "Built-up area 20,000 sq m-ഓ അതിൽ കൂടുതലോ ഉള്ള office, commercial, residential, mixed-use കെട്ടിടങ്ങൾക്കാണ് ബാധകം. BEE 3 Star, IGBC Gold, GRIHA 3 Star, LEED Gold, GEM-3 എന്നിവയിൽ ഒന്നെങ്കിലും വേണം. Design ഘട്ടത്തിൽ provisional, പണി തീരുമ്പോൾ final certificate. കേന്ദ്ര ഊർജ മന്ത്രാലയത്തിന്റെ ഈ കരട് 2028 ജനുവരി 1 മുതൽ നടപ്പാക്കാനാണ് നിർദേശം; ECBC Rules 2018-ന് പകരമാണിത്.",
+   "use": "അഭിപ്രായം അറിയിക്കാൻ gazette പൊതുജനങ്ങൾക്ക് ലഭ്യമായി 30 ദിവസമാണ് സമയം. Gazette-ൽ വന്നത് ഡിസംബർ 10-നാണെന്ന് ഒരു അഭിഭാഷകന്റെ കുറിപ്പിൽ പറയുന്നു; അതനുസരിച്ച് ജനുവരി ആദ്യവാരത്തിനകം അയയ്ക്കുക.",
+   "src": "TeamLease RegTech (gazette സംഗ്രഹം)",
+   "url": "https://teamleaseregtech.com/updates/article/62210/draft-energy-conservation-and-sustainable-building-code-rules-2026/",
+   "more": [
+    [
+     "വിശദീകരണം: Dr. Abhishek Gandhi",
+     "https://advocategandhi.com/india-proposes-mandatory-green-building-ratings-for-large-projects-what-the-energy-conservation-and-sustainable-building-code-rules-2026-mean-for-builders-developers-and-property-owners/"
+    ]
+   ],
+   "en": {
+    "title": "Draft rules to make green ratings compulsory for large buildings",
+    "body": "They apply to office, commercial, residential and mixed-use buildings with a built-up area of 20,000 sq m or more. At least one of BEE 3 Star, IGBC Gold, GRIHA 3 Star, LEED Gold or GEM-3 is needed: a provisional certificate at the design stage and a final one on completion. This draft from the Ministry of Power is proposed to take effect on 1 January 2028, replacing the ECBC Rules 2018.",
+    "use": "Comments are due within 30 days of the gazette being available to the public. A lawyer's note says it appeared in the gazette on December 10; on that basis, send comments by the first week of January.",
+    "src": "TeamLease RegTech (gazette summary)",
+    "more": [
+     "Explainer: Dr. Abhishek Gandhi"
+    ]
+   }
+  },
+  {
+   "id": "tallest-uc-2026",
+   "added": "2026-12-31",
+   "date": "2026-12-30",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "പണി നടക്കുന്ന ഏറ്റവും ഉയരമുള്ള 25 കെട്ടിടങ്ങൾ: മുന്നിൽ 1,000 m കടക്കുന്ന Jeddah Tower",
+   "body": "ArchDaily പുതുക്കിയ പട്ടികയിൽ ഒന്നാമത് സൗദിയിലെ Jeddah Tower (1,000 m-ൽ കൂടുതൽ, 167 നില, 2028-ൽ തീരും). രണ്ടാമത് ദുബായിലെ Burj Azizi (725 m, 2030), മൂന്നാമത് ചൈനയിലെ Tianjin 117 (596.6 m, 2027). 25-ൽ 15 എണ്ണവും ചൈനയിലാണ്; ഇന്ത്യയിൽ നിന്ന് ഒന്നുമില്ല.",
+   "src": "ArchDaily",
+   "url": "https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction",
+   "en": {
+    "title": "The 25 tallest buildings under construction: Jeddah Tower leads at over 1,000 m",
+    "body": "First in ArchDaily's updated list is Jeddah Tower in Saudi Arabia (over 1,000 m, 167 floors, due in 2028). Second is Burj Azizi in Dubai (725 m, 2030) and third is Tianjin 117 in China (596.6 m, 2027). 15 of the 25 are in China; none are in India."
+   }
+  },
+  {
+   "id": "is6521-tower-crane",
+   "added": "2026-12-31",
+   "date": "2026-12-08",
+   "area": "india",
+   "topic": "IS code",
+   "title": "Tower crane design-ന് പുതിയ IS 6521 (Part 1):2026",
+   "body": "Static, rail-mounted tower crane-കളുടെ design code-ന്റെ ആദ്യ revision നവംബർ 25-ന് നിലവിൽ വന്നു. പഴയ edition 2027 മെയ് 25 വരെ ഒപ്പം സാധുവാണ്. Compliance newsletter-ൽ നിന്നുള്ള വിവരമാണ്; BIS copy കണ്ടിട്ടില്ല.",
+   "use": "High-rise site-ലേക്ക് tower crane എടുക്കുമ്പോൾ ഏത് edition അനുസരിച്ചാണ് design എന്ന് supplier-റോട് ചോദിക്കുക.",
+   "src": "Uncomplycate",
+   "url": "https://uncomplycate.com/wp-content/uploads/2026/12/Uncomplycate-Newsletter-Dec-2-of-2.pdf",
+   "en": {
+    "title": "New IS 6521 (Part 1):2026 for tower crane design",
+    "body": "The first revision of the design code for static and rail-mounted tower cranes came into force on November 25. The old edition stays valid alongside it until 25 May 2027. This comes from a compliance newsletter; the BIS copy has not been seen.",
+    "use": "When bringing a tower crane to a high-rise site, ask the supplier which edition it was designed to."
+   }
+  },
   {
    "id": "wayanad-township-p2",
    "added": "2026-12-30",
@@ -188,7 +264,7 @@
    "area": "india",
    "topic": "Material price",
    "title": "ഡിസംബറിൽ cement വില കുറഞ്ഞു; ജനുവരിയിൽ കൂട്ടാൻ കമ്പനികൾ",
-   "body": "Elara Securities dealer-മാരിൽ നിന്ന് എടുത്ത കണക്കിൽ ദേശീയ ശരാശരി ചാക്കിന് (50 kg) ₹366 ആണ്, മുൻമാസത്തേക്കാൾ ഏകദേശം ₹3 കുറവ്. ദക്ഷിണേന്ത്യയിൽ ₹4 കുറഞ്ഞു. ജനുവരിയിൽ ചാക്കിന് ₹5 മുതൽ 10 വരെ കൂട്ടാനാണ് കമ്പനികൾ ഉദ്ദേശിക്കുന്നത്; demand കുറവായതിനാൽ അത് നിലനിൽക്കുമോ എന്ന് ഉറപ്പില്ല.",
+   "body": "Elara Securities dealer-മാരിൽ നിന്ന് എടുത്ത കണക്കിൽ ദേശീയ ശരാശരി ചാക്കിന് (50 kg) ₹366 ആണ്, മുൻമാസത്തേക്കാൾ ഏകദേശം ₹3 കുറവ്. ദക്ഷിണേന്ത്യയിൽ ₹4 കുറഞ്ഞു. ജനുവരിയിൽ ചാക്കിന് ₹5 മുതൽ 10 വരെ കൂട്ടാനാണ് കമ്പനികൾ ഉദ്ദേശിക്കുന്നത്; demand കുറവായതിനാൽ അത് നിലനിൽക്കുമോ എന്ന് ഉറപ്പില്ല. (ഡിസംബർ 30-ലെ മറ്റൊരു report ദക്ഷിണേന്ത്യയിൽ ₹20 മുതൽ 30 വരെ വർധന പറയുന്നു.)",
    "use": "കേരളത്തിലെ വില റിപ്പോർട്ടിൽ പ്രത്യേകം പറയുന്നില്ല. ജനുവരിയിലേക്കുള്ള cement വാങ്ങുന്നതിന് മുമ്പ് dealer-റോട് വില ഉറപ്പിക്കുക.",
    "src": "Indian Public Voice",
    "url": "https://indianpublicvoice.com/article/cement-prices-slip-in-december-as-fuel-costs-keep-pressure-on-producers",
@@ -200,7 +276,7 @@
    ],
    "en": {
     "title": "Cement prices fell in December; companies plan an increase in January",
-    "body": "Elara Securities' figures from dealers put the national average at ₹366 per 50 kg bag, about ₹3 less than the month before. South India saw a fall of ₹4. Companies plan to raise prices by ₹5 to 10 per bag in January; with demand low, it is not certain that this will hold.",
+    "body": "Elara Securities' figures from dealers put the national average at ₹366 per 50 kg bag, about ₹3 less than the month before. South India saw a fall of ₹4. Companies plan to raise prices by ₹5 to 10 per bag in January; with demand low, it is not certain that this will hold. (Another report on December 30 expects a rise of ₹20 to 30 in South India.)",
     "use": "The report does not give a separate price for Kerala. Confirm the price with your dealer before buying cement for January.",
     "more": [
      "State by state: Lapaas Voice"
