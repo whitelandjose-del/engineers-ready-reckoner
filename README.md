@@ -22,7 +22,7 @@ Photos are in `photos/`, listed in `PHOTO` with credit and licence. Use only fre
 The `WAGE` list in `index.html`: the Ernakulam district agreement for loading and unloading workers in construction, valid 17 Jan 2026 to 16 Jan 2028. All 144 figures were compared twice with the scan. `WAGEC` is a short form of its conditions. `WAGEO` lists the organisations that took part. The names and phone numbers in the booklet are left out on purpose. Changing either list is a release (see above).
 
 ## PWD rate analysis
-`pwd.html`: a separate page opened from the menu, with its own Malayalam and English text. The working comes from "PWD Data Maker ver. 12" by Pradeepen Thulika; keep that credit in its About view. The page is generated: its items C1 to C21 follow the CPWD Delhi Analysis of Rates 2023; its rate data (`DES`, `MAP`, `DSR`, `FX`) and sources are explained at the top of its script and in About. Not official PWD rates. Changing it is a release (see above).
+`pwd.html`: a separate page opened from the menu, with its own Malayalam and English text. The working comes from "PWD Data Maker ver. 12" by Pradeepen Thulika; keep that credit in its About view. The page is generated: its items C1 to C98 follow the CPWD Delhi Analysis of Rates 2023; its rate data (`DES`, `MAP`, `DSR`, `FX`) and sources are explained at the top of its script and in About. Not official PWD rates. Changing it is a release (see above).
 
 ## Before giving it to all members
 - Room sizes and window areas are from NBC 2016 and labelled as the old code in the app. Not checked against SP 7:2026.
