@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "kakkanad-metro-land",
+   "added": "2027-01-01",
+   "date": "2026-12-31",
+   "area": "kerala",
+   "topic": "Infrastructure",
+   "title": "കാക്കനാട് metro: സ്ഥലമെടുപ്പ് പൂർത്തിയായി, 356 pillar തീർന്നു",
+   "body": "കലൂർ Stadium മുതൽ SmartCity വരെ 11 station ഉള്ള പാതയിൽ മിക്ക ഭാഗത്തും pier cap, girder എന്നിവ സ്ഥാപിച്ചു. Infopark ഭാഗത്ത് നിന്ന് track ഇടാൻ തുടങ്ങി. പാടമുഗൾ, ചെമ്പുമുക്ക്, പാലാരിവട്ടം station-കളുടെ പണി ഈയിടെയാണ് തുടങ്ങിയത്; SmartCity station തുടങ്ങിയിട്ടില്ല. 2027 അവസാനത്തോടെ സർവീസ് തുടങ്ങുമെന്ന് KMRL.",
+   "use": "Girder, rail എന്നിവ സ്ഥാപിക്കുന്നത് കൂടുതലും രാത്രിയാണ്; ആ ഭാഗത്തെ site-കളിലേക്കുള്ള രാത്രി material delivery-ക്ക് വഴിമാറ്റം ഉണ്ടോ എന്ന് നോക്കുക.",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/31/kakkanad-metro-land-acquisition-completed.html",
+   "en": {
+    "title": "Kakkanad metro: land acquisition complete, 356 pillars up",
+    "body": "On the line from Kaloor Stadium to SmartCity, with 11 stations, pier caps and girders are in place along most stretches. Track laying has begun from Infopark. Work on Padamugal, Chembumukku and Palarivattom stations started only recently; SmartCity station has not started. KMRL says services should begin by the end of 2027.",
+    "use": "Girders and rails are mostly placed at night; check for diversions before planning night material deliveries to sites in the area."
+   }
+  },
+  {
+   "id": "istanbul-demolition",
+   "added": "2027-01-01",
+   "date": "2026-12-31",
+   "area": "world",
+   "topic": "Site safety",
+   "title": "Istanbul-ൽ പൊളിക്കുന്നതിനിടെ ബഹുനില കെട്ടിടം highway-യിലേക്ക് വീണു",
+   "body": "ഡിസംബർ 28-ന് Esenyurt-ൽ controlled demolition നടക്കുമ്പോൾ കെട്ടിടം ഉദ്ദേശിച്ച ദിശ മാറി E-5 highway-യിലേക്ക് മറിഞ്ഞു. 11 നിലയെന്ന് ഗവർണറുടെ ഓഫീസ്, 16 എന്നും റിപ്പോർട്ടുണ്ട്. ആർക്കും പരിക്കില്ല; വാഹനങ്ങൾക്ക് കേടുപറ്റി. സാങ്കേതിക കാരണം കണ്ടെത്തിയിട്ടില്ല, അന്വേഷണം നടക്കുന്നു.",
+   "use": "പൊളിക്കുമ്പോൾ demolition plan, വീഴാവുന്ന ദൂരം മുഴുവൻ ഒഴിപ്പിക്കൽ, road block എന്നിവ ഉറപ്പാക്കുക. IS 4130:2024 (Demolition of Buildings, Code of Safety) നോക്കുക.",
+   "src": "Indian Public Voice",
+   "url": "https://indianpublicvoice.com/article/istanbul-building-collapses-towards-busy-highway-during-demolition-no-casualties",
+   "more": [
+    [
+     "Türkiye Today",
+     "https://www.turkiyetoday.com/nation/building-collapses-onto-road-during-demolition-in-istanbuls-esenyurt-3235434"
+    ]
+   ],
+   "en": {
+    "title": "Multi-storey building falls onto a highway during demolition in Istanbul",
+    "body": "On December 28, during a controlled demolition in Esenyurt, the building fell the wrong way, towards the E-5 highway. The governor's office says it had 11 storeys; other reports say 16. Nobody was hurt; vehicles were damaged. The technical cause has not been found and an investigation is under way.",
+    "use": "Before demolition, make sure there is a demolition plan, the whole fall distance is cleared and the road is blocked. See IS 4130:2024 (Demolition of Buildings, Code of Safety)."
+   }
+  },
+  {
+   "id": "stepwell-house",
+   "added": "2027-01-01",
+   "date": "2026-12-30",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "ഇന്ത്യൻ stepwell-ൽ നിന്ന് ആശയം: gabion കൊണ്ട് പടവുകൾ",
+   "body": "ലണ്ടനിലെ പഴയ വീട് പുതുക്കിയപ്പോൾ Wadhal, നിരപ്പ് വ്യത്യാസമുള്ള മുറ്റത്ത് stainless steel mesh gabion-ൽ limestone നിറച്ച് ഇരിക്കാവുന്ന പടവുകൾ പണിതു. താഴത്തെ നിലയിലേക്ക് 3 sq m skylight-ഉം double-height void-ഉം വഴി വെളിച്ചവും വായുവും എത്തിക്കുന്നു.",
+   "use": "ചരിവുള്ള plot-ൽ retaining wall-നും പടവിനും gabion പരിഗണിക്കാം. വെള്ളം ഒഴുകിപ്പോകാൻ എളുപ്പമാണ്; പക്ഷേ foundation, stability എന്നിവ design ചെയ്യണം.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
+   "en": {
+    "title": "An idea from Indian stepwells: steps built with gabions",
+    "body": "Renovating an old London house, Wadhal built steps to sit on in the uneven garden, using stainless steel mesh gabions filled with limestone. A 3 sq m skylight and a double-height void bring light and air to the lower level.",
+    "use": "On a sloping plot, gabions can be considered for retaining walls and steps. They drain easily, but the foundation and stability must be designed."
+   }
+  },
+  {
+   "id": "baku-footbridge",
+   "added": "2027-01-01",
+   "date": "2026-12-31",
+   "area": "world",
+   "topic": "Infrastructure",
+   "title": "Baku-വിൽ 230 m നീളമുള്ള cable-stayed നടപ്പാലം",
+   "body": "UNS രൂപകല്പന ചെയ്ത പാലത്തിന് നടുവിൽ wishbone ആകൃതിയിലുള്ള ഒറ്റ pylon ആണ്; steel truss ആണ് നടപ്പാത. വീതി 7 മുതൽ 13 m വരെ മാറുന്നു; വീതിയുള്ളിടത്ത് ഇരിപ്പിടങ്ങൾ. ചില ഭാഗത്ത് താഴത്തെ road കാണാവുന്ന glass തറയുമുണ്ട്. Structural design Werner Sobek.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+   "en": {
+    "title": "A 230 m cable-stayed footbridge in Baku",
+    "body": "Designed by UNS, the bridge has a single wishbone-shaped pylon in the middle, and the walkway is a steel truss. Its width varies from 7 to 13 m, with seating at the wider points. Some parts have a glass floor with a view of the road below. Structural design is by Werner Sobek."
+   }
+  },
   {
    "id": "cement-hike-jan-2027",
    "added": "2026-12-31",
@@ -108,42 +180,6 @@
     "title": "10 engineering feats of 2026: ENR's list",
     "body": "In Pittsburgh, a steel bridge weighing about 10,000 tonnes was slid 31 m into place in under 10 hours; the whole job took 17 days including demolition of the old one. The 3,700 ton steel roof of Montreal's Olympic Stadium was raised 55 m in six days. At the San Diego airport terminal, buckling-restrained braces removed the need for about a hundred columns.",
     "use": "Where traffic cannot be stopped for long, consider the slide-in method: build the bridge alongside and slide it into place."
-   }
-  },
-  {
-   "id": "permit-fee-refund-dec31",
-   "added": "2026-12-29",
-   "date": "2026-10-26",
-   "area": "kerala",
-   "topic": "Building permit",
-   "title": "അധികം അടച്ച permit fee തിരികെ കിട്ടാൻ ഡിസംബർ 31 വരെ മാത്രം",
-   "body": "2023 ഏപ്രിൽ 10-ന് കൂട്ടിയ നിരക്കിൽ application fee, permit fee, layout scrutiny fee എന്നിവ അടച്ചവർക്ക്, 2024 ഓഗസ്റ്റ് 1-ന് കുറച്ച നിരക്കിനേക്കാൾ അധികമായി അടച്ച തുക തിരികെ കിട്ടും. സമയം നീട്ടിയത് സർക്കാർ ഉത്തരവിലൂടെയാണെന്ന് Sathyam Online; ഇനി നീട്ടില്ലെന്നാണ് ഒക്ടോബറിലെ റിപ്പോർട്ട്.",
-   "use": "ഈ കാലയളവിൽ permit എടുത്ത client-കളെ ഉടൻ അറിയിക്കുക. അപേക്ഷ K-SMART വഴി online ആണെന്ന് Suprabhaatham; permit, fee receipt, bank വിവരം എന്നിവ കരുതുക.",
-   "src": "Deshabhimani",
-   "url": "https://www.deshabhimani.com/News/kerala/applications-for-building-permit-fee-refunds-can-be-submitted-until-december-31-br9",
-   "more": [
-    [
-     "Suprabhaatham",
-     "https://www.suprabhaatham.com/details/475010/building-construction-extra-fees-have-get-a-refund-until-december-31st"
-    ],
-    [
-     "വേണ്ട രേഖകൾ: TV9 (2025)",
-     "https://www.malayalamtv9.com/business/how-to-apply-for-refund-of-building-permit-fees-from-the-local-self-government-body-in-kerala-2153550.html"
-    ],
-    [
-     "Sathyam Online",
-     "https://www.sathyamonline.com/news/news-keralam/thiruvananthapuram-12755046"
-    ]
-   ],
-   "en": {
-    "title": "Refund of excess permit fees: only until December 31",
-    "body": "Those who paid application, permit and layout scrutiny fees at the rates raised on 10 April 2023 can get back the amount paid above the reduced rates of 1 August 2024. Sathyam Online says the time was extended by a government order; the October report says it will not be extended again.",
-    "use": "Tell clients who took permits in this period at once. Suprabhaatham says applications are online through K-SMART; keep the permit, fee receipt and bank details ready.",
-    "more": [
-     "Suprabhaatham",
-     "Documents needed: TV9 (2025)",
-     "Sathyam Online"
-    ]
    }
   },
   {
@@ -373,12 +409,12 @@
    "area": "kerala",
    "topic": "Infrastructure",
    "title": "Kochi Metro Pink Line: ലക്ഷ്യം 2027 ഓഗസ്റ്റിലേക്ക് നീട്ടി",
-   "body": "JLN Stadium മുതൽ Infopark വരെയുള്ള 11.2 km രണ്ടാം ഘട്ടം 2026 ഡിസംബറിൽ തീർക്കാനായിരുന്നു മുമ്പത്തെ ലക്ഷ്യം. ഇന്ത്യയിലെ metro ശൃംഖല 26 നഗരങ്ങളിലായി ഏകദേശം 1,200 km ആയി; ഈ വർഷം ഒമ്പത് നഗരങ്ങളിൽ പുതിയ lines തുറന്നു.",
+   "body": "JLN Stadium മുതൽ Infopark വരെയുള്ള 11.2 km രണ്ടാം ഘട്ടം 2026 ഡിസംബറിൽ തീർക്കാനായിരുന്നു മുമ്പത്തെ ലക്ഷ്യം. ഇന്ത്യയിലെ metro ശൃംഖല 26 നഗരങ്ങളിലായി ഏകദേശം 1,200 km ആയി; ഈ വർഷം ഒമ്പത് നഗരങ്ങളിൽ പുതിയ lines തുറന്നു. (ഡിസംബർ 31-ലെ റിപ്പോർട്ടിൽ KMRL പറയുന്നത് 2027 അവസാനം എന്നാണ്.)",
    "src": "PropNewsTime",
    "url": "https://propnewstime.com/latestnewsstories/NDMzNDQ=/metro-rail-in-2026-new-lines-open-in-nine-indian-cities",
    "en": {
     "title": "Kochi Metro Pink Line: target moved to August 2027",
-    "body": "The earlier target for the 11.2 km second phase from JLN Stadium to Infopark was December 2026. India's metro network has reached about 1,200 km in 26 cities; new lines opened in nine cities this year."
+    "body": "The earlier target for the 11.2 km second phase from JLN Stadium to Infopark was December 2026. India's metro network has reached about 1,200 km in 26 cities; new lines opened in nine cities this year. (In a December 31 report KMRL says the end of 2027.)"
    }
   },
   {
