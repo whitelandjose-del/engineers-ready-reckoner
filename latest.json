@@ -1,7 +1,50 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "pricesChecked": "2026-12-28",
  "news": [
+  {
+   "id": "thammanam-fire",
+   "added": "2027-01-02",
+   "date": "2027-01-01",
+   "area": "kerala",
+   "topic": "Site safety",
+   "title": "കൊച്ചി തമ്മനത്ത് മൂന്നുനില വാണിജ്യ കെട്ടിടത്തിൽ വൻ തീപിടിത്തം",
+   "body": "പുതുവത്സര ദിനം പുലർച്ചെയാണ് തീപിടിച്ചത്; ഒരു fire officer-ക്ക് cylinder തെറിച്ച് പരിക്കേറ്റു. താഴത്തെ AC spare parts കടയിൽ gas cylinder, paint, thinner എന്നിവ സൂക്ഷിച്ചിരുന്നു. Shutter പൂട്ടിയിരുന്നതും toughened glass-ഉം cylinder പൊട്ടിത്തെറിച്ചതും അകത്ത് കയറാൻ തടസ്സമായി. കാരണം സ്ഥിരീകരിച്ചിട്ടില്ല; Fire Force-ഉം Electrical Inspectorate-ഉം പരിശോധിക്കും.",
+   "use": "Cylinder, paint പോലെ തീപിടിക്കുന്ന സാധനങ്ങൾ സൂക്ഷിക്കുന്ന കടയ്ക്ക് മുകളിൽ gym, class എന്നിവ വരുന്ന കെട്ടിടങ്ങളിൽ fire separation, രണ്ടാമത്തെ exit, ventilation, fire engine-ന് എത്താനുള്ള വഴി എന്നിവ design ഘട്ടത്തിൽ തന്നെ നോക്കുക (SP 7:2026 Part F).",
+   "src": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2027/01/01/kochi-thammanam-shop-fire.html",
+   "more": [
+    [
+     "Onmanorama: fire force-ന്റെ അനുഭവം",
+     "https://www.onmanorama.com/news/kerala/2027/01/01/kochi-thammanam-fire-incident.html"
+    ]
+   ],
+   "en": {
+    "title": "Major fire in a three-storey commercial building at Thammanam, Kochi",
+    "body": "The fire broke out early on New Year's Day; a fire officer was hurt when a cylinder was thrown out. The AC spare parts shop on the ground floor stored gas cylinders, paint and thinner. Locked shutters, toughened glass and exploding cylinders made it hard to get in. The cause is not confirmed; the Fire Force and the Electrical Inspectorate will investigate.",
+    "use": "Where a shop storing flammable goods such as cylinders or paint has a gym or classes above it, check fire separation, a second exit, ventilation and fire engine access at the design stage (SP 7:2026 Part F).",
+    "more": [
+     "Onmanorama: the firefighters' account"
+    ]
+   }
+  },
+  {
+   "id": "glass-extension-thames",
+   "added": "2027-01-02",
+   "date": "2026-12-30",
+   "area": "world",
+   "topic": "Architecture",
+   "title": "പഴയ മതിൽ അതേപടി നിർത്തി glass extension: തേംസ് തീരത്തെ വീട്",
+   "body": "Will Gamble Architects പഴയ pub ആയിരുന്ന കെട്ടിടം പുതുക്കിയപ്പോൾ, garden മതിലിന്റെ വര പിന്തുടർന്ന് ഭാരം കുറഞ്ഞ glass extension ചേർത്തു. നീളം മുഴുവൻ rooflight ഉണ്ട്; കനം കുറഞ്ഞ steel frame പഴയ ഇഷ്ടിക ചുമരിനോട് ചേർന്നു നിൽക്കുന്നു. Sliding glass partition കൊണ്ട് open plan മൂന്ന് മുറിയാക്കാം. Spiral staircase CNC-യിൽ മുറിച്ച plywood പാളികൾ അടുക്കി ഉണ്ടാക്കിയതാണ്.",
+   "use": "കേരളത്തിൽ glass roof നേരിട്ട് പകർത്തിയാൽ ചൂട് കൂടും; rooflight-ന് shade, ventilation, ചോർച്ച തടയാൻ flashing എന്നിവ വേണം.",
+   "src": "Dezeen",
+   "url": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
+   "en": {
+    "title": "A glass extension that follows the old wall: a house by the Thames",
+    "body": "Renovating a former pub, Will Gamble Architects added a lightweight glass extension along the line of the old garden wall. A rooflight runs its full length, and slim steel frames sit against the old brick walls. Sliding glass partitions can divide the open plan into three rooms. The spiral staircase is made of stacked, CNC-cut plywood layers.",
+    "use": "Copied directly in Kerala, a glass roof would add heat; a rooflight needs shade, ventilation and good flashing against leaks."
+   }
+  },
   {
    "id": "kakkanad-metro-land",
    "added": "2027-01-01",
